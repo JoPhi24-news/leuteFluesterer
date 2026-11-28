@@ -517,7 +517,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Khaled al Serr',de,Palestina,#bb6633,#bb6633,1,0.361250000000
 'Robert Francis Prevost',de,USA,#18e8e8,#18e8e8,2,0.361070188314
 'Sophie Turner',de,UK,#e838e8,#e838e8,1,0.360437274561
-'Keith Kellogg',de,USA,#18e8e8,#18e8e8,3,0.360077520603
 'Greg Abbott',de,USA,#18e8e8,#18e8e8,2,0.360053603536
 'Charles III',de,UK,#e838e8,#e838e8,3,0.359328181690
 'Maja Göpel',de,Deutschland,#11dd44,#11dd44,1,0.358644819504
@@ -831,6 +830,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'James Biden',de,unknown,#111111,#111111,1,0.306666048656
 'Hugh Grant',de,unknown,#111111,#111111,1,0.306582026544
 'Kevin Kühnert',de,Deutschland,#11dd44,#11dd44,3,0.306267580113
+'Keith Kellogg',de,USA,#18e8e8,#18e8e8,1,0.306065892513
 'Barbara Schöneberger',de,Deutschland,#11dd44,#11dd44,3,0.305950455521
 'Ottmar Edenhofer',de,Deutschland,#11dd44,#11dd44,1,0.305593889903
 'Chris Christie',de,USA,#18e8e8,#18e8e8,1,0.305456307916
