@@ -1,6 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.494645081380
-'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.489674488712
+'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.490331099387
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
@@ -48,6 +47,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'JD Vance',de,USA,#18e8e8,#18e8e8,3,0.453047805329
 'Stephen Colbert',de,USA,#18e8e8,#18e8e8,3,0.453006103624
 'Woody Allen',de,unknown,#111111,#111111,3,0.452728689640
+'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.452675306446
 'David Letterman',de,unknown,#111111,#111111,2,0.452467696294
 'Caren Miosga',de,Deutschland,#11dd44,#11dd44,3,0.451797854330
 'Leif-Erik Holm',de,Deutschland,#11dd44,#11dd44,3,0.451608846626
@@ -481,6 +481,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'François Mitterrand',de,unknown,#111111,#111111,1,0.364572394079
 'Michaela Coel',de,unknown,#111111,#111111,1,0.364454305240
 'Tig Notaro',de,USA,#18e8e8,#18e8e8,1,0.364395336276
+'Gavin Newsom',de,USA,#18e8e8,#18e8e8,2,0.364380311312
 'Léon XIV',de,Vatikan,#58b8e8,#58b8e8,1,0.364348510187
 'Daniel Cormier',de,unknown,#111111,#111111,1,0.364347882176
 'Catherine Pégard',de,unknown,#111111,#111111,1,0.364048318848
@@ -491,7 +492,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nick Bilton',de,unknown,#111111,#111111,2,0.363589443487
 'Alexander Volkanovski',de,unknown,#111111,#111111,1,0.363564211318
 'Michel H. Devoret',de,USA,#18e8e8,#18e8e8,1,0.363545229500
-'Gavin Newsom',de,USA,#18e8e8,#18e8e8,2,0.363479764849
 'Nathan Hochman',de,unknown,#111111,#111111,1,0.363018407237
 'Peter Attia',de,unknown,#111111,#111111,1,0.362973737713
 'Dmitri Medwedew',de,Russland,#e81818,#e81818,3,0.362944774228
