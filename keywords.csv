@@ -1,5 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.481725538782
+'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.509875558419
+'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.484374091956
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
@@ -7,7 +8,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Liveblog USA',de,unknown,#111111,#111111,3,0.478723882933
 'Friedrich Merz',de,Deutschland,#11dd44,#11dd44,3,0.478371173201
 'Prinz William',de,UK,#e838e8,#e838e8,3,0.477519836177
-'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.476946369377
 'Tom Cruise',de,unknown,#111111,#111111,3,0.473577061853
 'Dakota Johnson',de,unknown,#111111,#111111,3,0.473313704529
 'Le Pen',de,Frankreich,#e8e808,#e8e808,3,0.472082047266
@@ -29,9 +29,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Melania Trump',de,USA,#18e8e8,#18e8e8,3,0.458079486761
 'Lisa Müller',de,unknown,#111111,#111111,2,0.457941116867
 'Joe Kent',de,unknown,#111111,#111111,3,0.457681562687
+'Stephen Miller',de,unknown,#111111,#111111,2,0.457011125163
 'John Cornyn',de,unknown,#111111,#111111,2,0.456875017197
 'Venezuelas Übergangspräsidentin',de,unknown,#111111,#111111,2,0.456613921442
-'Stephen Miller',de,unknown,#111111,#111111,2,0.456288072609
 'Alexandria Ocasio-Cortez',de,unknown,#111111,#111111,3,0.456282005585
 'Omar Yaghi',de,Jordanien,#335588,#335588,2,0.456191925308
 'Merrick Garland',de,USA,#18e8e8,#18e8e8,2,0.455877170827
@@ -279,6 +279,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Pedro Sánchez Pérez-Castejón',de,Spanien,#1144aa,#1144aa,2,0.411153140000
 'Olaf Scholz',de,Deutschland,#11dd44,#11dd44,3,0.410919867639
 'Max Holloway',de,unknown,#111111,#111111,2,0.410609220743
+'Thomas Massie',de,unknown,#111111,#111111,1,0.410587024316
 'Vanessa Mai',de,unknown,#111111,#111111,2,0.410472469831
 'Bill Clinton',de,USA,#18e8e8,#18e8e8,2,0.410144213309
 'Fani Willis',de,unknown,#111111,#111111,2,0.410042337993
@@ -298,7 +299,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Andrew Mountbatten-Windsor',de,unknown,#111111,#111111,2,0.408083833060
 'Delcy Rodríguez',de,unknown,#111111,#111111,3,0.407757894642
 'Jimmy Kimmel',de,USA,#18e8e8,#18e8e8,3,0.407611602080
-'Thomas Massie',de,unknown,#111111,#111111,1,0.407322091781
 'Bad Bunny',de,PuertoRico,#b5412f,#b5412f,3,0.406885415367
 'Kristi Noem',de,unknown,#111111,#111111,2,0.406313097902
 'Larry Summers',de,unknown,#111111,#111111,2,0.405561059019
