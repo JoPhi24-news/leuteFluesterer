@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.509875558419
-'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.484374091956
+'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.494645081380
+'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.489674488712
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
@@ -13,7 +13,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Le Pen',de,Frankreich,#e8e808,#e8e808,3,0.472082047266
 'Daniel Craig',de,unknown,#111111,#111111,2,0.471432574658
 'Manuela Schwesig',de,unknown,#111111,#111111,3,0.471284784085
-'Wladimir Putin',de,Russland,#e81818,#e81818,3,0.469772350304
+'Wladimir Putin',de,Russland,#e81818,#e81818,3,0.470468641121
 'Natalie Harp',de,unknown,#111111,#111111,3,0.467287303597
 'Andy Burnham',de,unknown,#111111,#111111,3,0.466519447955
 'Earl Spencer',de,unknown,#111111,#111111,2,0.464339853179
@@ -28,8 +28,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Liveblog Irankrieg',de,unknown,#111111,#111111,3,0.458472410074
 'Melania Trump',de,USA,#18e8e8,#18e8e8,3,0.458079486761
 'Lisa Müller',de,unknown,#111111,#111111,2,0.457941116867
+'Stephen Miller',de,unknown,#111111,#111111,2,0.457732746199
 'Joe Kent',de,unknown,#111111,#111111,3,0.457681562687
-'Stephen Miller',de,unknown,#111111,#111111,2,0.457011125163
 'John Cornyn',de,unknown,#111111,#111111,2,0.456875017197
 'Venezuelas Übergangspräsidentin',de,unknown,#111111,#111111,2,0.456613921442
 'Alexandria Ocasio-Cortez',de,unknown,#111111,#111111,3,0.456282005585
@@ -45,10 +45,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'James Bond',de,unknown,#111111,#111111,3,0.453755863660
 'Jeffrey Epstein',de,USA,#18e8e8,#18e8e8,3,0.453182810028
 'Marine Tondelier',de,unknown,#111111,#111111,2,0.453062438064
+'JD Vance',de,USA,#18e8e8,#18e8e8,3,0.453047805329
 'Stephen Colbert',de,USA,#18e8e8,#18e8e8,3,0.453006103624
 'Woody Allen',de,unknown,#111111,#111111,3,0.452728689640
 'David Letterman',de,unknown,#111111,#111111,2,0.452467696294
-'JD Vance',de,USA,#18e8e8,#18e8e8,3,0.452316898671
 'Caren Miosga',de,Deutschland,#11dd44,#11dd44,3,0.451797854330
 'Leif-Erik Holm',de,Deutschland,#11dd44,#11dd44,3,0.451608846626
 'Liveblog Ukrainekrieg',de,unknown,#111111,#111111,2,0.450901768360
@@ -897,8 +897,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Geert Wilders',de,Niederlande,#33ffbb,#33ffbb,2,0.292104477972
 'Norbert Röttgen',de,Deutschland,#11dd44,#11dd44,2,0.292075331741
 'Jean-Luc Mélenchon',de,unknown,#111111,#111111,1,0.291724517180
+'Putin',de,Russland,#e81818,#e81818,3,0.290775637181
 'Martin Scorsese',de,USA,#18e8e8,#18e8e8,2,0.290506965818
-'Putin',de,Russland,#e81818,#e81818,3,0.289749243912
 'Peter Breuer',de,unknown,#111111,#111111,1,0.289662084203
 'Hamish Harding',de,UK,#e838e8,#e838e8,1,0.289627929963
 'Nikki Glaser',de,USA,#18e8e8,#18e8e8,1,0.289368781346
