@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Teddy Riner',de,unknown,#111111,#111111,2,0.508584640017
+'Teddy Riner',de,unknown,#111111,#111111,2,0.545673544804
 'Jean Silva',de,unknown,#111111,#111111,2,0.508283799748
 'Kayla Harrison',de,unknown,#111111,#111111,2,0.504884746267
 'Robert Pattinson',de,unknown,#111111,#111111,3,0.490698945032
@@ -249,6 +249,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jeanne du Barry',de,Frankreich,#e8e808,#e8e808,2,0.419705540297
 'Castel Gandolfo',de,Vatikan,#58b8e8,#58b8e8,2,0.419258389753
 'Josh Hokit',de,unknown,#111111,#111111,1,0.419246353026
+'Marine Le Pen',de,Frankreich,#e8e808,#e8e808,2,0.419027119175
 'Kevin McCarthy',de,USA,#18e8e8,#18e8e8,2,0.418482790348
 'Henry Samuel',de,USA,#18e8e8,#18e8e8,2,0.418343196774
 'Logan Paul',de,unknown,#111111,#111111,2,0.418273162609
@@ -259,7 +260,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jack White',de,unknown,#111111,#111111,1,0.417422245129
 'Chris Nanos',de,unknown,#111111,#111111,1,0.417052294638
 'Wolfram Weimer',de,Deutschland,#11dd44,#11dd44,3,0.416675249465
-'Marine Le Pen',de,Frankreich,#e8e808,#e8e808,2,0.416629695980
 'HBO Max',de,unknown,#111111,#111111,3,0.416567791759
 'Kendall Jenner',de,unknown,#111111,#111111,1,0.416553914127
 'Ayatollah Khomeini',de,Iran,#11bb99,#11bb99,1,0.416422781093
@@ -496,6 +496,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nick Bilton',de,unknown,#111111,#111111,2,0.363589443487
 'Alexander Volkanovski',de,unknown,#111111,#111111,1,0.363564211318
 'Michel H. Devoret',de,USA,#18e8e8,#18e8e8,1,0.363545229500
+'Le Pen',de,Frankreich,#e8e808,#e8e808,2,0.363178850281
 'Nathan Hochman',de,unknown,#111111,#111111,1,0.363018407237
 'Peter Attia',de,unknown,#111111,#111111,1,0.362973737713
 'Dmitri Medwedew',de,Russland,#e81818,#e81818,3,0.362944774228
@@ -507,7 +508,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gervonta Davis',de,USA,#18e8e8,#18e8e8,1,0.362562268201
 'Abdelmadjid Tebboune',de,unknown,#111111,#111111,1,0.362495251209
 'Adam Mockler',de,unknown,#111111,#111111,1,0.362372133517
-'Le Pen',de,Frankreich,#e8e808,#e8e808,2,0.362276117023
 'Eddie Hearn',de,UK,#e838e8,#e838e8,1,0.361749197638
 'Sean Strickland',de,unknown,#111111,#111111,1,0.361730499908
 'Verena Hubertz',de,Deutschland,#11dd44,#11dd44,3,0.361715994918
@@ -595,12 +595,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Joe Biden',de,USA,#18e8e8,#18e8e8,3,0.343632342212
 'Renee Nicole Good',de,unknown,#111111,#111111,1,0.343526320982
 'Joachim Gauck',de,Deutschland,#11dd44,#11dd44,1,0.343436966098
+'Dana White',de,USA,#18e8e8,#18e8e8,1,0.343385834303
 'Justus Haucap',de,Deutschland,#11dd44,#11dd44,2,0.343348192802
 'Steve Jobs',de,USA,#18e8e8,#18e8e8,3,0.343166466282
 'Bill Belichick',de,USA,#18e8e8,#18e8e8,1,0.343048775408
 'Juliette Binoche',de,Frankreich,#e8e808,#e8e808,1,0.343019905498
 'Meryl Streep',de,USA,#18e8e8,#18e8e8,1,0.342816442944
-'Dana White',de,USA,#18e8e8,#18e8e8,1,0.342447645690
 'Rand Paul',de,USA,#18e8e8,#18e8e8,2,0.342339802847
 'David Weiss',de,Schweiz,#88cc44,#88cc44,2,0.342117073411
 'Julia Roberts',de,USA,#18e8e8,#18e8e8,2,0.341935253213
