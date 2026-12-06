@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Kayla Harrison',de,unknown,#111111,#111111,2,0.504884746267
+'Kayla Harrison',de,unknown,#111111,#111111,2,0.504452064327
 'Robert Pattinson',de,unknown,#111111,#111111,3,0.490698945032
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
@@ -67,10 +67,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Katie Zacharia',de,unknown,#111111,#111111,3,0.446509495345
 'Nick Reiner',de,unknown,#111111,#111111,2,0.446124101428
 'Usha Vance',de,unknown,#111111,#111111,1,0.446052362821
+'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.445268017285
 'Markwayne Mullin',de,unknown,#111111,#111111,2,0.445133552072
 'Savannah Guthrie',de,unknown,#111111,#111111,1,0.444880383930
 'Cruz Beckham',de,Spanien,#1144aa,#1144aa,2,0.444822478533
-'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.444521737206
 'Caroline Lang',de,unknown,#111111,#111111,2,0.444449017930
 'Victoria Beckham',de,UK,#e838e8,#e838e8,3,0.444371404109
 'Mary E. Brunkow',de,USA,#18e8e8,#18e8e8,2,0.444045167886
@@ -587,6 +587,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Reed Richards',de,USA,#18e8e8,#18e8e8,2,0.344612986480
 'Michel Devoret',de,Frankreich,#e8e808,#e8e808,1,0.344472010148
 'Gorbatschow',de,Russland,#e81818,#e81818,3,0.344394819894
+'Dana White',de,USA,#18e8e8,#18e8e8,1,0.344322370571
 'Eva Green',de,Frankreich,#e8e808,#e8e808,1,0.344241677240
 'Matteo Salvini',de,Italien,#7722cc,#7722cc,2,0.343957319957
 'Helge Schneider',de,Deutschland,#11dd44,#11dd44,1,0.343925949611
@@ -595,7 +596,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Joe Biden',de,USA,#18e8e8,#18e8e8,3,0.343632342212
 'Renee Nicole Good',de,unknown,#111111,#111111,1,0.343526320982
 'Joachim Gauck',de,Deutschland,#11dd44,#11dd44,1,0.343436966098
-'Dana White',de,USA,#18e8e8,#18e8e8,1,0.343385834303
 'Justus Haucap',de,Deutschland,#11dd44,#11dd44,2,0.343348192802
 'Steve Jobs',de,USA,#18e8e8,#18e8e8,3,0.343166466282
 'Bill Belichick',de,USA,#18e8e8,#18e8e8,1,0.343048775408
