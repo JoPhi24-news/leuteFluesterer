@@ -1,341 +1,359 @@
 ,phrase,label,sentiment,subjectivity,language,count
-AfD,AfD,ORG,0.1033096926713948,0.0425531914893617,de,141
-SPD,SPD,ORG,0.06533333333333335,0.013333333333333334,de,75
-Demokraten,Demokraten,ORG,0.05217391304347826,0.028985507246376812,de,69
-CDU,CDU,ORG,-0.049999999999999996,0.022388059701492536,de,67
-TTS-Player,TTS-Player,ORG,0.11847826086956523,0.05434782608695652,de,46
-picture alliance,picture alliance,ORG,0.04655172413793104,0.017241379310344827,de,29
-https://epaper.welt.de,https://epaper.welt.de,ORG,0.0,0.0,de,24
-Partei,Partei,ORG,-0.01666666666666667,0.07142857142857142,de,21
-AfD.,AfD.,ORG,0.18333333333333332,0.0,de,18
-EU,EU,ORG,-0.037500000000000006,0.0625,de,16
+AfD,AfD,ORG,0.0712962962962963,0.032407407407407406,de,108
+SPD,SPD,ORG,0.052702702702702706,0.013513513513513514,de,74
+Demokraten,Demokraten,ORG,0.05294117647058823,0.029411764705882353,de,68
+CDU,CDU,ORG,-0.10999999999999999,0.00909090909090909,de,55
+TTS-Player,TTS-Player,ORG,0.115,0.07,de,50
+picture alliance,picture alliance,ORG,0.05,0.018518518518518517,de,27
+https://epaper.welt.de,https://epaper.welt.de,ORG,0.0,0.0,de,23
+ZDF,ZDF,ORG,0.21388888888888888,0.05555555555555555,de,18
+EU,EU,ORG,-0.03529411764705883,0.058823529411764705,de,17
 US-Repräsentantenhaus,US-Repräsentantenhaus,ORG,-0.04666666666666666,0.0,de,15
-Trump,Trump,ORG,-0.021428571428571432,0.0,de,14
-Republikanern,Republikanern,ORG,-0.09999999999999999,0.0,de,14
-ZDF,ZDF,ORG,0.09999999999999999,0.0,de,14
+Trump,Trump,ORG,-0.020000000000000004,0.0,de,15
+AfD.,AfD.,ORG,0.09285714285714286,0.0,de,14
+Partei,Partei,ORG,-0.09999999999999999,0.07142857142857142,de,14
+Republikanern,Republikanern,ORG,-0.10769230769230768,0.0,de,13
 Repräsentantenhaus,Repräsentantenhaus,ORG,0.18181818181818182,0.0,de,11
 US-Zwischenwahlen,US-Zwischenwahlen,ORG,-0.09090909090909091,0.0,de,11
 Grüne,Grüne,ORG,-0.12727272727272726,0.18181818181818182,de,11
-NFL,NFL,ORG,-0.2,0.0,de,10
-AP,AP,ORG,0.5,0.0,de,10
 Fox News,Fox News,ORG,-0.06999999999999999,0.0,de,10
-Linke,Linke,ORG,-0.1,0.2,de,10
+NFL,NFL,ORG,-0.2,0.0,de,10
 Demokrat,Demokrat,ORG,0.030000000000000006,0.0,de,10
+Linke,Linke,ORG,-0.1,0.2,de,10
 REUTERS,REUTERS,ORG,0.07777777777777778,0.2222222222222222,de,9
-Swan Song,Swan Song,ORG,0.07777777777777778,0.1111111111111111,de,9
 U2,U2,ORG,0.09444444444444444,0.0,de,9
-F.A.Z.,F.A.Z.,ORG,0.0,0.0,de,8
-RN,RN,ORG,0.24285714285714285,0.0,de,7
-Bundestag,Bundestag,ORG,0.24285714285714285,0.0,de,7
-TV-Duell,TV-Duell,ORG,0.0,0.0,de,7
+Swan Song,Swan Song,ORG,0.07777777777777778,0.1111111111111111,de,9
+AP,AP,ORG,0.5555555555555556,0.0,de,9
 CNN,CNN,ORG,-0.14285714285714285,0.0,de,7
+Bundestag,Bundestag,ORG,0.24285714285714285,0.0,de,7
+F.A.Z.,F.A.Z.,ORG,0.0,0.0,de,7
+TV-Duell,TV-Duell,ORG,0.0,0.0,de,7
+RN,RN,ORG,0.24285714285714285,0.0,de,7
+Royal Lodge,Royal Lodge,ORG,0.0,0.0,de,6
 BBC,BBC,ORG,0.06666666666666665,0.16666666666666666,de,6
 Pittsburgh Steelers,Pittsburgh Steelers,ORG,0.11666666666666665,0.0,de,6
-Royal Lodge,Royal Lodge,ORG,0.0,0.0,de,6
-AfD-Spitzenkandidat,AfD-Spitzenkandidat,ORG,0.05833333333333333,0.08333333333333333,de,6
 Audi,Audi,ORG,-0.10000000000000002,0.0,de,6
-Marine Le Pen,Marine Le Pen,ORG,0.27999999999999997,0.0,de,5
 Rassemblement National,Rassemblement National,ORG,0.0,0.0,de,5
-HBO Max,HBO Max,ORG,-0.2,0.0,de,5
+Truth Social,Truth Social,ORG,0.16999999999999998,0.0,de,5
+Sussexes,Sussexes,ORG,0.0,0.0,de,5
 Amazon MGM Studios,Amazon MGM Studios,ORG,0.13999999999999999,0.0,de,5
 Kansas City Chiefs,Kansas City Chiefs,ORG,0.13999999999999999,0.0,de,5
-Abgeordneten,Abgeordneten,ORG,0.2,0.0,de,5
-Sussexes,Sussexes,ORG,0.0,0.0,de,5
-Union,Union,ORG,0.0,0.0,de,5
 EZB,EZB,ORG,0.0,0.0,de,5
-US-Medien,US-Medien,ORG,0.0,0.5,de,4
-Truth Social,Truth Social,ORG,0.2125,0.0,de,4
-Patient Zero,Patient Zero,ORG,0.25,0.0,de,4
+HBO Max,HBO Max,ORG,-0.2,0.0,de,5
+Abgeordneten,Abgeordneten,ORG,0.2,0.0,de,5
+Marine Le Pen,Marine Le Pen,ORG,0.27999999999999997,0.0,de,5
+Union,Union,ORG,0.0,0.0,de,5
 TV,TV,ORG,0.0,0.0,de,4
-Deutschland,Deutschland,ORG,0.0,0.0,de,4
-KOMMENTAR,KOMMENTAR,ORG,0.325,0.0,de,4
-Rassemblement national,Rassemblement national,ORG,0.85,0.0,de,4
-Inter Miami,Inter Miami,ORG,0.35,0.0,de,4
 US-Republikaner,US-Republikaner,ORG,0.0,0.0,de,4
 …,…,ORG,0.125,0.375,de,4
+KOMMENTAR,KOMMENTAR,ORG,0.325,0.0,de,4
 CSU,CSU,ORG,0.25,0.0,de,4
-britische Polizei,britische Polizei,ORG,0.35,0.0,de,4
-NATO,NATO,ORG,0.0,0.0,de,4
+Inter Miami,Inter Miami,ORG,0.35,0.0,de,4
+Rassemblement national,Rassemblement national,ORG,0.85,0.0,de,4
 US-Verteidigungsminister,US-Verteidigungsminister,ORG,0.4625,0.0,de,4
+NATO,NATO,ORG,0.0,0.0,de,4
 ASSOCIATED PRESS,ASSOCIATED PRESS,ORG,0.0,0.0,de,4
 US-Demokraten,US-Demokraten,ORG,-0.4625,0.0,de,4
-ZUMAPRESS.com,ZUMAPRESS.com,ORG,0.0,0.0,de,3
-Republikanische Partei,Republikanische Partei,ORG,0.3333333333333333,0.0,de,3
-AfD-Regierung,AfD-Regierung,ORG,0.3333333333333333,0.0,de,3
-AfD-Mann,AfD-Mann,ORG,-0.3333333333333333,0.0,de,3
-Getty Images,Getty Images,ORG,0.3333333333333333,0.0,de,3
-ntv,ntv,ORG,0.3333333333333333,0.0,de,3
-die Grünen,die Grünen,ORG,0.0,0.0,de,3
-Pr…,Pr…,ORG,0.0,0.0,de,3
-“ +++,“ +++,ORG,0.5833333333333334,0.16666666666666666,de,3
-Justizministerium,Justizministerium,ORG,0.3333333333333333,0.0,de,3
-BILD,BILD,ORG,-0.2333333333333333,0.0,de,3
-MS NOW,MS NOW,ORG,-0.6666666666666666,0.0,de,3
-TV-Philosoph,TV-Philosoph,ORG,0.0,0.0,de,3
+ntv,ntv,ORG,0.425,0.0,de,4
+Getty Images,Getty Images,ORG,0.25,0.0,de,4
+US-Medien,US-Medien,ORG,0.0,0.5,de,4
+Patient Zero,Patient Zero,ORG,0.25,0.0,de,4
+britische Polizei,britische Polizei,ORG,0.35,0.0,de,4
+Thames Valley Police,Thames Valley Police,ORG,-0.3333333333333333,0.0,de,3
+K…,K…,ORG,0.0,0.3333333333333333,de,3
+Al-Nassr,Al-Nassr,ORG,0.3333333333333333,0.0,de,3
+Royal …,Royal …,ORG,0.2333333333333333,0.3333333333333333,de,3
 MV,MV,ORG,0.0,0.0,de,3
+TV-Show,TV-Show,ORG,0.6666666666666666,0.0,de,3
+ARD-und,ARD-und,ORG,-0.6666666666666666,0.0,de,3
+US-Midterms,US-Midterms,ORG,0.5666666666666667,0.0,de,3
+nan,nan,ORG,0.2333333333333333,0.0,de,3
+“ +++,“ +++,ORG,0.5833333333333334,0.16666666666666666,de,3
+Green Bay Packers,Green Bay Packers,ORG,-0.2333333333333333,0.0,de,3
 Streaming-Charts,Streaming-Charts,ORG,0.0,0.0,de,3
 Vereinten Nationen,Vereinten Nationen,ORG,0.0,0.0,de,3
-Travis Kelce,Travis Kelce,ORG,0.5666666666666667,0.0,de,3
-Co.,Co.,ORG,0.0,0.0,de,3
-NFL-Saison,NFL-Saison,ORG,0.9,0.0,de,3
-Green Bay Packers,Green Bay Packers,ORG,-0.2333333333333333,0.0,de,3
-ARD-und,ARD-und,ORG,-0.6666666666666666,0.0,de,3
 Princetown Community Fund,Princetown Community Fund,ORG,0.0,0.0,de,3
-US-Midterms,US-Midterms,ORG,0.5666666666666667,0.0,de,3
-NFL-Star,NFL-Star,ORG,0.0,0.0,de,3
+Pr…,Pr…,ORG,0.0,0.0,de,3
 TV-Kritik,TV-Kritik,ORG,0.0,0.0,de,3
-TV-Show,TV-Show,ORG,0.6666666666666666,0.0,de,3
-US-Sanktionen,US-Sanktionen,ORG,0.0,0.6666666666666666,de,3
 Lanz,Lanz,ORG,-0.3333333333333333,0.0,de,3
+die Grünen,die Grünen,ORG,0.0,0.0,de,3
 portugiesischen Nationalteam,portugiesischen Nationalteam,ORG,0.6666666666666666,0.0,de,3
+Travis Kelce,Travis Kelce,ORG,0.5666666666666667,0.0,de,3
+NFL-Saison,NFL-Saison,ORG,0.9,0.0,de,3
+MS NOW,MS NOW,ORG,-0.6666666666666666,0.0,de,3
+TV-Philosoph,TV-Philosoph,ORG,0.0,0.0,de,3
+Justizministerium,Justizministerium,ORG,0.3333333333333333,0.0,de,3
 US-Armee,US-Armee,ORG,0.0,0.0,de,3
-nan,nan,ORG,0.2333333333333333,0.0,de,3
-Royal …,Royal …,ORG,0.2333333333333333,0.3333333333333333,de,3
+Co.,Co.,ORG,0.0,0.0,de,3
+Republikanische Partei,Republikanische Partei,ORG,0.3333333333333333,0.0,de,3
+US-Sanktionen,US-Sanktionen,ORG,0.0,0.6666666666666666,de,3
+AfD-Regierung,AfD-Regierung,ORG,0.3333333333333333,0.0,de,3
+Europäische Union,Europäische Union,ORG,0.0,0.0,de,3
+AfD-Mann,AfD-Mann,ORG,-0.3333333333333333,0.0,de,3
+NFL-Star,NFL-Star,ORG,0.0,0.0,de,3
+ZUMAPRESS.com,ZUMAPRESS.com,ORG,0.0,0.0,de,3
 bes…,bes…,ORG,0.0,0.0,de,3
-AfD-Chef Chrupalla,AfD-Chef Chrupalla,ORG,0.3333333333333333,0.0,de,3
-Thames Valley Police,Thames Valley Police,ORG,-0.3333333333333333,0.0,de,3
-Cookies,Cookies,ORG,0.6999999999999998,0.0,de,3
-Al-Nassr,Al-Nassr,ORG,0.3333333333333333,0.0,de,3
-ARD,ARD,ORG,0.2333333333333333,0.0,de,3
-Landtagswahl Sachsen-Anhalt,Landtagswahl Sachsen-Anhalt,ORG,0.0,0.0,de,2
-New England Patriots,New England Patriots,ORG,0.0,0.0,de,2
-RONZHEIMER,RONZHEIMER,ORG,-0.25,0.25,de,2
-die Linke,die Linke,ORG,-0.5,0.0,de,2
-F…,F…,ORG,0.0,0.0,de,2
-Berlin,Berlin,ORG,0.0,0.0,de,2
-Royals,Royals,ORG,0.5,0.0,de,2
-Captital Pictures,Captital Pictures,ORG,-0.25,0.25,de,2
-Mecklenburg-Vorp…,Mecklenburg-Vorp…,ORG,0.0,0.0,de,2
-Hannover 96,Hannover 96,ORG,0.0,0.0,de,2
-Aston Martin,Aston Martin,ORG,0.0,0.0,de,2
-Princess of Wales,Princess of Wales,ORG,0.0,0.5,de,2
-Midterms,Midterms,ORG,0.0,0.0,de,2
-AfD-Kandidaten,AfD-Kandidaten,ORG,0.0,0.0,de,2
-dpa,dpa,ORG,0.0,0.0,de,2
+BILD,BILD,ORG,-0.2333333333333333,0.0,de,3
+KI-Assistenten,KI-Assistenten,ORG,0.0,0.0,de,2
+Norwegen,Norwegen,ORG,0.0,0.0,de,2
 lange Bank,lange Bank,ORG,0.7,0.0,de,2
-Filmwelt,Filmwelt,ORG,0.0,0.0,de,2
-The Gentlemen,The Gentlemen,ORG,0.0,0.0,de,2
-picture alliance/dpa/AP,picture alliance/dpa/AP,ORG,0.0,0.0,de,2
-argentinische Auswahl,argentinische Auswahl,ORG,0.0,0.0,de,2
-FC Bayern,FC Bayern,ORG,-0.35,0.0,de,2
+Europäischen Zentralbank,Europäischen Zentralbank,ORG,0.5,0.0,de,2
+FBI-Direktor,FBI-Direktor,ORG,0.0,0.0,de,2
+H…,H…,ORG,0.5,0.0,de,2
+sc…,sc…,ORG,0.0,0.0,de,2
+Cleveland Browns,Cleveland Browns,ORG,0.0,0.0,de,2
+ZDF-Talk,ZDF-Talk,ORG,0.07500000000000001,0.0,de,2
+Hochzeitspläne,Hochzeitspläne,ORG,-0.35,0.0,de,2
+AfD-Mann Leif-Erik Holm,AfD-Mann Leif-Erik Holm,ORG,0.0,0.0,de,2
+Bundesversammlung,Bundesversammlung,ORG,0.0,0.0,de,2
+Taylor Swift,Taylor Swift,ORG,-0.07500000000000001,0.0,de,2
+RONZHEIMER,RONZHEIMER,ORG,-0.25,0.25,de,2
+ZDF-Politbarometers,ZDF-Politbarometers,ORG,0.7,0.0,de,2
+Royals,Royals,ORG,0.5,0.0,de,2
+Super-PACs,Super-PACs,ORG,0.35,0.0,de,2
+Berliner Linke,Berliner Linke,ORG,0.0,0.0,de,2
 SNL,SNL,ORG,0.5,0.0,de,2
-Portugals Auswahl,Portugals Auswahl,ORG,0.0,0.0,de,2
-Denver Broncos,Denver Broncos,ORG,-0.15000000000000002,0.0,de,2
+Nationalrat,Nationalrat,ORG,-1.0,0.0,de,2
+Cleveland!,Cleveland!,ORG,0.0,0.0,de,2
+IMAGO/Image Press Agency,IMAGO/Image Press Agency,ORG,0.5,0.0,de,2
+Star-Trek-Captain,Star-Trek-Captain,ORG,0.0,0.0,de,2
+Tokio Hotel-Zwillinge,Tokio Hotel-Zwillinge,ORG,0.0,0.0,de,2
+Berlin,Berlin,ORG,0.0,0.0,de,2
 The Fate of Ophelia,The Fate of Ophelia,ORG,0.0,0.0,de,2
-Sachsen-Anhalt,Sachsen-Anhalt,ORG,-0.5,0.0,de,2
+CDU-Präsidium,CDU-Präsidium,ORG,0.35,0.0,de,2
+Aufruhr,Aufruhr,ORG,0.7,0.0,de,2
+Die Linke,Die Linke,ORG,0.0,0.0,de,2
+Europäische Zentralbank,Europäische Zentralbank,ORG,-0.35,0.0,de,2
+Dialoge,Dialoge,ORG,0.0,0.0,de,2
+SPD-Fraktionschef,SPD-Fraktionschef,ORG,0.0,0.0,de,2
+Ama…,Ama…,ORG,0.0,0.0,de,2
+Hufen!,Hufen!,ORG,0.8,0.0,de,2
+KI-Wettrennen,KI-Wettrennen,ORG,0.0,0.5,de,2
+ABC News berich,ABC News berich,ORG,0.0,0.0,de,2
+Spiegel,Spiegel,ORG,0.85,0.0,de,2
+Hü…,Hü…,ORG,0.7,0.0,de,2
+Aristokraten-Zoff,Aristokraten-Zoff,ORG,0.0,0.5,de,2
+Selenskyj,Selenskyj,ORG,0.35,0.0,de,2
+portugiesischen Nationalmannschaft,portugiesischen Nationalmannschaft,ORG,0.0,0.0,de,2
+Zeit der Analysen,Zeit der Analysen,ORG,0.0,0.0,de,2
+Disney+,Disney+,ORG,0.0,0.0,de,2
+Paramount+,Paramount+,ORG,0.0,0.0,de,2
+Sky,Sky,ORG,0.0,0.0,de,2
+Sci-Fi-Film,Sci-Fi-Film,ORG,0.7,0.0,de,2
+Filmwelt,Filmwelt,ORG,0.0,0.0,de,2
+New England Patriots,New England Patriots,ORG,0.0,0.0,de,2
+HBO,HBO,ORG,0.0,0.0,de,2
+portugiesische Nationalmannschaft,portugiesische Nationalmannschaft,ORG,-1.0,0.0,de,2
+Nationalversammlung,Nationalversammlung,ORG,0.0,0.0,de,2
+007-Vorstellung,007-Vorstellung,ORG,0.0,0.0,de,2
+Midterms,Midterms,ORG,0.0,0.0,de,2
+Tour,Tour,ORG,0.0,0.5,de,2
+portugiesischen Nationalelf,portugiesischen Nationalelf,ORG,0.0,0.0,de,2
+TV-Interview,TV-Interview,ORG,0.35,0.0,de,2
+Amtsenthebungsverfahren!,Amtsenthebungsverfahren!,ORG,0.0,0.0,de,2
+d…,d…,ORG,0.0,0.0,de,2
+Mecklenburg-Vorp…,Mecklenburg-Vorp…,ORG,0.0,0.0,de,2
+DW-Nachrichtenüberblick,DW-Nachrichtenüberblick,ORG,0.0,0.0,de,2
+US-Führung,US-Führung,ORG,-0.27499999999999997,0.0,de,2
+Denver Broncos,Denver Broncos,ORG,-0.15000000000000002,0.0,de,2
+Polizei,Polizei,ORG,0.35,0.0,de,2
+dü…,dü…,ORG,0.0,0.0,de,2
+We…,We…,ORG,0.0,0.0,de,2
++++ Trump,+++ Trump,ORG,-0.5,0.0,de,2
+F…,F…,ORG,0.0,0.0,de,2
+Ilhan Omars Haus,Ilhan Omars Haus,ORG,0.7,0.0,de,2
+ZDF-Talkshow,ZDF-Talkshow,ORG,0.0,0.0,de,2
+cool,cool,ORG,0.7,0.0,de,2
+F-35-Debakel,F-35-Debakel,ORG,0.0,0.0,de,2
+Ostdeutschland,Ostdeutschland,ORG,0.5,0.0,de,2
+dpa,dpa,ORG,0.0,0.0,de,2
+Nato,Nato,ORG,0.0,0.0,de,2
+NFL-Legende,NFL-Legende,ORG,-0.5,0.0,de,2
+VfL Osnabrück,VfL Osnabrück,ORG,-0.07500000000000001,0.0,de,2
+Sozialdemokrat,Sozialdemokrat,ORG,0.7,0.0,de,2
+eigenen Partei,eigenen Partei,ORG,0.0,0.0,de,2
+Easy Fox,Easy Fox,ORG,0.0,0.5,de,2
+schön!,schön!,ORG,1.0,0.0,de,2
+AfD-Mann Ulrich Siegmund,AfD-Mann Ulrich Siegmund,ORG,1.0,0.0,de,2
+FAZ-Wissenstest!,FAZ-Wissenstest!,ORG,0.0,0.0,de,2
+ICE,ICE,ORG,-0.5,0.0,de,2
+AfD-Fraktion,AfD-Fraktion,ORG,0.0,0.0,de,2
+FC Bayern,FC Bayern,ORG,-0.35,0.0,de,2
+KI-Entwicklung,KI-Entwicklung,ORG,0.0,0.0,de,2
 Nat…,Nat…,ORG,0.0,0.0,de,2
+US-Einwanderungsbehörde ICE,US-Einwanderungsbehörde ICE,ORG,0.5,0.0,de,2
+Washington Post,Washington Post,ORG,0.35,0.0,de,2
+picture alliance/dpa/AP,picture alliance/dpa/AP,ORG,0.0,0.0,de,2
+Hannover 96,Hannover 96,ORG,0.0,0.0,de,2
+Fifa-Präsidenten-Wahl,Fifa-Präsidenten-Wahl,ORG,0.0,0.0,de,2
+Princess of Wales,Princess of Wales,ORG,0.0,0.5,de,2
+USA +++  ,USA +++  ,ORG,0.35,0.0,de,2
+US-Heeres,US-Heeres,ORG,0.35,0.0,de,2
+The Gentlemen,The Gentlemen,ORG,0.0,0.0,de,2
+The Mirror,The Mirror,ORG,-0.5,0.0,de,2
+Markus Lanz,Markus Lanz,ORG,0.0,0.0,de,2
+Portugals Auswahl,Portugals Auswahl,ORG,0.0,0.0,de,2
+argentinische Auswahl,argentinische Auswahl,ORG,0.0,0.0,de,2
+Captital Pictures,Captital Pictures,ORG,-0.25,0.25,de,2
+ei…,ei…,ORG,0.675,0.0,de,2
+Deutschland,Deutschland,ORG,0.0,0.0,de,2
+Häme,Häme,ORG,0.7,0.0,de,2
+Mu…,Mu…,ORG,0.0,0.0,de,2
+Cookies,Cookies,ORG,0.7,0.0,de,2
+die Linke,die Linke,ORG,-0.5,0.0,de,2
 "Spritpreisen
 +++","Spritpreisen
 +++",ORG,0.0,0.0,de,2
-H…,H…,ORG,0.5,0.0,de,2
-Easy Fox,Easy Fox,ORG,0.0,0.5,de,2
-Super-PACs,Super-PACs,ORG,0.35,0.0,de,2
-IMAGO/Image Press Agency,IMAGO/Image Press Agency,ORG,0.5,0.0,de,2
-Taylor Swift,Taylor Swift,ORG,-0.07500000000000001,0.0,de,2
-Selenskyj,Selenskyj,ORG,0.35,0.0,de,2
-Die Linke,Die Linke,ORG,0.0,0.0,de,2
-CDU-Präsidium,CDU-Präsidium,ORG,0.35,0.0,de,2
-Berliner Linke,Berliner Linke,ORG,0.0,0.0,de,2
-Dialoge,Dialoge,ORG,0.0,0.0,de,2
-d…,d…,ORG,0.0,0.0,de,2
-VfL Osnabrück,VfL Osnabrück,ORG,-0.07500000000000001,0.0,de,2
-Europäische Zentralbank,Europäische Zentralbank,ORG,-0.35,0.0,de,2
-SPD-Fraktionschef,SPD-Fraktionschef,ORG,0.0,0.0,de,2
-Hü…,Hü…,ORG,0.7,0.0,de,2
-KI-Wettrennen,KI-Wettrennen,ORG,0.0,0.5,de,2
-Tour,Tour,ORG,0.0,0.5,de,2
-Bundesversammlung,Bundesversammlung,ORG,0.0,0.0,de,2
-Bundesministerium für Arbeit und Soziales,Bundesministerium für Arbeit und Soziales,ORG,0.0,0.0,de,2
-HBO,HBO,ORG,0.0,0.0,de,2
-Aristokraten-Zoff,Aristokraten-Zoff,ORG,0.0,0.5,de,2
-Fifa-Präsidenten-Wahl,Fifa-Präsidenten-Wahl,ORG,0.0,0.0,de,2
-AfD-Mann Leif-Erik Holm,AfD-Mann Leif-Erik Holm,ORG,0.0,0.0,de,2
-ZDF-Politbarometers,ZDF-Politbarometers,ORG,0.7,0.0,de,2
-Europäische Union,Europäische Union,ORG,0.5,0.0,de,2
-The Mirror,The Mirror,ORG,-0.5,0.0,de,2
-Tokio Hotel-Zwillinge,Tokio Hotel-Zwillinge,ORG,0.0,0.0,de,2
-KI-Assistenten,KI-Assistenten,ORG,0.0,0.0,de,2
-Cleveland!,Cleveland!,ORG,0.0,0.0,de,2
-dü…,dü…,ORG,0.0,0.0,de,2
-Aufruhr,Aufruhr,ORG,0.7,0.0,de,2
-Codefendants,Codefendants,ORG,0.0,0.0,de,2
-TV-Interview,TV-Interview,ORG,0.35,0.0,de,2
-Nationalrat,Nationalrat,ORG,-1.0,0.0,de,2
-007-Vorstellung,007-Vorstellung,ORG,0.0,0.0,de,2
-Nightwish,Nightwish,ORG,0.7,0.0,de,2
-Polizei,Polizei,ORG,0.35,0.0,de,2
-Star-Trek-Captain,Star-Trek-Captain,ORG,0.0,0.0,de,2
-Apple,Apple,ORG,0.0,0.0,de,2
-ICE,ICE,ORG,-0.5,0.0,de,2
-Filmfestspiele von Venedig,Filmfestspiele von Venedig,ORG,0.0,0.0,de,2
-KI-Regulierung,KI-Regulierung,ORG,-0.175,0.25,de,2
-Nationalversammlung,Nationalversammlung,ORG,0.0,0.0,de,2
-Paramount+,Paramount+,ORG,0.0,0.0,de,2
-USA +++  ,USA +++  ,ORG,0.35,0.0,de,2
-AfD-Mann Ulrich Siegmund,AfD-Mann Ulrich Siegmund,ORG,1.0,0.0,de,2
-F-35-Debakel,F-35-Debakel,ORG,0.0,0.0,de,2
-portugiesische Nationalmannschaft,portugiesische Nationalmannschaft,ORG,-1.0,0.0,de,2
-Amtsenthebungsverfahren!,Amtsenthebungsverfahren!,ORG,0.0,0.0,de,2
-Sky,Sky,ORG,0.0,0.0,de,2
-AfD-Fraktion,AfD-Fraktion,ORG,0.0,0.0,de,2
-portugiesischen Nationalelf,portugiesischen Nationalelf,ORG,0.0,0.0,de,2
-Disney+,Disney+,ORG,0.0,0.0,de,2
-+++ Trump,+++ Trump,ORG,-0.5,0.0,de,2
-KI-Entwicklung,KI-Entwicklung,ORG,0.0,0.0,de,2
-portugiesischen Nationalmannschaft,portugiesischen Nationalmannschaft,ORG,0.0,0.0,de,2
-ABC News berich,ABC News berich,ORG,0.0,0.0,de,2
-Markus Lanz,Markus Lanz,ORG,0.0,0.0,de,2
-eigenen Partei,eigenen Partei,ORG,0.0,0.0,de,2
-US-Heeres,US-Heeres,ORG,0.35,0.0,de,2
-ZDF-Talkshow,ZDF-Talkshow,ORG,0.0,0.0,de,2
-Washington Post,Washington Post,ORG,0.35,0.0,de,2
-Europäischen Zentralbank,Europäischen Zentralbank,ORG,0.5,0.0,de,2
-Norwegen,Norwegen,ORG,0.0,0.0,de,2
-Cleveland Browns,Cleveland Browns,ORG,0.0,0.0,de,2
-DW-Nachrichtenüberblick,DW-Nachrichtenüberblick,ORG,0.0,0.0,de,2
-Ostdeutschland,Ostdeutschland,ORG,0.5,0.0,de,2
-ZDF-Talk,ZDF-Talk,ORG,0.07500000000000001,0.0,de,2
-US-Einwanderungsbehörde ICE,US-Einwanderungsbehörde ICE,ORG,0.5,0.0,de,2
-Mu…,Mu…,ORG,0.0,0.0,de,2
-ei…,ei…,ORG,0.675,0.0,de,2
-sc…,sc…,ORG,0.0,0.0,de,2
-Ilhan Omars Haus,Ilhan Omars Haus,ORG,0.7,0.0,de,2
-We…,We…,ORG,0.0,0.0,de,2
-K…,K…,ORG,0.0,0.5,de,2
-schön!,schön!,ORG,1.0,0.0,de,2
-Sci-Fi-Film,Sci-Fi-Film,ORG,0.7,0.0,de,2
-US-Führung,US-Führung,ORG,-0.27499999999999997,0.0,de,2
-NFL-Legende,NFL-Legende,ORG,-0.5,0.0,de,2
-FBI-Direktor,FBI-Direktor,ORG,0.0,0.0,de,2
-IMAGO/ZUMA Press Wire,IMAGO/ZUMA Press Wire,ORG,0.0,0.0,de,2
-Zeit der Analysen,Zeit der Analysen,ORG,0.0,0.0,de,2
-Hufen!,Hufen!,ORG,0.8,0.0,de,2
-Ama…,Ama…,ORG,0.0,0.0,de,2
-Spiegel,Spiegel,ORG,0.85,0.0,de,2
-Sozialdemokrat,Sozialdemokrat,ORG,0.7,0.0,de,2
-Oval Office,Oval Office,ORG,0.0,0.0,de,1
-ÖRR,ÖRR,ORG,0.0,0.0,de,1
-Frankreichs,Frankreichs,ORG,0.0,0.0,de,1
-Security Sunday,Security Sunday,ORG,0.0,0.0,de,1
-Pos…,Pos…,ORG,0.0,0.0,de,1
-Deutsche Presse-Agentur,Deutsche Presse-Agentur,ORG,0.0,0.0,de,1
-verurteil…,verurteil…,ORG,0.0,0.0,de,1
-AfD-Unterstützer,AfD-Unterstützer,ORG,0.0,0.0,de,1
-Beckham for President!,Beckham for President!,ORG,0.0,0.0,de,1
-se…,se…,ORG,0.0,0.0,de,1
-Reute…,Reute…,ORG,0.0,0.0,de,1
-Neuer-Blackout!,Neuer-Blackout!,ORG,0.0,0.0,de,1
-Marine,Marine,ORG,0.7,0.0,de,1
-FC,FC,ORG,0.0,0.0,de,1
-di…,di…,ORG,0.0,0.0,de,1
-weiterlesenVier Beatles,weiterlesenVier Beatles,ORG,1.0,0.0,de,1
-Mietvertrags,Mietvertrags,ORG,0.0,0.0,de,1
-Gewerkschaft,Gewerkschaft,ORG,0.0,0.0,de,1
-EU-Gipfels,EU-Gipfels,ORG,0.7,0.0,de,1
-UN-Generalsekretär,UN-Generalsekretär,ORG,0.0,0.0,de,1
-FC Neftchi Fergana,FC Neftchi Fergana,ORG,0.0,0.0,de,1
-e…,e…,ORG,0.0,0.0,de,1
-sozialdemokratischen Lagers,sozialdemokratischen Lagers,ORG,0.0,0.0,de,1
-Bush-Familie,Bush-Familie,ORG,0.0,0.0,de,1
 Wirtschaftsstärke Chinas,Wirtschaftsstärke Chinas,ORG,0.0,0.0,de,1
-RN-Wahlkampagne,RN-Wahlkampagne,ORG,0.0,0.0,de,1
-Sipa USA,Sipa USA,ORG,0.0,0.0,de,1
-Marine Le Pen am Sonntag für …,Marine Le Pen am Sonntag für …,ORG,0.7,0.0,de,1
-Zacharia,Zacharia,ORG,0.0,0.0,de,1
-Sp…,Sp…,ORG,0.0,0.0,de,1
-BRÜSSEL,BRÜSSEL,ORG,0.7,0.0,de,1
-Podcast Lanz + Precht,Podcast Lanz + Precht,ORG,-1.0,0.0,de,1
-CNP,CNP,ORG,0.0,0.0,de,1
-CGT,CGT,ORG,0.0,0.0,de,1
-ZDF Florian Schroeder,ZDF Florian Schroeder,ORG,0.0,0.0,de,1
-New York Times,New York Times,ORG,0.0,0.0,de,1
-Na…,Na…,ORG,0.0,0.0,de,1
-RN-Fraktionschefin,RN-Fraktionschefin,ORG,0.0,0.0,de,1
-Regierun,Regierun,ORG,0.0,0.0,de,1
-Sams…,Sams…,ORG,0.0,0.0,de,1
-TV-Klassiker,TV-Klassiker,ORG,0.0,0.0,de,1
-Republikanischen Partei,Republikanischen Partei,ORG,0.0,0.0,de,1
-Riad +,Riad +,ORG,0.0,0.0,de,1
-Familientradition +++,Familientradition +++,ORG,0.7,0.0,de,1
-SIPA,SIPA,ORG,0.0,0.0,de,1
 Dienstagabend,Dienstagabend,ORG,0.0,0.0,de,1
+Deutschen Presse-Agentur be…,Deutschen Presse-Agentur be…,ORG,0.0,0.0,de,1
+US-Analysefirma,US-Analysefirma,ORG,0.0,0.0,de,1
+Sipa USA,Sipa USA,ORG,0.0,0.0,de,1
+Serbien-Wahl,Serbien-Wahl,ORG,0.0,0.0,de,1
+CNP,CNP,ORG,0.0,0.0,de,1
+VW,VW,ORG,0.0,0.0,de,1
+VW-Tochter Audi,VW-Tochter Audi,ORG,0.0,0.0,de,1
+TRM Labs,TRM Labs,ORG,0.0,0.0,de,1
+ge…,ge…,ORG,0.0,0.0,de,1
+weiterlesenVier Beatles,weiterlesenVier Beatles,ORG,1.0,0.0,de,1
+RB,RB,ORG,0.0,0.0,de,1
+US-Botscha…,US-Botscha…,ORG,0.0,0.0,de,1
+Pentagon übe…,Pentagon übe…,ORG,0.0,0.0,de,1
+CZ,CZ,ORG,-0.7,0.0,de,1
+se…,se…,ORG,0.0,0.0,de,1
 RB Leipzig,RB Leipzig,ORG,0.0,0.0,de,1
-Ari…,Ari…,ORG,0.0,0.0,de,1
-Demokraten Talarico,Demokraten Talarico,ORG,0.0,0.0,de,1
-CDU-Spitze,CDU-Spitze,ORG,0.0,0.0,de,1
-KI-Giganten,KI-Giganten,ORG,1.0,0.0,de,1
-Russland +++,Russland +++,ORG,0.0,0.0,de,1
-Trump Jr.,Trump Jr.,ORG,0.0,0.0,de,1
-Kommunikationssystems +++ Selenskyj,Kommunikationssystems +++ Selenskyj,ORG,0.0,0.0,de,1
+SVP-Präsident,SVP-Präsident,ORG,0.0,0.0,de,1
+Russlands,Russlands,ORG,0.0,0.0,de,1
+Multimilliardär,Multimilliardär,ORG,0.0,0.0,de,1
+The Masked Singer,The Masked Singer,ORG,0.0,0.0,de,1
 Truth Social ,Truth Social ,ORG,0.0,0.0,de,1
 bea…,bea…,ORG,0.0,0.0,de,1
-US-Botscha…,US-Botscha…,ORG,0.0,0.0,de,1
-RB,RB,ORG,0.0,0.0,de,1
-Trump +++ Explosionen,Trump +++ Explosionen,ORG,0.0,0.0,de,1
-Newscom,Newscom,ORG,0.0,0.0,de,1
-FC Augsburg,FC Augsburg,ORG,0.0,0.0,de,1
-Wahlkampf-Störer +++,Wahlkampf-Störer +++,ORG,0.7,0.0,de,1
-PSV Eindhoven,PSV Eindhoven,ORG,0.0,0.0,de,1
-Guilfoyle ge…,Guilfoyle ge…,ORG,0.0,0.0,de,1
-NBC News u…,NBC News u…,ORG,0.0,0.0,de,1
-Multimilliardär,Multimilliardär,ORG,0.0,0.0,de,1
-Talkshow-Sofa,Talkshow-Sofa,ORG,0.85,0.0,de,1
-s…,s…,ORG,0.0,0.0,de,1
-The Masked Singer,The Masked Singer,ORG,0.0,0.0,de,1
-US-Medienberichten,US-Medienberichten,ORG,0.0,0.0,de,1
 weiterlesenKöln,weiterlesenKöln,ORG,0.0,0.0,de,1
-Rü…,Rü…,ORG,0.0,0.0,de,1
-Bolsonaros,Bolsonaros,ORG,0.0,0.0,de,1
-Bundesliga-Rekord,Bundesliga-Rekord,ORG,0.0,0.0,de,1
-Energie-Waffenruhe,Energie-Waffenruhe,ORG,0.0,0.0,de,1
-we…,we…,ORG,0.0,0.0,de,1
-NBA,NBA,ORG,0.0,0.0,de,1
-Ta…,Ta…,ORG,0.0,0.0,de,1
-Briefing Room,Briefing Room,ORG,0.0,0.0,de,1
-Won…,Won…,ORG,-0.7,0.0,de,1
-Deutschen Umwelthilfe,Deutschen Umwelthilfe,ORG,0.0,0.0,de,1
+PSV Eindhoven,PSV Eindhoven,ORG,0.0,0.0,de,1
+Reute…,Reute…,ORG,0.0,0.0,de,1
+Zacharia,Zacharia,ORG,0.0,0.0,de,1
+Pro & Contra DFB-Elf,Pro & Contra DFB-Elf,ORG,0.0,0.0,de,1
+Demokraten Talarico,Demokraten Talarico,ORG,0.0,0.0,de,1
+US-Parlaments,US-Parlaments,ORG,0.0,0.0,de,1
+UN,UN,ORG,0.0,0.0,de,1
+SIPA,SIPA,ORG,0.0,0.0,de,1
+UN-Chef,UN-Chef,ORG,0.0,0.0,de,1
+Familientradition +++,Familientradition +++,ORG,0.7,0.0,de,1
 promi…,promi…,ORG,0.0,0.0,de,1
-ei,ei,ORG,0.0,0.0,de,1
+Wahlkampf-Störer +++,Wahlkampf-Störer +++,ORG,0.7,0.0,de,1
+Won…,Won…,ORG,-0.7,0.0,de,1
+NBA,NBA,ORG,0.0,0.0,de,1
+Bolsonaros,Bolsonaros,ORG,0.0,0.0,de,1
+UN-Generalsekretär,UN-Generalsekretär,ORG,0.0,0.0,de,1
+Talkshow-Sofa,Talkshow-Sofa,ORG,0.85,0.0,de,1
+RN-Wahlkampagne,RN-Wahlkampagne,ORG,0.0,0.0,de,1
+Marine Le Pen am Sonntag für …,Marine Le Pen am Sonntag für …,ORG,0.7,0.0,de,1
+RN-Fraktionschefin,RN-Fraktionschefin,ORG,0.0,0.0,de,1
+Sp…,Sp…,ORG,0.0,0.0,de,1
+CGT,CGT,ORG,0.0,0.0,de,1
+KI-Wette,KI-Wette,ORG,0.0,0.0,de,1
+Gewerkschaft,Gewerkschaft,ORG,0.0,0.0,de,1
+Marine,Marine,ORG,0.7,0.0,de,1
+Beckham for President!,Beckham for President!,ORG,0.0,0.0,de,1
+Frankreichs,Frankreichs,ORG,0.0,0.0,de,1
+IMAGO/ZUMA Press Wire,IMAGO/ZUMA Press Wire,ORG,0.0,0.0,de,1
+KI-Giganten,KI-Giganten,ORG,1.0,0.0,de,1
+abaca,abaca,ORG,0.0,0.0,de,1
+Berliner SPD,Berliner SPD,ORG,0.0,0.0,de,1
+Senat,Senat,ORG,1.0,0.0,de,1
+BRÜSSEL,BRÜSSEL,ORG,0.7,0.0,de,1
+New York Times,New York Times,ORG,0.0,0.0,de,1
+Deutschen Presse-Agentur,Deutschen Presse-Agentur,ORG,-0.7,0.0,de,1
+Lagarde …,Lagarde …,ORG,0.0,0.0,de,1
+EU-Gipfels,EU-Gipfels,ORG,0.7,0.0,de,1
+Pos…,Pos…,ORG,0.0,0.0,de,1
+Bamschad Oskoui,Bamschad Oskoui,ORG,0.0,0.0,de,1
+Welt…,Welt…,ORG,0.0,0.0,de,1
+Security Sunday,Security Sunday,ORG,0.0,0.0,de,1
+Regierun,Regierun,ORG,0.0,0.0,de,1
+Lagarde,Lagarde,ORG,0.0,0.0,de,1
+s…,s…,ORG,0.0,0.0,de,1
+Major League Soccer,Major League Soccer,ORG,0.0,0.0,de,1
+Rü…,Rü…,ORG,0.0,0.0,de,1
+we…,we…,ORG,0.0,0.0,de,1
+Ta…,Ta…,ORG,0.0,0.0,de,1
+SPD-Chef,SPD-Chef,ORG,-0.75,0.0,de,1
+TV-Klassiker,TV-Klassiker,ORG,0.0,0.0,de,1
+Oval Office,Oval Office,ORG,0.0,0.0,de,1
+Kommunikationssystems +++ Selenskyj,Kommunikationssystems +++ Selenskyj,ORG,0.0,0.0,de,1
+Grünen,Grünen,ORG,0.15000000000000002,0.0,de,1
+Russland +++,Russland +++,ORG,0.0,0.0,de,1
+Na…,Na…,ORG,0.0,0.0,de,1
+Feuerzeughersteller BIC,Feuerzeughersteller BIC,ORG,0.7,0.0,de,1
+Disney,Disney,ORG,0.0,0.0,de,1
+Bedingungen +++ Kallas,Bedingungen +++ Kallas,ORG,-0.7,0.0,de,1
+WaPo,WaPo,ORG,0.0,0.0,de,1
+AfD-Chef Tino Chrupalla,AfD-Chef Tino Chrupalla,ORG,0.0,0.0,de,1
+US-Gardesoldat,US-Gardesoldat,ORG,0.0,0.0,de,1
+Käfig-Kloppe!,Käfig-Kloppe!,ORG,0.0,0.0,de,1
+US-Unterhändler,US-Unterhändler,ORG,0.0,0.0,de,1
+britischen Grünen,britischen Grünen,ORG,0.0,0.0,de,1
+Zionismus,Zionismus,ORG,0.0,0.0,de,1
+Russlands +++,Russlands +++,ORG,-0.7,0.0,de,1
+Wettbewerbshüter +++ Dax-Konzern Symrise,Wettbewerbshüter +++ Dax-Konzern Symrise,ORG,0.0,0.0,de,1
+NATO ha…,NATO ha…,ORG,-0.7,0.0,de,1
+El-Sayed,El-Sayed,ORG,0.7,0.0,de,1
+EU-Staaten,EU-Staaten,ORG,0.0,0.0,de,1
+Las Vegas Raiders,Las Vegas Raiders,ORG,0.0,0.0,de,1
++++Robert Pattinson,+++Robert Pattinson,ORG,0.0,0.0,de,1
+007-Macher,007-Macher,ORG,0.0,0.0,de,1
+Amazon MGM,Amazon MGM,ORG,0.0,0.0,de,1
+Finanzvorstand +++,Finanzvorstand +++,ORG,0.0,0.0,de,1
+‌Verhandlungen +++,‌Verhandlungen +++,ORG,0.0,0.0,de,1
+Ukraine-Gespräche,Ukraine-Gespräche,ORG,0.0,0.0,de,1
+Europa!,Europa!,ORG,-0.7,0.0,de,1
+PK,PK,ORG,0.0,0.0,de,1
+Ex-Beatles,Ex-Beatles,ORG,0.0,0.0,de,1
+US-Wirtschaftsmagazin,US-Wirtschaftsmagazin,ORG,0.0,0.0,de,1
 Forbes,Forbes,ORG,0.0,0.0,de,1
 Beatles,Beatles,ORG,0.0,0.0,de,1
+MMA-Zampano,MMA-Zampano,ORG,0.0,0.0,de,1
+geklapp…,geklapp…,ORG,-1.0,0.0,de,1
 Midterms +++ Republikaner,Midterms +++ Republikaner,ORG,0.0,0.0,de,1
+siebenunddreißigjähri…,siebenunddreißigjähri…,ORG,0.0,0.0,de,1
 Kongresswahlen +++,Kongresswahlen +++,ORG,0.0,0.0,de,1
 Justizministerium der Regierung,Justizministerium der Regierung,ORG,-1.0,0.0,de,1
 Justizausschuss zurückzuverweisen,Justizausschuss zurückzuverweisen,ORG,0.0,0.0,de,1
 Ju…,Ju…,ORG,0.0,0.0,de,1
+ei,ei,ORG,0.0,0.0,de,1
 Repräsentantenhaus +++ ,Repräsentantenhaus +++ ,ORG,0.0,0.0,de,1
-Ex-Beatles,Ex-Beatles,ORG,0.0,0.0,de,1
 Midterms +++,Midterms +++,ORG,0.0,0.0,de,1
-‌Verhandlungen +++,‌Verhandlungen +++,ORG,0.0,0.0,de,1
-Wettbewerbshüter +++ Dax-Konzern Symrise,Wettbewerbshüter +++ Dax-Konzern Symrise,ORG,0.0,0.0,de,1
-Finanzvorstand +++,Finanzvorstand +++,ORG,0.0,0.0,de,1
-WaPo,WaPo,ORG,0.0,0.0,de,1
-AfD-Chef Tino Chrupalla,AfD-Chef Tino Chrupalla,ORG,0.0,0.0,de,1
-US-Gardesoldat,US-Gardesoldat,ORG,0.0,0.0,de,1
-US-Wirtschaftsmagazin,US-Wirtschaftsmagazin,ORG,0.0,0.0,de,1
-PK,PK,ORG,0.0,0.0,de,1
-US-Unterhändler,US-Unterhändler,ORG,0.0,0.0,de,1
-New York Knicks,New York Knicks,ORG,1.0,0.0,de,1
-Wahlniederlage +++,Wahlniederlage +++,ORG,0.0,0.0,de,1
-The Social Network,The Social Network,ORG,0.0,0.0,de,1
-Berichterstatt…,Berichterstatt…,ORG,0.07500000000000001,0.0,de,1
-Taylor Swift Wien,Taylor Swift Wien,ORG,0.0,0.0,de,1
-+++ EU-Kommission,+++ EU-Kommission,ORG,0.7,0.0,de,1
-US-Präsident +++,US-Präsident +++,ORG,0.7,0.0,de,1
-Irans Atomprogramm +++ Eisenkot,Irans Atomprogramm +++ Eisenkot,ORG,0.7,0.0,de,1
-UFC-Chef Job,UFC-Chef Job,ORG,-1.0,0.0,de,1
-Trump-kritische republikanische Kongressabgeordnete,Trump-kritische republikanische Kongressabgeordnete,ORG,-1.0,0.0,de,1
-Demokratischen Partei,Demokratischen Partei,ORG,0.7,0.0,de,1
-si…,si…,ORG,-0.7,0.0,de,1
-Midterms Untersuchungen,Midterms Untersuchungen,ORG,1.0,0.0,de,1
-Vorsit…,Vorsit…,ORG,0.0,0.0,de,1
-Kongresswahlen +++ Trump,Kongresswahlen +++ Trump,ORG,0.35,0.0,de,1
-i…,i…,ORG,0.0,0.0,de,1
-Trump-kritische republikan…,Trump-kritische republikan…,ORG,0.0,0.0,de,1
-Käfig-Kloppe!,Käfig-Kloppe!,ORG,0.0,0.0,de,1
-britischen Grünen,britischen Grünen,ORG,0.0,0.0,de,1
-Böhmermann,Böhmermann,ORG,0.35,0.0,de,1
-+++Macht-Gipfel,+++Macht-Gipfel,ORG,0.0,0.0,de,1
+BILDSTRECKE,BILDSTRECKE,ORG,0.0,0.0,de,1
+EON,EON,ORG,0.0,0.0,de,1
+Time Magazine,Time Magazine,ORG,0.0,0.0,de,1
+NABU,NABU,ORG,0.0,0.0,de,1
+CSL Behring,CSL Behring,ORG,0.0,0.0,de,1
+Finanzstress,Finanzstress,ORG,0.0,0.0,de,1
+IMAGO/Depositph…,IMAGO/Depositph…,ORG,0.0,0.0,de,1
+Wildberries,Wildberries,ORG,0.0,0.0,de,1
+ZDF-Stream,ZDF-Stream,ORG,0.0,0.0,de,1
+Wadephul,Wadephul,ORG,1.0,0.0,de,1
+Selenskyjs Ex-Vizepremier +++,Selenskyjs Ex-Vizepremier +++,ORG,0.0,0.0,de,1
+Oleksiy Chernyshov,Oleksiy Chernyshov,ORG,0.0,0.0,de,1
+Regierung will Tempo,Regierung will Tempo,ORG,0.7,0.0,de,1
+Science-Fiction-Kult,Science-Fiction-Kult,ORG,1.0,0.0,de,1
+ZDF-Mediathek,ZDF-Mediathek,ORG,1.0,0.0,de,1
+Drehorten,Drehorten,ORG,-0.7,0.0,de,1
+Adventk…,Adventk…,ORG,0.0,0.0,de,1
+Home Alone“-Film,Home Alone“-Film,ORG,0.0,0.0,de,1
+Luxus-Look,Luxus-Look,ORG,0.0,0.0,de,1
+007-Films,007-Films,ORG,0.0,0.0,de,1
+Hugendubel +++ Pharmakonzern,Hugendubel +++ Pharmakonzern,ORG,0.0,0.0,de,1
+bi…,bi…,ORG,0.0,0.0,de,1
+Grönland +++,Grönland +++,ORG,0.0,0.0,de,1
+Press…,Press…,ORG,-0.7,0.0,de,1
+EFEU,EFEU,ORG,0.0,0.0,de,1
+KULTURRUNDSCHAU,KULTURRUNDSCHAU,ORG,0.0,0.0,de,1
+Exklusivster Club,Exklusivster Club,ORG,0.0,0.0,de,1
+"Twilight""-Schwarm","Twilight""-Schwarm",ORG,1.0,0.0,de,1
+dpa:261116,dpa:261116,ORG,0.0,0.0,de,1
+Harry-Potter-Serie,Harry-Potter-Serie,ORG,0.0,0.0,de,1
+Dunklen Lords,Dunklen Lords,ORG,0.0,0.0,de,1
 James-Bond-Besetzung mitentschieden,James-Bond-Besetzung mitentschieden,ORG,0.0,0.0,de,1
 Armee,Armee,ORG,0.0,0.0,de,1
 SpielWer,SpielWer,ORG,0.0,0.0,de,1
@@ -343,88 +361,77 @@ Lize…,Lize…,ORG,0.0,0.0,de,1
 Epstein,Epstein,ORG,0.0,0.0,de,1
 JD Vance,JD Vance,ORG,0.0,0.0,de,1
 Instagram-Post,Instagram-Post,ORG,0.0,0.0,de,1
-Grönland +++,Grönland +++,ORG,0.0,0.0,de,1
-Harry-Potter-Serie,Harry-Potter-Serie,ORG,0.0,0.0,de,1
-bi…,bi…,ORG,0.0,0.0,de,1
-Hugendubel +++ Pharmakonzern,Hugendubel +++ Pharmakonzern,ORG,0.0,0.0,de,1
-CSL Behring,CSL Behring,ORG,0.0,0.0,de,1
-Finanzstress,Finanzstress,ORG,0.0,0.0,de,1
-IMAGO/Depositph…,IMAGO/Depositph…,ORG,0.0,0.0,de,1
-Wildberries,Wildberries,ORG,0.0,0.0,de,1
-ZDF-Stream,ZDF-Stream,ORG,0.0,0.0,de,1
-Dunklen Lords,Dunklen Lords,ORG,0.0,0.0,de,1
-dpa:261116,dpa:261116,ORG,0.0,0.0,de,1
-Zionismus,Zionismus,ORG,0.0,0.0,de,1
-007-Macher,007-Macher,ORG,0.0,0.0,de,1
-Bedingungen +++ Kallas,Bedingungen +++ Kallas,ORG,-0.7,0.0,de,1
-Russlands +++,Russlands +++,ORG,-0.7,0.0,de,1
-NATO ha…,NATO ha…,ORG,-0.7,0.0,de,1
-El-Sayed,El-Sayed,ORG,0.7,0.0,de,1
-EU-Staaten,EU-Staaten,ORG,0.0,0.0,de,1
-Las Vegas Raiders,Las Vegas Raiders,ORG,0.0,0.0,de,1
-+++Robert Pattinson,+++Robert Pattinson,ORG,0.0,0.0,de,1
-Amazon MGM,Amazon MGM,ORG,0.0,0.0,de,1
-"Twilight""-Schwarm","Twilight""-Schwarm",ORG,1.0,0.0,de,1
-BILDSTRECKE,BILDSTRECKE,ORG,0.0,0.0,de,1
-EON,EON,ORG,0.0,0.0,de,1
-Time Magazine,Time Magazine,ORG,0.0,0.0,de,1
-Regierung will Tempo,Regierung will Tempo,ORG,0.7,0.0,de,1
-EFEU,EFEU,ORG,0.0,0.0,de,1
-KULTURRUNDSCHAU,KULTURRUNDSCHAU,ORG,0.0,0.0,de,1
-Exklusivster Club,Exklusivster Club,ORG,0.0,0.0,de,1
-US-Wahlausgang,US-Wahlausgang,ORG,0.35,0.0,de,1
-I leb no,I leb no,ORG,0.0,0.0,de,1
-UN-Chef,UN-Chef,ORG,0.0,0.0,de,1
-nordamerikanischen Liga,nordamerikanischen Liga,ORG,0.35,0.0,de,1
-ge…,ge…,ORG,0.0,0.0,de,1
-SVP-Präsident,SVP-Präsident,ORG,0.0,0.0,de,1
-US-Analysefirma,US-Analysefirma,ORG,0.0,0.0,de,1
-TRM Labs,TRM Labs,ORG,0.0,0.0,de,1
-KI-Wette,KI-Wette,ORG,0.0,0.0,de,1
-Disney,Disney,ORG,0.0,0.0,de,1
++++Macht-Gipfel,+++Macht-Gipfel,ORG,0.0,0.0,de,1
+Selenskyj a…,Selenskyj a…,ORG,0.0,0.0,de,1
+Trump-kritische republikanische Kongressabgeordnete,Trump-kritische republikanische Kongressabgeordnete,ORG,-1.0,0.0,de,1
 Anthropic,Anthropic,ORG,0.0,0.0,de,1
+Trumps Partei,Trumps Partei,ORG,-0.85,0.0,de,1
+Midterms ab +++ Trump,Midterms ab +++ Trump,ORG,-1.0,0.0,de,1
+Reflecting Pool +++,Reflecting Pool +++,ORG,-1.0,0.0,de,1
+US-Einwanderungsbe…,US-Einwanderungsbe…,ORG,0.0,0.0,de,1
+Neub…,Neub…,ORG,0.0,0.0,de,1
+DOAC,DOAC,ORG,0.0,0.0,de,1
+Sen…,Sen…,ORG,0.0,0.0,de,1
+Geschichte e…,Geschichte e…,ORG,0.0,0.0,de,1
+Prä…,Prä…,ORG,0.0,0.0,de,1
+Roll…,Roll…,ORG,0.0,0.0,de,1
+Militärhi… America is back!,Militärhi… America is back!,ORG,0.7,0.0,de,1
+Republikanern b…,Republikanern b…,ORG,0.0,0.0,de,1
+Stammland der Republikaner,Stammland der Republikaner,ORG,0.0,0.0,de,1
+Trump +++ Explosionen,Trump +++ Explosionen,ORG,0.0,0.0,de,1
+CNN-Politikanalyst Van Jones,CNN-Politikanalyst Van Jones,ORG,0.0,0.0,de,1
+FUNKE Zentralredaktion,FUNKE Zentralredaktion,ORG,0.0,0.0,de,1
+US-Kongresswahl…,US-Kongresswahl…,ORG,-1.0,0.0,de,1
+US-Präside…,US-Präside…,ORG,0.0,0.0,de,1
+++ US-Bürger,++ US-Bürger,ORG,0.0,0.0,de,1
+Trump-kritische republikan…,Trump-kritische republikan…,ORG,0.0,0.0,de,1
+Chef-Fensterp…,Chef-Fensterp…,ORG,0.0,0.0,de,1
+Gruppenfoto,Gruppenfoto,ORG,0.0,0.0,de,1
+Atlanta …,Atlanta …,ORG,0.0,0.0,de,1
+nordamerikanischen Liga,nordamerikanischen Liga,ORG,0.35,0.0,de,1
+Aden +++ ,Aden +++ ,ORG,-0.85,0.0,de,1
 Waffenruhe +++ Russland,Waffenruhe +++ Russland,ORG,-0.7,0.0,de,1
-Russlands,Russlands,ORG,0.0,0.0,de,1
 +++ US-Außenministerium,+++ US-Außenministerium,ORG,-0.7,0.0,de,1
 Ukraine +++,Ukraine +++,ORG,-0.7,0.0,de,1
-Chef-Fensterp…,Chef-Fensterp…,ORG,0.0,0.0,de,1
 Superreiche,Superreiche,ORG,0.7,0.0,de,1
+fort +++,fort +++,ORG,-0.7,0.0,de,1
 junge Generation,junge Generation,ORG,0.0,0.0,de,1
 Trumps Triumphbogen +++,Trumps Triumphbogen +++,ORG,0.0,0.0,de,1
 Angriff +++ Trump,Angriff +++ Trump,ORG,-0.3333333333333333,0.0,de,1
-Serbien-Wahl,Serbien-Wahl,ORG,0.0,0.0,de,1
-CZ,CZ,ORG,-0.7,0.0,de,1
-Fo…,Fo…,ORG,0.0,0.0,de,1
-Lagarde,Lagarde,ORG,0.0,0.0,de,1
-UN,UN,ORG,0.0,0.0,de,1
-US-Parlaments,US-Parlaments,ORG,0.0,0.0,de,1
-Pro & Contra DFB-Elf,Pro & Contra DFB-Elf,ORG,0.0,0.0,de,1
-Berliner SPD,Berliner SPD,ORG,0.0,0.0,de,1
-Grünen,Grünen,ORG,0.15000000000000002,0.0,de,1
-SPD-Chef,SPD-Chef,ORG,-0.75,0.0,de,1
-Major League Soccer,Major League Soccer,ORG,0.0,0.0,de,1
-Welt…,Welt…,ORG,0.0,0.0,de,1
-Pentagon übe…,Pentagon übe…,ORG,0.0,0.0,de,1
-Lagarde …,Lagarde …,ORG,0.0,0.0,de,1
-Deutschen Presse-Agentur,Deutschen Presse-Agentur,ORG,-0.7,0.0,de,1
-Senat,Senat,ORG,1.0,0.0,de,1
-abaca,abaca,ORG,0.0,0.0,de,1
-VW-Tochter Audi,VW-Tochter Audi,ORG,0.0,0.0,de,1
-VW,VW,ORG,0.0,0.0,de,1
-Deutschen Presse-Agentur be…,Deutschen Presse-Agentur be…,ORG,0.0,0.0,de,1
 USA +++ Ägypten,USA +++ Ägypten,ORG,-0.3333333333333333,0.0,de,1
+Fo…,Fo…,ORG,0.0,0.0,de,1
 Zusammenfas…,Zusammenfas…,ORG,0.0,0.0,de,1
-ZDF!,ZDF!,ORG,0.0,0.0,de,1
-US-Parlamentswahlen,US-Parlamentswahlen,ORG,0.7,0.0,de,1
+CDU-Vize Prien,CDU-Vize Prien,ORG,0.0,0.0,de,1
+US-Unterhaltungsjournalist,US-Unterhaltungsjournalist,ORG,0.0,0.0,de,1
 Ei…,Ei…,ORG,0.0,0.0,de,1
 Kyjiw,Kyjiw,ORG,1.0,0.0,de,1
+UFC-Champions,UFC-Champions,ORG,0.0,0.0,de,1
+Berichterstatt…,Berichterstatt…,ORG,0.07500000000000001,0.0,de,1
+Taylor Swift Wien,Taylor Swift Wien,ORG,0.0,0.0,de,1
++++ EU-Kommission,+++ EU-Kommission,ORG,0.7,0.0,de,1
+US-Präsident +++,US-Präsident +++,ORG,0.7,0.0,de,1
+Irans Atomprogramm +++ Eisenkot,Irans Atomprogramm +++ Eisenkot,ORG,0.7,0.0,de,1
+New York Knicks,New York Knicks,ORG,1.0,0.0,de,1
+UFC-Chef Job,UFC-Chef Job,ORG,-1.0,0.0,de,1
+Kampfsport-Organisation Ultim,Kampfsport-Organisation Ultim,ORG,0.0,0.0,de,1
 Fi…,Fi…,ORG,0.0,0.0,de,1
+Demokratischen Partei,Demokratischen Partei,ORG,0.7,0.0,de,1
+si…,si…,ORG,-0.7,0.0,de,1
+Midterms Untersuchungen,Midterms Untersuchungen,ORG,1.0,0.0,de,1
+Vorsit…,Vorsit…,ORG,0.0,0.0,de,1
+Französinne…,Französinne…,ORG,0.0,0.0,de,1
+Kongresswahlen +++ Trump,Kongresswahlen +++ Trump,ORG,0.35,0.0,de,1
+i…,i…,ORG,0.0,0.0,de,1
+The Social Network,The Social Network,ORG,0.0,0.0,de,1
+Wahlniederlage +++,Wahlniederlage +++,ORG,0.0,0.0,de,1
+US-Wahlausgang,US-Wahlausgang,ORG,0.35,0.0,de,1
+Böhmermann,Böhmermann,ORG,0.35,0.0,de,1
 USA…,USA…,ORG,0.0,0.0,de,1
 Zeit…,Zeit…,ORG,0.0,0.0,de,1
 Hollywood-Stars,Hollywood-Stars,ORG,0.7,0.0,de,1
 Wahlklatsche für die Republikaner,Wahlklatsche für die Republikaner,ORG,0.0,0.0,de,1
+US-Parlamentswahlen,US-Parlamentswahlen,ORG,0.7,0.0,de,1
 ntv.de,ntv.de,ORG,0.7,0.0,de,1
-US-Kongresswahl…,US-Kongresswahl…,ORG,-1.0,0.0,de,1
 Bayerns,Bayerns,ORG,-1.0,0.0,de,1
 Berliner Polizei,Berliner Polizei,ORG,0.0,0.0,de,1
 Konservativen,Konservativen,ORG,-1.0,0.0,de,1
@@ -432,318 +439,287 @@ Regierungsspi…,Regierungsspi…,ORG,0.0,0.0,de,1
 SPD-Spitze,SPD-Spitze,ORG,0.0,0.0,de,1
 Bayer,Bayer,ORG,0.0,0.0,de,1
 Abwehrstar Facundo Medina,Abwehrstar Facundo Medina,ORG,0.0,0.0,de,1
-US-Unterhaltungsjournalist,US-Unterhaltungsjournalist,ORG,0.0,0.0,de,1
-FUNKE Zentralredaktion,FUNKE Zentralredaktion,ORG,0.0,0.0,de,1
-CDU-Vize Prien,CDU-Vize Prien,ORG,0.0,0.0,de,1
-Neub…,Neub…,ORG,0.0,0.0,de,1
-fort +++,fort +++,ORG,-0.7,0.0,de,1
-++ US-Bürger,++ US-Bürger,ORG,0.0,0.0,de,1
-Roll…,Roll…,ORG,0.0,0.0,de,1
-US-Präside…,US-Präside…,ORG,0.0,0.0,de,1
-Midterms ab +++ Trump,Midterms ab +++ Trump,ORG,-1.0,0.0,de,1
-Reflecting Pool +++,Reflecting Pool +++,ORG,-1.0,0.0,de,1
-US-Einwanderungsbe…,US-Einwanderungsbe…,ORG,0.0,0.0,de,1
-DOAC,DOAC,ORG,0.0,0.0,de,1
-CNN-Politikanalyst Van Jones,CNN-Politikanalyst Van Jones,ORG,0.0,0.0,de,1
-Sen…,Sen…,ORG,0.0,0.0,de,1
-Geschichte e…,Geschichte e…,ORG,0.0,0.0,de,1
-Trumps Partei,Trumps Partei,ORG,-0.85,0.0,de,1
-Prä…,Prä…,ORG,0.0,0.0,de,1
-Militärhi… America is back!,Militärhi… America is back!,ORG,0.7,0.0,de,1
-Republikanern b…,Republikanern b…,ORG,0.0,0.0,de,1
-Stammland der Republikaner,Stammland der Republikaner,ORG,0.0,0.0,de,1
-The Altruists,The Altruists,ORG,0.0,0.0,de,1
-Buckingham Palast,Buckingham Palast,ORG,0.0,0.0,de,1
-Ex-Klub Dr,Ex-Klub Dr,ORG,0.0,0.0,de,1
-Sachsen-Anhalt-Wahl,Sachsen-Anhalt-Wahl,ORG,-0.7,0.0,de,1
-Comedy-Stoff,Comedy-Stoff,ORG,-0.7,0.0,de,1
-walisi…,walisi…,ORG,0.0,0.0,de,1
-KI-Entwicklung +++ Trump,KI-Entwicklung +++ Trump,ORG,0.7,0.0,de,1
-Wiedervereinigung Irlands +++ Trump,Wiedervereinigung Irlands +++ Trump,ORG,0.7,0.0,de,1
-Pittsburg Steelers,Pittsburg Steelers,ORG,0.0,0.0,de,1
-NFLSaison,NFLSaison,ORG,0.0,0.0,de,1
-Green Bay Packers d…,Green Bay Packers d…,ORG,0.0,0.0,de,1
-TV-Team,TV-Team,ORG,0.0,0.0,de,1
-TV-Übertragung,TV-Übertragung,ORG,0.0,0.0,de,1
-Spi…,Spi…,ORG,0.0,0.0,de,1
-KI,KI,ORG,0.0,0.0,de,1
-US-Präsident,US-Präsident,ORG,-1.0,0.0,de,1
-KI-Unternehmen,KI-Unternehmen,ORG,-1.0,0.0,de,1
-KI-Entwicklung +++,KI-Entwicklung +++,ORG,-1.0,0.0,de,1
-Chiefs,Chiefs,ORG,0.0,0.0,de,1
-Meghans Lifestyle-Marke,Meghans Lifestyle-Marke,ORG,0.0,0.0,de,1
-Football-verrückten Pittsburgh,Football-verrückten Pittsburgh,ORG,1.0,0.0,de,1
-Wahlbetrug,Wahlbetrug,ORG,0.0,0.0,de,1
-CDU-Kandidaten,CDU-Kandidaten,ORG,0.0,0.0,de,1
-China,China,ORG,0.85,0.0,de,1
-ja ni…,ja ni…,ORG,1.0,0.0,de,1
-VIP VIP,VIP VIP,ORG,0.0,0.0,de,1
-Hurra!,Hurra!,ORG,0.0,0.0,de,1
-Ex-Kleinkriminelle,Ex-Kleinkriminelle,ORG,0.0,0.0,de,1
-Stasi,Stasi,ORG,0.0,0.0,de,1
-CDU-…,CDU-…,ORG,1.0,0.0,de,1
-“ +++ Diesel,“ +++ Diesel,ORG,0.0,0.0,de,1
-Sigmu…,Sigmu…,ORG,0.0,0.0,de,1
-BRICS-Gruppe,BRICS-Gruppe,ORG,0.0,0.0,de,1
-BRICS-Staaten,BRICS-Staaten,ORG,0.0,0.0,de,1
-Air China,Air China,ORG,0.0,0.0,de,1
-Großbritanniens Regierung,Großbritanniens Regierung,ORG,0.0,0.0,de,1
-Brics-Staaten,Brics-Staaten,ORG,0.0,0.0,de,1
-NFL-Spektakel,NFL-Spektakel,ORG,0.0,0.0,de,1
-Leichtathle…,Leichtathle…,ORG,0.7,0.0,de,1
-LeibwächterArchie,LeibwächterArchie,ORG,0.0,0.0,de,1
+ZDF!,ZDF!,ORG,0.0,0.0,de,1
+I leb no,I leb no,ORG,0.0,0.0,de,1
+Riad +,Riad +,ORG,0.0,0.0,de,1
+al-Nass…,al-Nass…,ORG,-0.7,0.0,de,1
+Newscom,Newscom,ORG,0.0,0.0,de,1
 USA Russlands,USA Russlands,ORG,0.0,0.0,de,1
-Royals-…,Royals-…,ORG,0.0,0.0,de,1
+AfD-Spitzenkandidat,AfD-Spitzenkandidat,ORG,0.0,0.0,de,1
 Handelsstopp,Handelsstopp,ORG,-1.0,0.0,de,1
 Leyen +++ Republikaner Massie,Leyen +++ Republikaner Massie,ORG,0.0,0.0,de,1
 Parlament,Parlament,ORG,0.0,0.0,de,1
 SPD-Ministerpräsidentin,SPD-Ministerpräsidentin,ORG,0.0,0.0,de,1
 CDU‑Führungszirkel,CDU‑Führungszirkel,ORG,0.0,0.0,de,1
 zwe…,zwe…,ORG,0.0,0.0,de,1
-Nvidia,Nvidia,ORG,0.7,0.0,de,1
+Sachsen-Anhalt-Wahl,Sachsen-Anhalt-Wahl,ORG,-0.7,0.0,de,1
 Artik…,Artik…,ORG,0.0,0.0,de,1
 Nord Stream,Nord Stream,ORG,0.0,0.0,de,1
 Daily Mail,Daily Mail,ORG,-1.0,0.0,de,1
 Handelsstopp +,Handelsstopp +,ORG,-1.0,0.0,de,1
 Russland-Sanktionen +++,Russland-Sanktionen +++,ORG,-1.0,0.0,de,1
 CDU-Shirts,CDU-Shirts,ORG,0.0,0.0,de,1
+Royals-…,Royals-…,ORG,0.0,0.0,de,1
 AfD Mecklenburg-Vorpommern,AfD Mecklenburg-Vorpommern,ORG,0.0,0.0,de,1
+Nvidia,Nvidia,ORG,0.7,0.0,de,1
 Pathtracing,Pathtracing,ORG,0.0,0.0,de,1
-Mahomes,Mahomes,ORG,0.7,0.0,de,1
-KI +++,KI +++,ORG,0.0,0.0,de,1
-Tarnkappenje…,Tarnkappenje…,ORG,0.0,0.0,de,1
-AfD-Interviews,AfD-Interviews,ORG,0.0,0.0,de,1
-Taylor Swift Gesellschaft,Taylor Swift Gesellschaft,ORG,0.0,0.0,de,1
-newscom,newscom,ORG,0.85,0.0,de,1
-wi…,wi…,ORG,1.0,0.0,de,1
-Trumps Anti-Briefwahl-Pläne +++ Trump,Trumps Anti-Briefwahl-Pläne +++ Trump,ORG,0.0,0.0,de,1
-Kennedy Centers,Kennedy Centers,ORG,-0.85,0.0,de,1
 IO Interactive,IO Interactive,ORG,0.0,0.0,de,1
-Staatsanwaltscha…,Staatsanwaltscha…,ORG,0.0,0.0,de,1
-AfD-Mann Holm,AfD-Mann Holm,ORG,0.0,0.0,de,1
-AfD-Mann Holm auseinande…,AfD-Mann Holm auseinande…,ORG,0.0,0.0,de,1
-US-Kriegsm…,US-Kriegsm…,ORG,1.0,0.0,de,1
-Laster geklaut!,Laster geklaut!,ORG,0.0,0.0,de,1
 Diana-Buch!,Diana-Buch!,ORG,0.0,0.0,de,1
-Sotheby,Sotheby,ORG,0.0,0.0,de,1
-Bayern-Star…,Bayern-Star…,ORG,0.0,0.0,de,1
-Us Weekly,Us Weekly,ORG,0.0,0.0,de,1
-Universität Potsd…,Universität Potsd…,ORG,0.0,0.0,de,1
-CIA-Chef,CIA-Chef,ORG,-1.0,0.0,de,1
-Streitkräfte,Streitkräfte,ORG,-1.0,0.0,de,1
-süß,süß,ORG,0.7,0.0,de,1
-US-Staatsbürgerschaft,US-Staatsbürgerschaft,ORG,1.0,0.0,de,1
-Super-PAC,Super-PAC,ORG,0.0,0.0,de,1
-TikTok,TikTok,ORG,0.0,0.0,de,1
-entschlosse…,entschlosse…,ORG,0.0,0.0,de,1
-Cruz,Cruz,ORG,0.0,0.0,de,1
-The Tetris Company,The Tetris Company,ORG,0.0,0.0,de,1
-Bundeskanzler a…,Bundeskanzler a…,ORG,0.0,0.0,de,1
-AfD-Spitzenmann,AfD-Spitzenmann,ORG,0.7,0.0,de,1
-BSW-Co-Chefin,BSW-Co-Chefin,ORG,0.0,0.0,de,1
-AfD-Spitzenkan,AfD-Spitzenkan,ORG,0.0,0.0,de,1
-Sachsen-Anhalts CDU,Sachsen-Anhalts CDU,ORG,-0.5,0.0,de,1
-Pattinson,Pattinson,ORG,0.0,0.0,de,1
-Clooney,Clooney,ORG,0.0,0.0,de,1
-Siegmund-Show,Siegmund-Show,ORG,0.0,0.0,de,1
-Shanghaier Organisation für Zusammenarbeit,Shanghaier Organisation für Zusammenarbeit,ORG,0.7,0.0,de,1
-US-Verteidigungsministerium,US-Verteidigungsministerium,ORG,-0.7,0.0,de,1
-US-Militärs,US-Militärs,ORG,-0.7,0.0,de,1
-US-Einsatzes,US-Einsatzes,ORG,-0.7,0.0,de,1
-Iran,Iran,ORG,-0.7,0.0,de,1
-NASCAR,NASCAR,ORG,0.0,0.0,de,1
-Shanghaier Organisation,Shanghaier Organisation,ORG,0.0,0.0,de,1
-SOZ,SOZ,ORG,0.7,0.0,de,1
-Cowboys,Cowboys,ORG,0.0,0.0,de,1
-de…,de…,ORG,0.0,0.0,de,1
-Instagram,Instagram,ORG,0.0,0.0,de,1
-Walk of Fame,Walk of Fame,ORG,0.0,0.0,de,1
-Vandalismus,Vandalismus,ORG,0.0,0.0,de,1
-007-Kandidaten,007-Kandidaten,ORG,0.0,0.0,de,1
-SPD-Politikerin,SPD-Politikerin,ORG,0.0,0.0,de,1
-Sac…,Sac…,ORG,0.7,0.0,de,1
-US-Kampfjets,US-Kampfjets,ORG,0.0,0.0,de,1
-Instituts Infratest dimap hervorgeht…,Instituts Infratest dimap hervorgeht…,ORG,0.0,0.0,de,1
-Union Bündnisse,Union Bündnisse,ORG,0.0,0.0,de,1
-Radio und Fernsehen,Radio und Fernsehen,ORG,0.0,0.0,de,1
-“ +++ Mamdani,“ +++ Mamdani,ORG,-1.0,0.0,de,1
-US-Bürger,US-Bürger,ORG,1.0,0.0,de,1
-DEBATTENRUNDSCHAU,DEBATTENRUNDSCHAU,ORG,0.0,0.0,de,1
-taz,taz,ORG,1.0,0.0,de,1
+Laster geklaut!,Laster geklaut!,ORG,0.0,0.0,de,1
+US-Kriegsm…,US-Kriegsm…,ORG,1.0,0.0,de,1
+AfD-Mann Holm auseinande…,AfD-Mann Holm auseinande…,ORG,0.0,0.0,de,1
+AfD-Mann Holm,AfD-Mann Holm,ORG,0.0,0.0,de,1
+Staatsanwaltscha…,Staatsanwaltscha…,ORG,0.0,0.0,de,1
+Kennedy Centers,Kennedy Centers,ORG,-0.85,0.0,de,1
+KI +++,KI +++,ORG,0.0,0.0,de,1
+Trumps Anti-Briefwahl-Pläne +++ Trump,Trumps Anti-Briefwahl-Pläne +++ Trump,ORG,0.0,0.0,de,1
+wi…,wi…,ORG,1.0,0.0,de,1
+KI-Regulierung,KI-Regulierung,ORG,-0.35,0.0,de,1
+newscom,newscom,ORG,0.85,0.0,de,1
+C…,C…,ORG,0.0,0.0,de,1
+Bass Persuades,Bass Persuades,ORG,0.0,0.0,de,1
+ARD,ARD,ORG,0.0,0.0,de,1
+IG Metall,IG Metall,ORG,0.0,0.0,de,1
+Großraum Moskau,Großraum Moskau,ORG,-1.0,0.0,de,1
+ROPI,ROPI,ORG,0.0,0.0,de,1
++++Laut,+++Laut,ORG,0.0,0.0,de,1
++++ Russland,+++ Russland,ORG,-1.0,0.0,de,1
+Parlamentswahl +++,Parlamentswahl +++,ORG,-1.0,0.0,de,1
+ICE-Beamter,ICE-Beamter,ORG,0.0,0.0,de,1
+Sachsen-Anhalt,Sachsen-Anhalt,ORG,-1.0,0.0,de,1
+Ost-West-Unterschied,Ost-West-Unterschied,ORG,0.7,0.0,de,1
+fe…,fe…,ORG,0.0,0.0,de,1
+KI-Risiken,KI-Risiken,ORG,0.0,0.0,de,1
+schwa…,schwa…,ORG,0.7,0.0,de,1
+Kanada,Kanada,ORG,0.0,0.0,de,1
+Mecklenburg-Vorpomm…,Mecklenburg-Vorpomm…,ORG,-0.7,0.0,de,1
+Kirche,Kirche,ORG,-0.7,0.0,de,1
+Parlamentswahl +++ Ukraine,Parlamentswahl +++ Ukraine,ORG,-1.0,0.0,de,1
+New York +++ Russland,New York +++ Russland,ORG,-1.0,0.0,de,1
++++ARD-Hochrechnung,+++ARD-Hochrechnung,ORG,0.0,0.0,de,1
+Bund fes…,Bund fes…,ORG,0.15000000000000002,0.0,de,1
+Schwarz-Rot,Schwarz-Rot,ORG,0.15000000000000002,0.0,de,1
+Mecklenburg-Vorpommern,Mecklenburg-Vorpommern,ORG,0.0,0.0,de,1
+AfD-Chef Chrupalla,AfD-Chef Chrupalla,ORG,1.0,0.0,de,1
+B…,B…,ORG,-0.85,0.0,de,1
+dts-Agentur,dts-Agentur,ORG,1.0,0.0,de,1
+Swan Song D…,Swan Song D…,ORG,0.0,0.0,de,1
+AfD orientier…,AfD orientier…,ORG,0.0,0.0,de,1
+Rechtsnationale Marine Le Pen,Rechtsnationale Marine Le Pen,ORG,-0.7,0.0,de,1
+Bourne Identität,Bourne Identität,ORG,0.0,0.0,de,1
+Die Action,Die Action,ORG,0.85,0.0,de,1
+MSNBC,MSNBC,ORG,-1.0,0.0,de,1
+Bundes…,Bundes…,ORG,0.0,0.0,de,1
+Id…,Id…,ORG,0.0,0.0,de,1
+Taylor Swift Gesellschaft,Taylor Swift Gesellschaft,ORG,0.0,0.0,de,1
+AfD-Interviews,AfD-Interviews,ORG,0.0,0.0,de,1
+Briefing Room,Briefing Room,ORG,0.0,0.0,de,1
+Trump-USA,Trump-USA,ORG,0.0,0.0,de,1
 Jordan Strauss/Invision…,Jordan Strauss/Invision…,ORG,0.0,0.0,de,1
+Union Bündnisse,Union Bündnisse,ORG,0.0,0.0,de,1
 CD…,CD…,ORG,0.0,0.0,de,1
-ICE-Zugang,ICE-Zugang,ORG,0.0,0.0,de,1
 WELT-Chefredakteur Helge Fuhst,WELT-Chefredakteur Helge Fuhst,ORG,0.0,0.0,de,1
 Abgeordneter,Abgeordneter,ORG,0.0,0.0,de,1
 Abwrackprämie der Demokratie,Abwrackprämie der Demokratie,ORG,0.0,0.0,de,1
-Trump-USA,Trump-USA,ORG,0.0,0.0,de,1
-FAZ-Wissenstest!,FAZ-Wissenstest!,ORG,0.0,0.0,de,1
 Infratest dimap,Infratest dimap,ORG,0.0,0.0,de,1
+Hurra!,Hurra!,ORG,0.0,0.0,de,1
+Instituts Infratest dimap hervorgeht…,Instituts Infratest dimap hervorgeht…,ORG,0.0,0.0,de,1
+Us Weekly,Us Weekly,ORG,0.0,0.0,de,1
+Bayern-Star…,Bayern-Star…,ORG,0.0,0.0,de,1
+Sotheby,Sotheby,ORG,0.0,0.0,de,1
+China,China,ORG,0.85,0.0,de,1
+ja ni…,ja ni…,ORG,1.0,0.0,de,1
+taz,taz,ORG,1.0,0.0,de,1
+DEBATTENRUNDSCHAU,DEBATTENRUNDSCHAU,ORG,0.0,0.0,de,1
+US-Bürger,US-Bürger,ORG,1.0,0.0,de,1
+“ +++ Mamdani,“ +++ Mamdani,ORG,-1.0,0.0,de,1
+Radio und Fernsehen,Radio und Fernsehen,ORG,0.0,0.0,de,1
 Steuerdaten +++  ,Steuerdaten +++  ,ORG,0.0,0.0,de,1
+ICE-Zugang,ICE-Zugang,ORG,0.0,0.0,de,1
 Weihnachten +++ Richter,Weihnachten +++ Richter,ORG,0.0,0.0,de,1
-Slow Horses,Slow Horses,ORG,0.0,0.0,de,1
-Feuerzeughersteller BIC,Feuerzeughersteller BIC,ORG,0.7,0.0,de,1
-MDR Studio,MDR Studio,ORG,-0.43333333333333335,0.0,de,1
-"ZEIT
-","ZEIT
-",ORG,-0.43333333333333335,0.0,de,1
-Wagenknecht,Wagenknecht,ORG,0.0,0.0,de,1
-AfD-Positionen,AfD-Positionen,ORG,0.0,0.0,de,1
-Fünfprozenthürde,Fünfprozenthürde,ORG,-1.0,0.0,de,1
-AP Photo/Jacquelyn Martin,AP Photo/Jacquelyn Martin,ORG,0.0,0.0,de,1
-AFP,AFP,ORG,0.0,0.0,de,1
 Terroranschläge +++ Trump,Terroranschläge +++ Trump,ORG,0.0,0.0,de,1
-Molkenprot…,Molkenprot…,ORG,0.0,0.0,de,1
-Politico,Politico,ORG,0.7,0.0,de,1
-AfD-Wahlerfolg,AfD-Wahlerfolg,ORG,0.7,0.0,de,1
-Weibl…,Weibl…,ORG,1.0,0.0,de,1
-extraTrump,extraTrump,ORG,0.0,0.0,de,1
 CNP/AdMedia,CNP/AdMedia,ORG,0.0,0.0,de,1
-C…,C…,ORG,0.0,0.0,de,1
-Bass Persuades,Bass Persuades,ORG,0.0,0.0,de,1
-Dynamo,Dynamo,ORG,0.0,0.0,de,1
-Ost-West-Unterschied,Ost-West-Unterschied,ORG,0.7,0.0,de,1
-Reformstau,Reformstau,ORG,0.0,0.0,de,1
-Diana-Buch,Diana-Buch,ORG,-1.0,0.0,de,1
-DUH,DUH,ORG,0.0,0.0,de,1
-BookTok-Trend,BookTok-Trend,ORG,0.0,0.0,de,1
-Fernsehwelt,Fernsehwelt,ORG,0.0,0.0,de,1
-Skandal-Buch,Skandal-Buch,ORG,0.0,0.0,de,1
-Charts,Charts,ORG,0.0,0.0,de,1
-LePens,LePens,ORG,0.0,0.0,de,1
-rechtsnationalen Rassemblement National,rechtsnationalen Rassemblement National,ORG,0.0,0.0,de,1
-Superstar,Superstar,ORG,0.0,0.0,de,1
-Portugal!,Portugal!,ORG,0.0,0.0,de,1
-Fußball-Nationalmannschaft,Fußball-Nationalmannschaft,ORG,0.5666666666666667,0.0,de,1
-Nations-League-Sp…,Nations-League-Sp…,ORG,0.0,0.0,de,1
-portugiesische Nationalelf,portugiesische Nationalelf,ORG,0.7,0.0,de,1
-WOW,WOW,ORG,0.0,0.0,de,1
-Bundesminister für Arbeit und Soziales,Bundesminister für Arbeit und Soziales,ORG,0.0,0.0,de,1
-US-Basis +++,US-Basis +++,ORG,0.85,0.0,de,1
-Co-Star Sandra Hüller,Co-Star Sandra Hüller,ORG,0.0,0.0,de,1
-Zusammenfassu…,Zusammenfassu…,ORG,0.0,0.0,de,1
-rechtsnationale Rassemblement National,rechtsnationale Rassemblement National,ORG,0.0,0.0,de,1
-Senats,Senats,ORG,0.0,0.0,de,1
-rechtspopulistische Partei Rassemblement National,rechtspopulistische Partei Rassemblement National,ORG,0.0,0.0,de,1
-US-Popstar,US-Popstar,ORG,0.0,0.0,de,1
-Musikvideos,Musikvideos,ORG,1.0,0.0,de,1
-The Fate of Opheli…,The Fate of Opheli…,ORG,0.7,0.0,de,1
-VMA,VMA,ORG,0.0,0.0,de,1
-Parte…,Parte…,ORG,-1.0,0.0,de,1
-starbese…,starbese…,ORG,0.0,0.0,de,1
-GNTM,GNTM,ORG,0.0,0.0,de,1
-Houston Texans,Houston Texans,ORG,0.0,0.0,de,1
-Paris Fashion Week,Paris Fashion Week,ORG,0.0,0.0,de,1
-L'Oréal Paris,L'Oréal Paris,ORG,0.7,0.0,de,1
-First Ladys,First Ladys,ORG,0.0,0.0,de,1
-Dänemark,Dänemark,ORG,1.0,0.0,de,1
-Bundestags,Bundestags,ORG,0.0,0.0,de,1
-KINO,KINO,ORG,0.0,0.0,de,1
-Ermittler e…,Ermittler e…,ORG,0.0,0.0,de,1
+extraTrump,extraTrump,ORG,0.0,0.0,de,1
+Weibl…,Weibl…,ORG,1.0,0.0,de,1
+Apple,Apple,ORG,0.0,0.0,de,1
+AfD-Wahlerfolg,AfD-Wahlerfolg,ORG,0.7,0.0,de,1
+Politico,Politico,ORG,0.7,0.0,de,1
+Molkenprot…,Molkenprot…,ORG,0.0,0.0,de,1
+AFP,AFP,ORG,0.0,0.0,de,1
+VIP VIP,VIP VIP,ORG,0.0,0.0,de,1
+Ex-Kleinkriminelle,Ex-Kleinkriminelle,ORG,0.0,0.0,de,1
+Tarnkappenje…,Tarnkappenje…,ORG,0.0,0.0,de,1
+US-Präsident,US-Präsident,ORG,-1.0,0.0,de,1
+NFLSaison,NFLSaison,ORG,0.0,0.0,de,1
+Green Bay Packers d…,Green Bay Packers d…,ORG,0.0,0.0,de,1
+TV-Team,TV-Team,ORG,0.0,0.0,de,1
+TV-Übertragung,TV-Übertragung,ORG,0.0,0.0,de,1
+Spi…,Spi…,ORG,0.0,0.0,de,1
+KI,KI,ORG,0.0,0.0,de,1
+KI-Unternehmen,KI-Unternehmen,ORG,-1.0,0.0,de,1
+Stasi,Stasi,ORG,0.0,0.0,de,1
+KI-Entwicklung +++,KI-Entwicklung +++,ORG,-1.0,0.0,de,1
+Chiefs,Chiefs,ORG,0.0,0.0,de,1
+NFL-Spektakel,NFL-Spektakel,ORG,0.0,0.0,de,1
+Leichtathle…,Leichtathle…,ORG,0.7,0.0,de,1
+LeibwächterArchie,LeibwächterArchie,ORG,0.0,0.0,de,1
+Mahomes,Mahomes,ORG,0.7,0.0,de,1
+Pittsburg Steelers,Pittsburg Steelers,ORG,0.0,0.0,de,1
+Wiedervereinigung Irlands +++ Trump,Wiedervereinigung Irlands +++ Trump,ORG,0.7,0.0,de,1
+KI-Entwicklung +++ Trump,KI-Entwicklung +++ Trump,ORG,0.7,0.0,de,1
+walisi…,walisi…,ORG,0.0,0.0,de,1
+Comedy-Stoff,Comedy-Stoff,ORG,-0.7,0.0,de,1
+Meghans Lifestyle-Marke,Meghans Lifestyle-Marke,ORG,0.0,0.0,de,1
+Football-verrückten Pittsburgh,Football-verrückten Pittsburgh,ORG,1.0,0.0,de,1
+Wahlbetrug,Wahlbetrug,ORG,0.0,0.0,de,1
+“ +++ Diesel,“ +++ Diesel,ORG,0.0,0.0,de,1
+Brics-Staaten,Brics-Staaten,ORG,0.0,0.0,de,1
+Großbritanniens Regierung,Großbritanniens Regierung,ORG,0.0,0.0,de,1
+Air China,Air China,ORG,0.0,0.0,de,1
+BRICS-Staaten,BRICS-Staaten,ORG,0.0,0.0,de,1
+BRICS-Gruppe,BRICS-Gruppe,ORG,0.0,0.0,de,1
+Sigmu…,Sigmu…,ORG,0.0,0.0,de,1
+CDU-…,CDU-…,ORG,1.0,0.0,de,1
+CDU-Kandidaten,CDU-Kandidaten,ORG,0.0,0.0,de,1
+Christdemokraten,Christdemokraten,ORG,0.0,0.0,de,1
+TV-Pool,TV-Pool,ORG,0.0,0.0,de,1
+Trump TV,Trump TV,ORG,0.0,0.0,de,1
 CDU-Abgeordne…,CDU-Abgeordne…,ORG,0.7,0.0,de,1
+pi…,pi…,ORG,0.0,0.0,de,1
+The Telegraph,The Telegraph,ORG,1.0,0.0,de,1
+Linkspartei der Hauptstadt,Linkspartei der Hauptstadt,ORG,0.0,0.0,de,1
+Statement,Statement,ORG,0.0,0.0,de,1
+portugiesischen Fußballnationalmannschaft zu Wort,portugiesischen Fußballnationalmannschaft zu Wort,ORG,0.0,0.0,de,1
+Train…,Train…,ORG,0.0,0.0,de,1
+Mittwochabend,Mittwochabend,ORG,0.0,0.0,de,1
+Rechtmäßigkeit …,Rechtmäßigkeit …,ORG,0.0,0.0,de,1
 Marine Le …,Marine Le …,ORG,0.0,0.0,de,1
 Frankreichs Regierung,Frankreichs Regierung,ORG,0.0,0.0,de,1
 Aut…,Aut…,ORG,0.7,0.0,de,1
 Élysée…,Élysée…,ORG,0.0,0.0,de,1
 LREM,LREM,ORG,0.0,0.0,de,1
-Central Criminal Court,Central Criminal Court,ORG,-1.0,0.0,de,1
-Train…,Train…,ORG,0.0,0.0,de,1
-Rechtmäßigkeit …,Rechtmäßigkeit …,ORG,0.0,0.0,de,1
-Trump-Umfeld!,Trump-Umfeld!,ORG,0.0,0.0,de,1
-Zentrum,Zentrum,ORG,0.0,0.0,de,1
-Ex-Klub Dynamo,Ex-Klub Dynamo,ORG,0.0,0.0,de,1
-Kabinen-Gaudi!,Kabinen-Gaudi!,ORG,0.0,0.0,de,1
-Ex-Klub Dynamo Dresden,Ex-Klub Dynamo Dresden,ORG,-0.15000000000000002,0.0,de,1
-Mittwochabend,Mittwochabend,ORG,0.0,0.0,de,1
-portugiesischen Fußballnationalmannschaft zu Wort,portugiesischen Fußballnationalmannschaft zu Wort,ORG,0.0,0.0,de,1
-Cleveland,Cleveland,ORG,0.0,0.0,de,1
-Ronaldo-Rückkehr,Ronaldo-Rückkehr,ORG,0.0,0.0,de,1
-Ministerp…,Ministerp…,ORG,0.15000000000000002,0.0,de,1
-Pittsburgh,Pittsburgh,ORG,-0.7,0.0,de,1
-AfD-Thema,AfD-Thema,ORG,0.0,0.0,de,1
-Brandmauer…,Brandmauer…,ORG,-0.10000000000000002,0.0,de,1
-RN-Vorsitzende,RN-Vorsitzende,ORG,0.0,0.0,de,1
-Countdown für Baby Nummer,Countdown für Baby Nummer,ORG,0.0,0.0,de,1
-Fußball-Nations-League,Fußball-Nations-League,ORG,0.0,0.0,de,1
-Statement,Statement,ORG,0.0,0.0,de,1
-al-Nass…,al-Nass…,ORG,-0.7,0.0,de,1
-Nationalmannschaft,Nationalmannschaft,ORG,-0.7,0.0,de,1
+Ermittler e…,Ermittler e…,ORG,0.0,0.0,de,1
 "Polizei
 ","Polizei
 ",ORG,1.0,0.0,de,1
-pi…,pi…,ORG,0.0,0.0,de,1
-The Telegraph,The Telegraph,ORG,1.0,0.0,de,1
-Linkspartei der Hauptstadt,Linkspartei der Hauptstadt,ORG,0.0,0.0,de,1
-Parlaments,Parlaments,ORG,0.0,0.0,de,1
-GB News,GB News,ORG,-1.0,0.0,de,1
-Israels Opposition,Israels Opposition,ORG,0.0,0.0,de,1
-KI-Risiken,KI-Risiken,ORG,0.0,0.0,de,1
-+++Laut,+++Laut,ORG,0.0,0.0,de,1
-+++ Russland,+++ Russland,ORG,-1.0,0.0,de,1
-Parlamentswahl +++,Parlamentswahl +++,ORG,-1.0,0.0,de,1
-ICE-Beamter,ICE-Beamter,ORG,0.0,0.0,de,1
-IG Metall,IG Metall,ORG,0.0,0.0,de,1
-fe…,fe…,ORG,0.0,0.0,de,1
-schwa…,schwa…,ORG,0.7,0.0,de,1
-Großraum Moskau,Großraum Moskau,ORG,-1.0,0.0,de,1
-Kanada,Kanada,ORG,0.0,0.0,de,1
-Mecklenburg-Vorpomm…,Mecklenburg-Vorpomm…,ORG,-0.7,0.0,de,1
-Kirche,Kirche,ORG,-0.7,0.0,de,1
-Christdemokraten,Christdemokraten,ORG,0.0,0.0,de,1
-TV-Pool,TV-Pool,ORG,0.0,0.0,de,1
-Trump TV,Trump TV,ORG,0.0,0.0,de,1
-ROPI,ROPI,ORG,0.0,0.0,de,1
-Parlamentswahl +++ Ukraine,Parlamentswahl +++ Ukraine,ORG,-1.0,0.0,de,1
-Amerikas Bombardements,Amerikas Bombardements,ORG,0.0,0.0,de,1
-AfD orientier…,AfD orientier…,ORG,0.0,0.0,de,1
-Id…,Id…,ORG,0.0,0.0,de,1
-Bundes…,Bundes…,ORG,0.0,0.0,de,1
-MSNBC,MSNBC,ORG,-1.0,0.0,de,1
-Die Action,Die Action,ORG,0.85,0.0,de,1
-Bourne Identität,Bourne Identität,ORG,0.0,0.0,de,1
-Rechtsnationale Marine Le Pen,Rechtsnationale Marine Le Pen,ORG,-0.7,0.0,de,1
-Swan Song D…,Swan Song D…,ORG,0.0,0.0,de,1
-New York +++ Russland,New York +++ Russland,ORG,-1.0,0.0,de,1
-dts-Agentur,dts-Agentur,ORG,1.0,0.0,de,1
-B…,B…,ORG,-0.85,0.0,de,1
-Mecklenburg-Vorpommern,Mecklenburg-Vorpommern,ORG,0.0,0.0,de,1
-Schwarz-Rot,Schwarz-Rot,ORG,0.15000000000000002,0.0,de,1
-Bund fes…,Bund fes…,ORG,0.15000000000000002,0.0,de,1
-+++ARD-Hochrechnung,+++ARD-Hochrechnung,ORG,0.0,0.0,de,1
+Nationalmannschaft,Nationalmannschaft,ORG,-0.7,0.0,de,1
+Fußball-Nations-League,Fußball-Nations-League,ORG,0.0,0.0,de,1
+Ronaldo-Rückkehr,Ronaldo-Rückkehr,ORG,0.0,0.0,de,1
+Countdown für Baby Nummer,Countdown für Baby Nummer,ORG,0.0,0.0,de,1
+RN-Vorsitzende,RN-Vorsitzende,ORG,0.0,0.0,de,1
+Brandmauer…,Brandmauer…,ORG,-0.10000000000000002,0.0,de,1
+AfD-Thema,AfD-Thema,ORG,0.0,0.0,de,1
+Pittsburgh,Pittsburgh,ORG,-0.7,0.0,de,1
+Ministerp…,Ministerp…,ORG,0.15000000000000002,0.0,de,1
+Cleveland,Cleveland,ORG,0.0,0.0,de,1
+KINO,KINO,ORG,0.0,0.0,de,1
+Bundestags,Bundestags,ORG,0.0,0.0,de,1
+Dänemark,Dänemark,ORG,1.0,0.0,de,1
+WOW,WOW,ORG,0.0,0.0,de,1
+portugiesische Nationalelf,portugiesische Nationalelf,ORG,0.7,0.0,de,1
+Nations-League-Sp…,Nations-League-Sp…,ORG,0.0,0.0,de,1
+Central Criminal Court,Central Criminal Court,ORG,-1.0,0.0,de,1
+Trump-Umfeld!,Trump-Umfeld!,ORG,0.0,0.0,de,1
 MS NO…,MS NO…,ORG,0.0,0.0,de,1
-Congress…,Congress…,ORG,0.0,0.0,de,1
-Filmszenen!,Filmszenen!,ORG,0.0,0.0,de,1
-Prien,Prien,ORG,0.0,0.0,de,1
+e…,e…,ORG,0.0,0.0,de,1
+sozialdemokratischen Lagers,sozialdemokratischen Lagers,ORG,0.0,0.0,de,1
+Trump Jr.,Trump Jr.,ORG,0.0,0.0,de,1
+Ari…,Ari…,ORG,0.0,0.0,de,1
+Energie-Waffenruhe,Energie-Waffenruhe,ORG,0.0,0.0,de,1
+CDU-Spitze,CDU-Spitze,ORG,0.0,0.0,de,1
+FC Neftchi Fergana,FC Neftchi Fergana,ORG,0.0,0.0,de,1
+Bush-Familie,Bush-Familie,ORG,0.0,0.0,de,1
+Zentrum,Zentrum,ORG,0.0,0.0,de,1
+ZDF Florian Schroeder,ZDF Florian Schroeder,ORG,0.0,0.0,de,1
+ÖRR,ÖRR,ORG,0.0,0.0,de,1
+di…,di…,ORG,0.0,0.0,de,1
+Guilfoyle ge…,Guilfoyle ge…,ORG,0.0,0.0,de,1
+NBC News u…,NBC News u…,ORG,0.0,0.0,de,1
+US-Medienberichten,US-Medienberichten,ORG,0.0,0.0,de,1
+Sams…,Sams…,ORG,0.0,0.0,de,1
+Republikanischen Partei,Republikanischen Partei,ORG,0.0,0.0,de,1
+FC Augsburg,FC Augsburg,ORG,0.0,0.0,de,1
+Bundesliga-Rekord,Bundesliga-Rekord,ORG,0.0,0.0,de,1
+FC,FC,ORG,0.0,0.0,de,1
+Neuer-Blackout!,Neuer-Blackout!,ORG,0.0,0.0,de,1
+AfD-Unterstützer,AfD-Unterstützer,ORG,0.0,0.0,de,1
+Deutsche Presse-Agentur,Deutsche Presse-Agentur,ORG,0.0,0.0,de,1
+verurteil…,verurteil…,ORG,0.0,0.0,de,1
+Mietvertrags,Mietvertrags,ORG,0.0,0.0,de,1
+Podcast Lanz + Precht,Podcast Lanz + Precht,ORG,-1.0,0.0,de,1
+The Altruists,The Altruists,ORG,0.0,0.0,de,1
+Ex-Klub Dr,Ex-Klub Dr,ORG,0.0,0.0,de,1
+Dynamo,Dynamo,ORG,0.0,0.0,de,1
+Ex-Klub Dynamo Dresden,Ex-Klub Dynamo Dresden,ORG,-0.15000000000000002,0.0,de,1
+Kabinen-Gaudi!,Kabinen-Gaudi!,ORG,0.0,0.0,de,1
+Ex-Klub Dynamo,Ex-Klub Dynamo,ORG,0.0,0.0,de,1
+Fußball-Nationalmannschaft,Fußball-Nationalmannschaft,ORG,0.5666666666666667,0.0,de,1
+Portugal!,Portugal!,ORG,0.0,0.0,de,1
+Superstar,Superstar,ORG,0.0,0.0,de,1
+Zauberschülers,Zauberschülers,ORG,-1.0,0.0,de,1
+Ukraine-Krieges,Ukraine-Krieges,ORG,0.0,0.0,de,1
+Partons…,Partons…,ORG,0.0,0.0,de,1
+EU-Zahlen,EU-Zahlen,ORG,0.0,0.0,de,1
+gel…,gel…,ORG,0.0,0.0,de,1
 Ex-Linken-Chef,Ex-Linken-Chef,ORG,1.0,0.0,de,1
 Zurich Film Festival,Zurich Film Festival,ORG,0.7,0.0,de,1
-Zauberschülers,Zauberschülers,ORG,-1.0,0.0,de,1
 Bono,Bono,ORG,0.0,0.0,de,1
+rechtsnationalen Rassemblement National,rechtsnationalen Rassemblement National,ORG,0.0,0.0,de,1
 ebi,ebi,ORG,0.0,0.0,de,1
 IMAGO/ZUMA Wire,IMAGO/ZUMA Wire,ORG,0.7,0.0,de,1
+Prien,Prien,ORG,0.0,0.0,de,1
 UN-Generalversammlung,UN-Generalversammlung,ORG,0.0,0.0,de,1
-EU-Zahlen,EU-Zahlen,ORG,0.0,0.0,de,1
 Mittwoc…,Mittwoc…,ORG,0.0,0.0,de,1
 BESuch,BESuch,ORG,0.0,0.0,de,1
+Morgan,Morgan,ORG,1.0,0.0,de,1
+HeidiFest,HeidiFest,ORG,0.0,0.0,de,1
+Dakota …,Dakota …,ORG,0.0,0.0,de,1
+Interviews ge,Interviews ge,ORG,0.0,0.0,de,1
+Daily Mirror,Daily Mirror,ORG,0.0,0.0,de,1
+SPD-Bürgermeister,SPD-Bürgermeister,ORG,0.0,0.0,de,1
+Green Bay Packers lehr,Green Bay Packers lehr,ORG,0.0,0.0,de,1
+Football-Kolumne,Football-Kolumne,ORG,0.0,0.0,de,1
+he…,he…,ORG,0.7,0.0,de,1
+Supe…,Supe…,ORG,0.0,0.0,de,1
+wa…,wa…,ORG,0.0,0.0,de,1
+Ukr…,Ukr…,ORG,0.0,0.0,de,1
+UN-Vollversammlung,UN-Vollversammlung,ORG,0.0,0.0,de,1
+UN-Generaldebatte,UN-Generaldebatte,ORG,0.0,0.0,de,1
+Royal Family zusam…,Royal Family zusam…,ORG,0.0,0.0,de,1
+Congress…,Congress…,ORG,0.0,0.0,de,1
+Amerikas Bombardements,Amerikas Bombardements,ORG,0.0,0.0,de,1
 Willkommensgru…,Willkommensgru…,ORG,0.0,0.0,de,1
 Klum-Klüngel,Klum-Klüngel,ORG,1.0,0.0,de,1
 Song e…,Song e…,ORG,0.0,0.0,de,1
+Paris Fashion Week,Paris Fashion Week,ORG,0.0,0.0,de,1
+LePens,LePens,ORG,0.0,0.0,de,1
+Charts,Charts,ORG,0.0,0.0,de,1
+Skandal-Buch,Skandal-Buch,ORG,0.0,0.0,de,1
+Fernsehwelt,Fernsehwelt,ORG,0.0,0.0,de,1
+BookTok-Trend,BookTok-Trend,ORG,0.0,0.0,de,1
+Buckingham Palast,Buckingham Palast,ORG,0.0,0.0,de,1
+Diana-Buch,Diana-Buch,ORG,-1.0,0.0,de,1
+Reformstau,Reformstau,ORG,0.0,0.0,de,1
+Bundesminister für Arbeit und Soziales,Bundesminister für Arbeit und Soziales,ORG,0.0,0.0,de,1
+US-Basis +++,US-Basis +++,ORG,0.85,0.0,de,1
+Co-Star Sandra Hüller,Co-Star Sandra Hüller,ORG,0.0,0.0,de,1
+Parte…,Parte…,ORG,-1.0,0.0,de,1
+First Ladys,First Ladys,ORG,0.0,0.0,de,1
+L'Oréal Paris,L'Oréal Paris,ORG,0.7,0.0,de,1
+Houston Texans,Houston Texans,ORG,0.0,0.0,de,1
 England…,England…,ORG,-0.35,0.0,de,1
-gel…,gel…,ORG,0.0,0.0,de,1
-Partons…,Partons…,ORG,0.0,0.0,de,1
-Royal Family zusam…,Royal Family zusam…,ORG,0.0,0.0,de,1
-Football-Kolumne,Football-Kolumne,ORG,0.0,0.0,de,1
-UN-Generaldebatte,UN-Generaldebatte,ORG,0.0,0.0,de,1
-UN-Vollversammlung,UN-Vollversammlung,ORG,0.0,0.0,de,1
-Ukr…,Ukr…,ORG,0.0,0.0,de,1
-wa…,wa…,ORG,0.0,0.0,de,1
-Supe…,Supe…,ORG,0.0,0.0,de,1
-he…,he…,ORG,0.7,0.0,de,1
-Green Bay Packers lehr,Green Bay Packers lehr,ORG,0.0,0.0,de,1
-Ukraine-Krieges,Ukraine-Krieges,ORG,0.0,0.0,de,1
-SPD-Bürgermeister,SPD-Bürgermeister,ORG,0.0,0.0,de,1
-Daily Mirror,Daily Mirror,ORG,0.0,0.0,de,1
-Interviews ge,Interviews ge,ORG,0.0,0.0,de,1
-Dakota …,Dakota …,ORG,0.0,0.0,de,1
-HeidiFest,HeidiFest,ORG,0.0,0.0,de,1
-Morgan,Morgan,ORG,1.0,0.0,de,1
-ZDF-Mediathek,ZDF-Mediathek,ORG,1.0,0.0,de,1
+GNTM,GNTM,ORG,0.0,0.0,de,1
+starbese…,starbese…,ORG,0.0,0.0,de,1
+VMA,VMA,ORG,0.0,0.0,de,1
+Zusammenfassu…,Zusammenfassu…,ORG,0.0,0.0,de,1
+The Fate of Opheli…,The Fate of Opheli…,ORG,0.7,0.0,de,1
+Musikvideos,Musikvideos,ORG,1.0,0.0,de,1
+US-Popstar,US-Popstar,ORG,0.0,0.0,de,1
+rechtspopulistische Partei Rassemblement National,rechtspopulistische Partei Rassemblement National,ORG,0.0,0.0,de,1
+Senats,Senats,ORG,0.0,0.0,de,1
+rechtsnationale Rassemblement National,rechtsnationale Rassemblement National,ORG,0.0,0.0,de,1
+Parlaments,Parlaments,ORG,0.0,0.0,de,1
+GB News,GB News,ORG,-1.0,0.0,de,1
+Israels Opposition,Israels Opposition,ORG,0.0,0.0,de,1
+Filmszenen!,Filmszenen!,ORG,0.0,0.0,de,1
+US-Talkshow,US-Talkshow,ORG,0.0,0.0,de,1
