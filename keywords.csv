@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Robert Pattinson',de,unknown,#111111,#111111,3,0.490698945032
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
@@ -14,8 +13,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Le Pen',de,Frankreich,#e8e808,#e8e808,3,0.472082047266
 'Manuela Schwesig',de,unknown,#111111,#111111,3,0.471284784085
 'Natalie Harp',de,unknown,#111111,#111111,3,0.467287303597
+'James Bond',de,unknown,#111111,#111111,3,0.466642648091
 'Andy Burnham',de,unknown,#111111,#111111,3,0.466519447955
-'James Bond',de,unknown,#111111,#111111,3,0.465938735894
 'Earl Spencer',de,unknown,#111111,#111111,2,0.464339853179
 'Todd Blanche',de,unknown,#111111,#111111,3,0.463992237879
 'Taylor Swift',de,USA,#18e8e8,#18e8e8,3,0.463416461572
@@ -206,6 +205,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Markus Lanz',de,Deutschland,#11dd44,#11dd44,3,0.426849730509
 'Dricus Du Plessis',de,unknown,#111111,#111111,1,0.426808511530
 'Brendan Carr',de,unknown,#111111,#111111,1,0.426672023127
+'Robert Pattinson',de,unknown,#111111,#111111,3,0.426593292823
 'Jérôme Guedj',de,unknown,#111111,#111111,1,0.426580020758
 'Chris Van Hollen',de,unknown,#111111,#111111,1,0.426546067202
 'Philippe Brun',de,unknown,#111111,#111111,1,0.426444566264
