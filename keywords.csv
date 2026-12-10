@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Dominique de Villepin',de,unknown,#111111,#111111,2,0.504019277593
 'Amanda Nunes',de,unknown,#111111,#111111,2,0.501531227754
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
@@ -191,6 +190,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Chris Murphy',de,unknown,#111111,#111111,1,0.428508761803
 'Amélie de Montchalin',de,unknown,#111111,#111111,1,0.428495491464
 'Kayla Harrison',de,unknown,#111111,#111111,1,0.428471671976
+'Dominique de Villepin',de,unknown,#111111,#111111,1,0.428416445954
 'Yadong Song',de,unknown,#111111,#111111,1,0.428392777509
 'David Amiel',de,unknown,#111111,#111111,1,0.428354875720
 'Christina Ricci',de,unknown,#111111,#111111,1,0.428220721672
