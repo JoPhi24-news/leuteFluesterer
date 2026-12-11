@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Amanda Nunes',de,unknown,#111111,#111111,2,0.501531227754
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
@@ -215,6 +214,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jérôme Guedj',de,unknown,#111111,#111111,1,0.426580020758
 'Chris Van Hollen',de,unknown,#111111,#111111,1,0.426546067202
 'Philippe Brun',de,unknown,#111111,#111111,1,0.426444566264
+'Amanda Nunes',de,unknown,#111111,#111111,1,0.426301543591
 'Elisha Ellison',de,unknown,#111111,#111111,1,0.426116020383
 'Song Yadong',de,unknown,#111111,#111111,1,0.426088324915
 'Javier Mendez',de,unknown,#111111,#111111,1,0.426049535844
