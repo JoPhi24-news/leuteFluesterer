@@ -77,6 +77,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Swan Song',de,unknown,#111111,#111111,2,0.443536642795
 'Dick Cheney',de,USA,#18e8e8,#18e8e8,2,0.443209739715
 'Elon Musk',de,USA,#18e8e8,#18e8e8,3,0.442614766578
+'Jean Silva',de,unknown,#111111,#111111,2,0.442535100818
 'Mario Adorf',de,unknown,#111111,#111111,3,0.442521214081
 'My Sister',de,unknown,#111111,#111111,2,0.442406703220
 'Andrea Berg',de,unknown,#111111,#111111,1,0.441815171965
@@ -142,7 +143,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nanon Williams',de,unknown,#111111,#111111,1,0.432214722713
 'Geraldo Rivera',de,unknown,#111111,#111111,1,0.432202047281
 'Movsar Evloev',de,unknown,#111111,#111111,1,0.432139486274
-'Jean Silva',de,unknown,#111111,#111111,1,0.432041259786
 'Sergei Pavlovich',de,unknown,#111111,#111111,1,0.431943504348
 'Diego Lopes',de,unknown,#111111,#111111,1,0.431828949643
 'María Corina Machado',de,unknown,#111111,#111111,2,0.431749644085
@@ -901,12 +901,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Joaquim Valente',de,unknown,#111111,#111111,1,0.293285297355
 'Lawrence Jones',de,unknown,#111111,#111111,1,0.292846050533
 'Jacoby Brissett',de,unknown,#111111,#111111,1,0.292819529599
+'Jean-Luc Mélenchon',de,unknown,#111111,#111111,1,0.292747781911
 'Tom Brady',de,unknown,#111111,#111111,1,0.292527684409
 'Melinda Gates',de,USA,#18e8e8,#18e8e8,2,0.292520929862
 'Ursula von der Leyen',de,EU,#bbff33,#bbff33,3,0.292433924217
 'Geert Wilders',de,Niederlande,#33ffbb,#33ffbb,2,0.292104477972
 'Norbert Röttgen',de,Deutschland,#11dd44,#11dd44,2,0.292075331741
-'Jean-Luc Mélenchon',de,unknown,#111111,#111111,1,0.291724517180
 'Putin',de,Russland,#e81818,#e81818,3,0.290775637181
 'Martin Scorsese',de,USA,#18e8e8,#18e8e8,2,0.290506965818
 'Peter Breuer',de,unknown,#111111,#111111,1,0.289662084203
