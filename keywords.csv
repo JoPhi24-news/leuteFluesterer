@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Jacques Chirac',de,unknown,#111111,#111111,2,0.506835189639
+'Jacques Chirac',de,unknown,#111111,#111111,2,0.539002873336
 'Jiri Prochazka',de,unknown,#111111,#111111,2,0.503931480325
 'Eugene Bareman',de,unknown,#111111,#111111,2,0.502401443050
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
@@ -180,6 +180,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Elie Favrot',de,unknown,#111111,#111111,1,0.429362325869
 'Michele Singer Reiner',de,unknown,#111111,#111111,2,0.429285768117
 'Noël Barrot',de,unknown,#111111,#111111,3,0.429264245337
+'Dominique de Villepin',de,unknown,#111111,#111111,1,0.429194270504
 'Alexandre Pantoja',de,unknown,#111111,#111111,1,0.429144234001
 'Dakota Ditcheva',de,unknown,#111111,#111111,1,0.429143265089
 'Dillon Danis',de,unknown,#111111,#111111,1,0.429110206043
@@ -193,7 +194,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Chris Murphy',de,unknown,#111111,#111111,1,0.428508761803
 'Amélie de Montchalin',de,unknown,#111111,#111111,1,0.428495491464
 'Kayla Harrison',de,unknown,#111111,#111111,1,0.428471671976
-'Dominique de Villepin',de,unknown,#111111,#111111,1,0.428416445954
 'Yadong Song',de,unknown,#111111,#111111,1,0.428392777509
 'David Amiel',de,unknown,#111111,#111111,1,0.428354875720
 'Christina Ricci',de,unknown,#111111,#111111,1,0.428220721672
@@ -447,6 +447,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Mo Lewis',de,USA,#18e8e8,#18e8e8,1,0.368604473007
 'Richard David Precht',de,Deutschland,#11dd44,#11dd44,2,0.368248872640
 'Paul Konerko',de,USA,#18e8e8,#18e8e8,1,0.368176078984
+'Emmanuel Macron',de,Frankreich,#e8e808,#e8e808,3,0.368124744427
 'Mark Cuban',de,USA,#18e8e8,#18e8e8,1,0.368032560177
 'Quand Harry',de,unknown,#111111,#111111,1,0.368021068580
 'Monique Barbut',de,unknown,#111111,#111111,1,0.367901252482
@@ -456,7 +457,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Herb Dean',de,unknown,#111111,#111111,1,0.367680260075
 'Sarah Kellen',de,unknown,#111111,#111111,1,0.367680099343
 'Ian Machado Garry',de,unknown,#111111,#111111,1,0.367492694792
-'Emmanuel Macron',de,Frankreich,#e8e808,#e8e808,3,0.367231037301
 'Jen Psaki',de,unknown,#111111,#111111,1,0.367099822494
 'Gigi Hadid',de,USA,#18e8e8,#18e8e8,1,0.366998126098
 'Mark Consuelos',de,unknown,#111111,#111111,1,0.366934934617
@@ -899,13 +899,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kim Jong Un',de,NordKorea,#4811f1,#4811f1,3,0.294391014951
 'Winston Churchill',de,UK,#e838e8,#e838e8,2,0.294214558840
 'Angelina Jolie',de,USA,#18e8e8,#18e8e8,2,0.293974687573
+'Jean-Luc Mélenchon',de,unknown,#111111,#111111,1,0.293769420095
 'Peregrine Pearson',de,UK,#e838e8,#e838e8,1,0.293705565052
 'Prinz Heinrich XIII',de,Deutschland,#11dd44,#11dd44,1,0.293638161736
 'Jim Jordan',de,unknown,#111111,#111111,1,0.293333939277
 'Joaquim Valente',de,unknown,#111111,#111111,1,0.293285297355
 'Lawrence Jones',de,unknown,#111111,#111111,1,0.292846050533
 'Jacoby Brissett',de,unknown,#111111,#111111,1,0.292819529599
-'Jean-Luc Mélenchon',de,unknown,#111111,#111111,1,0.292747781911
 'Tom Brady',de,unknown,#111111,#111111,1,0.292527684409
 'Melinda Gates',de,USA,#18e8e8,#18e8e8,2,0.292520929862
 'Ursula von der Leyen',de,EU,#bbff33,#bbff33,3,0.292433924217
@@ -1066,9 +1066,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Tony Bennett',de,USA,#18e8e8,#18e8e8,1,0.238876182349
 'Nancy Faeser',de,Deutschland,#11dd44,#11dd44,3,0.238342388363
 'Leandro De Niro Rodriguez',de,USA,#18e8e8,#18e8e8,1,0.237904387588
+'Éric Ciotti',de,Frankreich,#e8e808,#e8e808,2,0.237773631303
 'Hun Sen',de,Kambodscha,#ff33bb,#ff33bb,1,0.237398915225
 'Giorgia Meloni',de,Italien,#7722cc,#7722cc,3,0.236506144687
-'Éric Ciotti',de,Frankreich,#e8e808,#e8e808,2,0.235563171769
 'Stephan Harbarth',de,Deutschland,#11dd44,#11dd44,1,0.234611867592
 'Saskia Esken',de,Deutschland,#11dd44,#11dd44,3,0.234208401815
 'Boris Pistorius',de,Deutschland,#11dd44,#11dd44,3,0.233482877808
