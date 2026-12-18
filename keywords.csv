@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Eugene Bareman',de,unknown,#111111,#111111,2,0.502401443050
 'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
@@ -210,6 +209,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Christian Bale',de,unknown,#111111,#111111,1,0.427120103512
 'Nassourdine Imavov',de,unknown,#111111,#111111,1,0.427105525660
 'Boris Vallaud',de,Frankreich,#e8e808,#e8e808,1,0.427061193592
+'Eugene Bareman',de,unknown,#111111,#111111,1,0.427041226592
 'Ségolène Royal',de,unknown,#111111,#111111,1,0.426925958477
 'Markus Lanz',de,Deutschland,#11dd44,#11dd44,3,0.426849730509
 'Dricus Du Plessis',de,unknown,#111111,#111111,1,0.426808511530
