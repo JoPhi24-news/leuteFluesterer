@@ -56,10 +56,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ulrich Siegmund',de,Deutschland,#11dd44,#11dd44,3,0.449785675252
 'Marco Rubio',de,USA,#18e8e8,#18e8e8,3,0.449548603391
 'Maria Corina Machado',de,Venezuela,#aa3399,#aa3399,1,0.449038405010
+'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.448977427277
 'Joe Rogan',de,unknown,#111111,#111111,3,0.448790508145
-'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.448238469629
 'Thomas Müller',de,unknown,#111111,#111111,3,0.447851998456
 'Andrew Windsor',de,unknown,#111111,#111111,3,0.447726542366
+'Tulsi Gabbard',de,unknown,#111111,#111111,2,0.447434706776
 'Jon Ossoff',de,unknown,#111111,#111111,2,0.447310152495
 'Andrew Mountbatten Windsor',de,unknown,#111111,#111111,2,0.447092422373
 'Bari Weiss',de,unknown,#111111,#111111,2,0.446988930110
@@ -101,7 +102,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Casey Wasserman',de,unknown,#111111,#111111,1,0.438040141383
 'Kaitlan Collins',de,unknown,#111111,#111111,2,0.437968755831
 'Keir Starmer',de,unknown,#111111,#111111,3,0.437940809389
-'Tulsi Gabbard',de,unknown,#111111,#111111,2,0.437805502089
 'Nicolás Maduro',de,unknown,#111111,#111111,3,0.437359574230
 'RFK Jr',de,USA,#18e8e8,#18e8e8,2,0.437095897533
 'Dianas Bruder',de,unknown,#111111,#111111,3,0.436855575031
