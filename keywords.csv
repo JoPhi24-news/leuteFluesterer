@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Dolly Parton',de,unknown,#111111,#111111,3,0.480701306198
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
 'König Charles III',de,UK,#e838e8,#e838e8,3,0.478826554421
@@ -308,6 +307,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lauren Boebert',de,USA,#18e8e8,#18e8e8,2,0.408984767319
 'Charles Kushner',de,unknown,#111111,#111111,1,0.408966233405
 'Justin Bieber',de,Kanada,#ffaabb,#ffaabb,1,0.408832736582
+'Dolly Parton',de,unknown,#111111,#111111,2,0.408596740268
 'Sebastian Hille',de,unknown,#111111,#111111,2,0.408401632949
 'Frank-Ronald Bischoff',de,Deutschland,#11dd44,#11dd44,1,0.408123595126
 'Andrew Mountbatten-Windsor',de,unknown,#111111,#111111,2,0.408083833060
