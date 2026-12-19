@@ -63,7 +63,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jon Ossoff',de,unknown,#111111,#111111,2,0.447310152495
 'Andrew Mountbatten Windsor',de,unknown,#111111,#111111,2,0.447092422373
 'Bari Weiss',de,unknown,#111111,#111111,2,0.446988930110
-'Kash Patel',de,unknown,#111111,#111111,3,0.446916276017
 'Katie Zacharia',de,unknown,#111111,#111111,3,0.446509495345
 'Nick Reiner',de,unknown,#111111,#111111,2,0.446124101428
 'Usha Vance',de,unknown,#111111,#111111,1,0.446052362821
@@ -410,6 +409,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Karim Benzema',de,Frankreich,#e8e808,#e8e808,3,0.380302120527
 'Veronika Grimm',de,Deutschland,#11dd44,#11dd44,1,0.380203765266
 'Queen Camilla',de,UK,#e838e8,#e838e8,3,0.380051399167
+'Kash Patel',de,unknown,#111111,#111111,1,0.379879224614
 'James Gunn',de,USA,#18e8e8,#18e8e8,1,0.379283175466
 'Prinz Archie',de,UK,#e838e8,#e838e8,2,0.378631323449
 'James Talarico',de,unknown,#111111,#111111,1,0.378387638700
