@@ -117,6 +117,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ali Khamenei',de,unknown,#111111,#111111,3,0.434058732625
 'Jake Reiner',de,unknown,#111111,#111111,2,0.433965609440
 'Will Ferrell',de,unknown,#111111,#111111,1,0.433827866621
+'Tim Walz',de,unknown,#111111,#111111,2,0.433496358674
 'Valentina Shevchenko',de,unknown,#111111,#111111,1,0.433450392674
 'David Lisnard',de,unknown,#111111,#111111,1,0.433375315739
 'Carlos Ulberg',de,unknown,#111111,#111111,1,0.433248120104
@@ -360,7 +361,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'LeBron James',de,USA,#18e8e8,#18e8e8,3,0.392120790560
 'Eric Dane',de,unknown,#111111,#111111,1,0.391967045525
 'John M. Martinis',de,USA,#18e8e8,#18e8e8,1,0.391940467051
-'Tim Walz',de,unknown,#111111,#111111,1,0.391819157263
 'Sanae Takaichi',de,Japan,#aa9933,#aa9933,3,0.391488671137
 'Mark Kelly',de,unknown,#111111,#111111,1,0.391008204779
 'Kendrick Lamar',de,USA,#18e8e8,#18e8e8,2,0.390962136421
@@ -433,13 +433,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Stefan Aust',de,Deutschland,#11dd44,#11dd44,1,0.374321916751
 'Susumu Kitagawa',de,Japan,#aa9933,#aa9933,1,0.372968218130
 'Alan Jackson',de,unknown,#111111,#111111,1,0.372233265990
+'Alex Pretti',de,unknown,#111111,#111111,1,0.371312722035
 'Jack Lang',de,unknown,#111111,#111111,2,0.371004070619
 'King Charles III',de,UK,#e838e8,#e838e8,2,0.370214710674
 'Jennifer Morgan',de,Deutschland,#11dd44,#11dd44,1,0.370168669350
 'Sam Altman',de,USA,#18e8e8,#18e8e8,3,0.370001019264
 'Lars Klingbeil',de,Deutschland,#11dd44,#11dd44,3,0.369710676994
 'Mary Brunkow',de,USA,#18e8e8,#18e8e8,1,0.369538163397
-'Alex Pretti',de,unknown,#111111,#111111,1,0.369535377887
 'Volker Wieland',de,Deutschland,#11dd44,#11dd44,1,0.369436257948
 'Jamieson Greer',de,unknown,#111111,#111111,1,0.369313878790
 'Mo Lewis',de,USA,#18e8e8,#18e8e8,1,0.368604473007
