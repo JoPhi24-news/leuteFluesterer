@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.480520464959
+'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.527030828852
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
 'König Charles III',de,UK,#e838e8,#e838e8,3,0.478826554421
 'Liveblog USA',de,unknown,#111111,#111111,3,0.478723882933
@@ -247,6 +247,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hoda Kotb',de,unknown,#111111,#111111,2,0.421236576667
 'Sandy Hook',de,USA,#18e8e8,#18e8e8,1,0.421059979679
 'Johann Wadephul',de,Deutschland,#11dd44,#11dd44,3,0.420971494143
+'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.420592236195
 'Prinzessin Diana',de,UK,#e838e8,#e838e8,2,0.420494671628
 'Amélie de Montchalin',de,unknown,#111111,#111111,2,0.420458697700
 'Dua Lipa',de,UK,#e838e8,#e838e8,3,0.420383012909
@@ -316,7 +317,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bruna Ferreira',de,unknown,#111111,#111111,1,0.405112996966
 'Kim Kardashian',de,USA,#18e8e8,#18e8e8,3,0.404558909393
 'Callum Turner',de,UK,#e838e8,#e838e8,2,0.404100074962
-'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.403580357778
 'Michele Reiner',de,unknown,#111111,#111111,1,0.403471082934
 'John Fetterman',de,unknown,#111111,#111111,2,0.403409988678
 'Zohran Mamdani',de,USA,#18e8e8,#18e8e8,1,0.402968301335
@@ -644,11 +644,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Alberto Núñez Feijóo',de,Spanien,#1144aa,#1144aa,2,0.336144572063
 'Königin Camilla',de,UK,#e838e8,#e838e8,2,0.335849257621
 'Stockton Rush',de,USA,#18e8e8,#18e8e8,3,0.335685844193
+'Jan Böhmermann',de,Deutschland,#11dd44,#11dd44,3,0.335147773985
 'Jerry Seinfeld',de,USA,#18e8e8,#18e8e8,1,0.335118759698
 'Adolf Hitler',de,Deutschland,#11dd44,#11dd44,3,0.335068911946
 'Angela Merkel',de,Deutschland,#11dd44,#11dd44,3,0.335043764446
 'Pedro Sánchez',de,Spanien,#1144aa,#1144aa,2,0.334395175667
-'Jan Böhmermann',de,Deutschland,#11dd44,#11dd44,3,0.334195165210
 'Oliver Anthony',de,USA,#18e8e8,#18e8e8,1,0.333988588800
 'Rupert Murdoch',de,Australien,#99aa33,#99aa33,1,0.333821629004
 'Jeff Ross',de,USA,#18e8e8,#18e8e8,2,0.333705848340
@@ -808,6 +808,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Devon Archer',de,unknown,#111111,#111111,1,0.310041952249
 'Sean Hannity',de,unknown,#111111,#111111,1,0.310019685268
 'Andrew Cuomo',de,USA,#18e8e8,#18e8e8,1,0.310004494944
+'Kevin Hart',de,USA,#18e8e8,#18e8e8,3,0.309894818268
 'Drake Maye',de,unknown,#111111,#111111,1,0.309891826835
 'Mindy Kaling',de,unknown,#111111,#111111,1,0.309883617097
 'Buzz Aldrin',de,USA,#18e8e8,#18e8e8,1,0.309879240715
@@ -816,7 +817,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Sunny Hostin',de,unknown,#111111,#111111,1,0.309200073287
 'François Braun',de,unknown,#111111,#111111,1,0.309100527042
 'Chris Kirkpatrick',de,unknown,#111111,#111111,1,0.309065915138
-'Kevin Hart',de,USA,#18e8e8,#18e8e8,3,0.308899368814
 'Roman Pacino',de,unknown,#111111,#111111,1,0.308644020139
 'Premier ministre',de,unknown,#111111,#111111,1,0.308546290121
 'Pierre Farandou',de,Frankreich,#e8e808,#e8e808,1,0.308520631764
@@ -949,9 +949,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Margot Robbie',de,unknown,#111111,#111111,1,0.276553201320
 'James Cameron',de,USA,#18e8e8,#18e8e8,1,0.276122176969
 'Antonio Brown',de,unknown,#111111,#111111,1,0.275540309588
+'Dwayne Johnson',de,unknown,#111111,#111111,1,0.275255821827
 'Stanislaw Petrow',de,unknown,#111111,#111111,1,0.275020355610
 'Recep Tayyip Erdoan',de,Türkei,#4411ee,#4411ee,2,0.274622086667
-'Dwayne Johnson',de,unknown,#111111,#111111,1,0.274205341389
 'Tino Chrupalla',de,Deutschland,#11dd44,#11dd44,3,0.273928048685
 'Sam Bankman-Fried',de,unknown,#111111,#111111,1,0.273680974211
 'Markus Krebber',de,Deutschland,#11dd44,#11dd44,2,0.273364356198
