@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Bill Kaulitz',de,unknown,#111111,#111111,3,0.565247395817
+'Bill Kaulitz',de,unknown,#111111,#111111,3,0.588393911444
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.552928274524
 'Shara Magomedov',de,unknown,#111111,#111111,2,0.509174566399
 'Chael Sonnen',de,unknown,#111111,#111111,2,0.507030038089
@@ -107,6 +107,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Casey Wasserman',de,unknown,#111111,#111111,1,0.438040141383
 'Kaitlan Collins',de,unknown,#111111,#111111,2,0.437968755831
 'Keir Starmer',de,unknown,#111111,#111111,3,0.437940809389
+'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.437687043939
 'Nicolás Maduro',de,unknown,#111111,#111111,3,0.437359574230
 'RFK Jr',de,USA,#18e8e8,#18e8e8,2,0.437095897533
 'Dianas Bruder',de,unknown,#111111,#111111,3,0.436855575031
@@ -164,7 +165,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Fabrice Aidan',de,unknown,#111111,#111111,1,0.431237406328
 'Karol G',de,Kolumbien,#3355dd,#3355dd,1,0.431101111006
 'Lil Yachty',de,USA,#18e8e8,#18e8e8,1,0.430959376672
-'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.430782295648
 'Trevor Phillips',de,unknown,#111111,#111111,2,0.430747478606
 'Chris Cuomo',de,unknown,#111111,#111111,1,0.430603242396
 'Alejandro González Iñárritu',de,unknown,#111111,#111111,1,0.430512710557
@@ -796,6 +796,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ainsley Earhardt',de,unknown,#111111,#111111,1,0.312178294602
 'Mathias Döpfner',de,Deutschland,#11dd44,#11dd44,1,0.312173128859
 'Aubrey Plaza',de,unknown,#111111,#111111,1,0.312123935117
+'Kevin Hart',de,USA,#18e8e8,#18e8e8,3,0.311880781715
 'Affaire Epstein',de,unknown,#111111,#111111,1,0.311836049660
 'Robert Downey Jr',de,unknown,#111111,#111111,2,0.311688762803
 'Yves Bournazel',de,Frankreich,#e8e808,#e8e808,1,0.311683356333
@@ -804,7 +805,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Olivier Marleix',de,Frankreich,#e8e808,#e8e808,2,0.311384365994
 "'Dwayne ""The Rock"" Johnson'",de,unknown,#111111,#111111,2,0.311360410276
 'Georg Gänswein',de,Deutschland,#11dd44,#11dd44,1,0.311276120085
-'Kevin Hart',de,USA,#18e8e8,#18e8e8,3,0.310888622821
 'Sarah Stier',de,unknown,#111111,#111111,1,0.310866891675
 'Duke Henri',de,Luxemburg,#dd3355,#dd3355,1,0.310608310712
 'Steffen Kotre',de,unknown,#111111,#111111,1,0.310593718750
@@ -836,6 +836,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ronna McDaniel',de,unknown,#111111,#111111,1,0.308092498551
 'Benjamin Hasselhorn',de,unknown,#111111,#111111,1,0.308087707205
 'Sergio Massa',de,unknown,#111111,#111111,1,0.308056569607
+'Barbara Schöneberger',de,Deutschland,#11dd44,#11dd44,3,0.307949416444
 'Leonardo da Vinci',de,Italien,#7722cc,#7722cc,2,0.307523361241
 'Salvador Dali',de,Spanien,#1144aa,#1144aa,1,0.307512545000
 'Jacques Doriot',de,unknown,#111111,#111111,1,0.307477450123
@@ -853,7 +854,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hugh Grant',de,unknown,#111111,#111111,1,0.306582026544
 'Kevin Kühnert',de,Deutschland,#11dd44,#11dd44,3,0.306267580113
 'Keith Kellogg',de,USA,#18e8e8,#18e8e8,1,0.306065892513
-'Barbara Schöneberger',de,Deutschland,#11dd44,#11dd44,3,0.305950455521
 'Ottmar Edenhofer',de,Deutschland,#11dd44,#11dd44,1,0.305593889903
 'Chris Christie',de,USA,#18e8e8,#18e8e8,1,0.305456307916
 'Vivek Ramaswamy',de,USA,#18e8e8,#18e8e8,1,0.305155633285
@@ -955,9 +955,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Larry Ellison',de,USA,#18e8e8,#18e8e8,2,0.277827658288
 'Königsgemahlin Camilla',de,UK,#e838e8,#e838e8,1,0.276595110921
 'Margot Robbie',de,unknown,#111111,#111111,1,0.276553201320
+'Dwayne Johnson',de,unknown,#111111,#111111,1,0.276304704804
 'James Cameron',de,USA,#18e8e8,#18e8e8,1,0.276122176969
 'Antonio Brown',de,unknown,#111111,#111111,1,0.275540309588
-'Dwayne Johnson',de,unknown,#111111,#111111,1,0.275255821827
 'Stanislaw Petrow',de,unknown,#111111,#111111,1,0.275020355610
 'Recep Tayyip Erdoan',de,Türkei,#4411ee,#4411ee,2,0.274622086667
 'Tino Chrupalla',de,Deutschland,#11dd44,#11dd44,3,0.273928048685
