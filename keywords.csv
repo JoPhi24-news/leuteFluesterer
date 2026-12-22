@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Bill Kaulitz',de,unknown,#111111,#111111,2,0.605687341603
+'Bill Kaulitz',de,unknown,#111111,#111111,3,0.565247395817
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.552928274524
 'Shara Magomedov',de,unknown,#111111,#111111,2,0.509174566399
 'Chael Sonnen',de,unknown,#111111,#111111,2,0.507030038089
@@ -164,6 +164,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Fabrice Aidan',de,unknown,#111111,#111111,1,0.431237406328
 'Karol G',de,Kolumbien,#3355dd,#3355dd,1,0.431101111006
 'Lil Yachty',de,USA,#18e8e8,#18e8e8,1,0.430959376672
+'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.430782295648
 'Trevor Phillips',de,unknown,#111111,#111111,2,0.430747478606
 'Chris Cuomo',de,unknown,#111111,#111111,1,0.430603242396
 'Alejandro González Iñárritu',de,unknown,#111111,#111111,1,0.430512710557
@@ -183,7 +184,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Elie Favrot',de,unknown,#111111,#111111,1,0.429362325869
 'Michele Singer Reiner',de,unknown,#111111,#111111,2,0.429285768117
 'Noël Barrot',de,unknown,#111111,#111111,3,0.429264245337
-'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.429231336354
 'Dominique de Villepin',de,unknown,#111111,#111111,1,0.429194270504
 'Alexandre Pantoja',de,unknown,#111111,#111111,1,0.429144234001
 'Dakota Ditcheva',de,unknown,#111111,#111111,1,0.429143265089
@@ -566,7 +566,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Christian Dürr',de,Deutschland,#11dd44,#11dd44,2,0.353510533558
 'James Cleverly',de,UK,#e838e8,#e838e8,3,0.353336520045
 'Papst Franziskus',de,Vatikan,#58b8e8,#58b8e8,3,0.353330422752
-'Britney Spears',de,USA,#18e8e8,#18e8e8,2,0.352404207175
+'Britney Spears',de,USA,#18e8e8,#18e8e8,2,0.353324729777
 'George Floyd',de,USA,#18e8e8,#18e8e8,2,0.352170971658
 'Martin Luther King',de,USA,#18e8e8,#18e8e8,2,0.351851685958
 'David Koch',de,USA,#18e8e8,#18e8e8,2,0.351497980293
