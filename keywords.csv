@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Bill Kaulitz',de,unknown,#111111,#111111,3,0.582366207000
-'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.552928274524
+'Bill Kaulitz',de,unknown,#111111,#111111,3,0.609060675041
+'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.553459001343
 'Shara Magomedov',de,unknown,#111111,#111111,2,0.509174566399
 'Chael Sonnen',de,unknown,#111111,#111111,2,0.507030038089
 'Ronda Rousey',de,unknown,#111111,#111111,2,0.506268754711
@@ -57,6 +57,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Stephen Colbert',de,USA,#18e8e8,#18e8e8,3,0.453006103624
 'Woody Allen',de,unknown,#111111,#111111,3,0.452728689640
 'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.452675306446
+'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.452600709567
 'David Letterman',de,unknown,#111111,#111111,2,0.452467696294
 'Caren Miosga',de,Deutschland,#11dd44,#11dd44,3,0.451797854330
 'Liveblog Ukrainekrieg',de,unknown,#111111,#111111,2,0.451635470360
@@ -90,7 +91,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Andrea Berg',de,unknown,#111111,#111111,1,0.441815171965
 'Lecornu II',de,Frankreich,#e8e808,#e8e808,2,0.441708343350
 'Daniel Hagari',de,unknown,#111111,#111111,1,0.441478744731
-'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.441470698279
 'Travis Kelce',de,USA,#18e8e8,#18e8e8,2,0.441264802932
 'Pierce Brosnan',de,unknown,#111111,#111111,2,0.441213746137
 'Michele Singer',de,unknown,#111111,#111111,1,0.441207301177
@@ -207,6 +207,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Gregory Rodrigues',de,unknown,#111111,#111111,1,0.427934343114
 'Piers Morgan',de,unknown,#111111,#111111,1,0.427912584740
 'Christophe Gleizes',de,unknown,#111111,#111111,1,0.427801086370
+'Markus Lanz',de,Deutschland,#11dd44,#11dd44,3,0.427630605744
 'Jorge Masvidal',de,unknown,#111111,#111111,1,0.427581199318
 'Bogdan Guskov',de,unknown,#111111,#111111,2,0.427496593168
 'Jack Della Maddalena',de,unknown,#111111,#111111,2,0.427478252158
@@ -216,7 +217,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Boris Vallaud',de,Frankreich,#e8e808,#e8e808,1,0.427061193592
 'Eugene Bareman',de,unknown,#111111,#111111,1,0.427041226592
 'Ségolène Royal',de,unknown,#111111,#111111,1,0.426925958477
-'Markus Lanz',de,Deutschland,#11dd44,#11dd44,3,0.426849730509
 'Dricus Du Plessis',de,unknown,#111111,#111111,1,0.426808511530
 'Brendan Carr',de,unknown,#111111,#111111,1,0.426672023127
 'Robert Pattinson',de,unknown,#111111,#111111,3,0.426593292823
@@ -561,12 +561,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Fabien Roussel',de,unknown,#111111,#111111,2,0.354770296051
 'Recep Tayyip Erdogan',de,Türkei,#4411ee,#4411ee,3,0.354412625078
 'Sohn Nick',de,unknown,#111111,#111111,2,0.354317754221
+'Britney Spears',de,USA,#18e8e8,#18e8e8,2,0.354243604834
 'Bill Gates',de,USA,#18e8e8,#18e8e8,3,0.353856251921
 'Ron Johnson',de,USA,#18e8e8,#18e8e8,1,0.353755646644
 'Christian Dürr',de,Deutschland,#11dd44,#11dd44,2,0.353510533558
 'James Cleverly',de,UK,#e838e8,#e838e8,3,0.353336520045
 'Papst Franziskus',de,Vatikan,#58b8e8,#58b8e8,3,0.353330422752
-'Britney Spears',de,USA,#18e8e8,#18e8e8,2,0.353324729777
 'George Floyd',de,USA,#18e8e8,#18e8e8,2,0.352170971658
 'Martin Luther King',de,USA,#18e8e8,#18e8e8,2,0.351851685958
 'David Koch',de,USA,#18e8e8,#18e8e8,2,0.351497980293
@@ -734,6 +734,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Malu Dreyer',de,Deutschland,#11dd44,#11dd44,2,0.320605932683
 'Francesca Albanese',de,Italien,#7722cc,#7722cc,2,0.319906598401
 'Chez Krömer',de,Deutschland,#11dd44,#11dd44,1,0.319800306197
+'Justin Timberlake',de,unknown,#111111,#111111,1,0.319666091105
 'George Clooney',de,USA,#18e8e8,#18e8e8,2,0.319327175338
 'Hubert Aiwanger',de,Deutschland,#11dd44,#11dd44,3,0.319288926012
 'Gayle King',de,unknown,#111111,#111111,1,0.319274050661
@@ -747,7 +748,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Laurent Berger',de,Frankreich,#e8e808,#e8e808,1,0.317825978813
 'Alyssa Farah Griffin',de,unknown,#111111,#111111,1,0.317709060651
 'Cem Özdemir',de,Deutschland,#11dd44,#11dd44,3,0.317708618151
-'Justin Timberlake',de,unknown,#111111,#111111,1,0.317706187140
 'Colin Farrell',de,unknown,#111111,#111111,3,0.317409293504
 'Alvin Bragg',de,USA,#18e8e8,#18e8e8,1,0.317279410126
 'Kanye West',de,USA,#18e8e8,#18e8e8,1,0.317165437240
