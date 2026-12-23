@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Bill Kaulitz',de,unknown,#111111,#111111,3,0.609060675041
+'Bill Kaulitz',de,unknown,#111111,#111111,3,0.595387396512
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.553459001343
 'Shara Magomedov',de,unknown,#111111,#111111,2,0.509174566399
 'Chael Sonnen',de,unknown,#111111,#111111,2,0.507030038089
@@ -23,9 +23,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Natalie Harp',de,unknown,#111111,#111111,3,0.467988535840
 'James Bond',de,unknown,#111111,#111111,3,0.466642648091
 'Andy Burnham',de,unknown,#111111,#111111,3,0.466519447955
+'Taylor Swift',de,USA,#18e8e8,#18e8e8,3,0.464832896804
 'Earl Spencer',de,unknown,#111111,#111111,2,0.464339853179
 'Todd Blanche',de,unknown,#111111,#111111,3,0.463992237879
-'Taylor Swift',de,USA,#18e8e8,#18e8e8,3,0.463416461572
 'Buckingham Palace',de,unknown,#111111,#111111,2,0.462350250967
 'Kimberly Guilfoyle',de,unknown,#111111,#111111,3,0.462304182219
 'Sven Schulze',de,unknown,#111111,#111111,3,0.461647940216
@@ -33,6 +33,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ghislaine Maxwell',de,unknown,#111111,#111111,2,0.459913893965
 'Papst Leo',de,USA,#18e8e8,#18e8e8,3,0.459880270455
 'Liveblog Irankrieg',de,unknown,#111111,#111111,3,0.458472410074
+'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.458403188668
 'Jacques Chirac',de,unknown,#111111,#111111,1,0.458152562336
 'Melania Trump',de,USA,#18e8e8,#18e8e8,3,0.458079486761
 'Lisa Müller',de,unknown,#111111,#111111,2,0.457941116867
@@ -57,7 +58,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Stephen Colbert',de,USA,#18e8e8,#18e8e8,3,0.453006103624
 'Woody Allen',de,unknown,#111111,#111111,3,0.452728689640
 'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.452675306446
-'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.452600709567
 'David Letterman',de,unknown,#111111,#111111,2,0.452467696294
 'Caren Miosga',de,Deutschland,#11dd44,#11dd44,3,0.451797854330
 'Liveblog Ukrainekrieg',de,unknown,#111111,#111111,2,0.451635470360
@@ -109,12 +109,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kaitlan Collins',de,unknown,#111111,#111111,2,0.437968755831
 'Keir Starmer',de,unknown,#111111,#111111,3,0.437940809389
 'Nicolás Maduro',de,unknown,#111111,#111111,3,0.437359574230
+'Helene Fischer',de,unknown,#111111,#111111,3,0.437138766363
 'RFK Jr',de,USA,#18e8e8,#18e8e8,2,0.437095897533
 'Dianas Bruder',de,unknown,#111111,#111111,3,0.436855575031
 'Greta Thunberg',de,Schweden,#77dd11,#77dd11,3,0.436807540003
 'James Van Der Beek',de,unknown,#111111,#111111,1,0.436730744677
 'Charles Spencer',de,unknown,#111111,#111111,3,0.436713775687
-'Helene Fischer',de,unknown,#111111,#111111,3,0.436376492635
 'Hailey Bieber',de,USA,#18e8e8,#18e8e8,2,0.436209530192
 'Ciryl Gane',de,unknown,#111111,#111111,2,0.435810981303
 'Derek Chauvin',de,USA,#18e8e8,#18e8e8,2,0.435804242578
