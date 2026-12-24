@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Bill Kaulitz',de,unknown,#111111,#111111,3,0.629219685217
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.555044918291
+'Bill Kaulitz',de,unknown,#111111,#111111,3,0.549020162434
 'Shara Magomedov',de,unknown,#111111,#111111,2,0.509174566399
 'Chael Sonnen',de,unknown,#111111,#111111,2,0.507030038089
 'Ronda Rousey',de,unknown,#111111,#111111,2,0.506268754711
@@ -20,8 +20,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Le Pen',de,Frankreich,#e8e808,#e8e808,3,0.472082047266
 'Manuela Schwesig',de,unknown,#111111,#111111,3,0.471284784085
 'Abu Dhabi',de,unknown,#111111,#111111,3,0.470033789204
+'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.469037679590
 'Natalie Harp',de,unknown,#111111,#111111,3,0.467988535840
-'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.467638002103
 'James Bond',de,unknown,#111111,#111111,3,0.466642648091
 'Andy Burnham',de,unknown,#111111,#111111,3,0.466519447955
 'Taylor Swift',de,USA,#18e8e8,#18e8e8,3,0.464832896804
