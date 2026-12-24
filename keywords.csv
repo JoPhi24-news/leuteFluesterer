@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.555044918291
 'Bill Kaulitz',de,unknown,#111111,#111111,3,0.549020162434
 'Shara Magomedov',de,unknown,#111111,#111111,2,0.509174566399
 'Chael Sonnen',de,unknown,#111111,#111111,2,0.507030038089
@@ -8,6 +7,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Aljamain Sterling',de,unknown,#111111,#111111,2,0.503530051019
 'Michael Bisping',de,unknown,#111111,#111111,2,0.502298790988
 'Chris Weidman',de,unknown,#111111,#111111,2,0.500986851063
+'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.485831129638
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
 'Friedrich Merz',de,Deutschland,#11dd44,#11dd44,3,0.479050339491
 'König Charles III',de,UK,#e838e8,#e838e8,3,0.478826554421
