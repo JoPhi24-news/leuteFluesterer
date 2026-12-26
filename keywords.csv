@@ -1,8 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Bill Kaulitz',de,unknown,#111111,#111111,3,0.503443854887
 'Michael Bisping',de,unknown,#111111,#111111,2,0.502298790988
 'Chris Weidman',de,unknown,#111111,#111111,2,0.500986851063
-'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.485831129638
+'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.486495413926
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
 'Friedrich Merz',de,Deutschland,#11dd44,#11dd44,3,0.479050339491
 'König Charles III',de,UK,#e838e8,#e838e8,3,0.478826554421
@@ -12,8 +11,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Daniel Craig',de,unknown,#111111,#111111,2,0.473507401723
 'Dakota Johnson',de,unknown,#111111,#111111,3,0.473313704529
 'Wladimir Putin',de,Russland,#e81818,#e81818,3,0.473239977068
+'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.472512586543
 'Le Pen',de,Frankreich,#e8e808,#e8e808,3,0.472082047266
-'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.471820370880
 'Manuela Schwesig',de,unknown,#111111,#111111,3,0.471284784085
 'Abu Dhabi',de,unknown,#111111,#111111,3,0.470033789204
 'Natalie Harp',de,unknown,#111111,#111111,3,0.467988535840
@@ -26,6 +25,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kimberly Guilfoyle',de,unknown,#111111,#111111,3,0.462304182219
 'Sven Schulze',de,unknown,#111111,#111111,3,0.461647940216
 'Jimmy Fallon',de,unknown,#111111,#111111,2,0.460387075566
+'Bill Kaulitz',de,unknown,#111111,#111111,3,0.460158208927
 'Ghislaine Maxwell',de,unknown,#111111,#111111,2,0.459913893965
 'Papst Leo',de,USA,#18e8e8,#18e8e8,3,0.459880270455
 'Liveblog Irankrieg',de,unknown,#111111,#111111,3,0.458472410074
@@ -103,8 +103,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Casey Wasserman',de,unknown,#111111,#111111,1,0.438040141383
 'Kaitlan Collins',de,unknown,#111111,#111111,2,0.437968755831
 'Keir Starmer',de,unknown,#111111,#111111,3,0.437940809389
+'Helene Fischer',de,unknown,#111111,#111111,3,0.437899546641
 'Nicolás Maduro',de,unknown,#111111,#111111,3,0.437359574230
-'Helene Fischer',de,unknown,#111111,#111111,3,0.437138766363
 'RFK Jr',de,USA,#18e8e8,#18e8e8,2,0.437095897533
 'Dianas Bruder',de,unknown,#111111,#111111,3,0.436855575031
 'Greta Thunberg',de,Schweden,#77dd11,#77dd11,3,0.436807540003
