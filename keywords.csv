@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Aljamain Sterling',de,unknown,#111111,#111111,2,0.503530051019
 'Bill Kaulitz',de,unknown,#111111,#111111,3,0.503443854887
 'Michael Bisping',de,unknown,#111111,#111111,2,0.502298790988
 'Chris Weidman',de,unknown,#111111,#111111,2,0.500986851063
@@ -204,6 +203,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Mauricio Ruffy',de,unknown,#111111,#111111,1,0.428205425846
 'Khamzat Chimaev',de,unknown,#111111,#111111,1,0.428159367059
 'Thorsten Frei',de,Deutschland,#11dd44,#11dd44,3,0.428037419688
+'Aljamain Sterling',de,unknown,#111111,#111111,1,0.428000543366
 'Gregory Rodrigues',de,unknown,#111111,#111111,1,0.427934343114
 'Piers Morgan',de,unknown,#111111,#111111,1,0.427912584740
 'Christophe Gleizes',de,unknown,#111111,#111111,1,0.427801086370
