@@ -1,5 +1,4 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Michael Bisping',de,unknown,#111111,#111111,2,0.502298790988
 'Chris Weidman',de,unknown,#111111,#111111,2,0.500986851063
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.486495413926
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
@@ -216,6 +215,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Nassourdine Imavov',de,unknown,#111111,#111111,1,0.427105525660
 'Boris Vallaud',de,Frankreich,#e8e808,#e8e808,1,0.427061193592
 'Eugene Bareman',de,unknown,#111111,#111111,1,0.427041226592
+'Michael Bisping',de,unknown,#111111,#111111,1,0.426953972340
 'Ségolène Royal',de,unknown,#111111,#111111,1,0.426925958477
 'Dricus Du Plessis',de,unknown,#111111,#111111,1,0.426808511530
 'Brendan Carr',de,unknown,#111111,#111111,1,0.426672023127
