@@ -1,4 +1,8 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
+'Thomas Gottschalk',de,unknown,#111111,#111111,2,0.607550971925
+'Christian Lell',de,unknown,#111111,#111111,2,0.606993780256
+'Juan Archuleta',de,unknown,#111111,#111111,2,0.505757945392
+'Denis Villeneuve',de,unknown,#111111,#111111,2,0.504213425853
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.486495413926
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
 'Friedrich Merz',de,Deutschland,#11dd44,#11dd44,3,0.479050339491
@@ -395,6 +399,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Michael Showalter',de,unknown,#111111,#111111,1,0.385318797220
 'Fred Ramsdel',de,USA,#18e8e8,#18e8e8,1,0.385154098488
 'Bernie Sanders',de,USA,#18e8e8,#18e8e8,1,0.384967789505
+'Greta Gerwig',de,USA,#18e8e8,#18e8e8,2,0.383579856479
 'Dorothee Bär',de,Deutschland,#11dd44,#11dd44,3,0.383514774259
 'Markus Söder',de,Deutschland,#11dd44,#11dd44,3,0.383460822835
 'Delcy Rodriguez',de,unknown,#111111,#111111,2,0.383414451610
@@ -402,7 +407,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lauren Sánchez',de,USA,#18e8e8,#18e8e8,1,0.383196891209
 'Pam Bondi',de,unknown,#111111,#111111,2,0.383175613249
 'Richard Robson',de,Australien,#99aa33,#99aa33,1,0.382880615247
-'Greta Gerwig',de,USA,#18e8e8,#18e8e8,2,0.382714745592
 'Whoopi Goldberg',de,USA,#18e8e8,#18e8e8,1,0.382386934890
 'Shimon Sakaguchi',de,Japan,#aa9933,#aa9933,1,0.382326887908
 'Miley Cyrus',de,USA,#18e8e8,#18e8e8,2,0.382160414703
@@ -629,7 +633,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bruce Springsteen',de,USA,#18e8e8,#18e8e8,2,0.341517596062
 'nan nan',de,unknown,#dddddd,#dddddd,1,0.341027803203
 'Abraham Lincoln',de,USA,#18e8e8,#18e8e8,2,0.340951595224
-'Billie Eilish',de,USA,#18e8e8,#18e8e8,2,0.340917797909
 'Christopher Nolan',de,USA,#18e8e8,#18e8e8,2,0.340596499075
 'Patrick Mahomes',de,USA,#18e8e8,#18e8e8,2,0.340536212222
 'Robert Oppenheimer',de,USA,#18e8e8,#18e8e8,3,0.340043070504
@@ -703,10 +706,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Irina Scherbakowa',de,Russland,#e81818,#e81818,1,0.327605875664
 'Jonathan Roumie',de,USA,#18e8e8,#18e8e8,1,0.327500081275
 'Indiana Jones',de,USA,#18e8e8,#18e8e8,2,0.327437912835
+'Ryan Gosling',de,Kanada,#ffaabb,#ffaabb,1,0.327393359843
 'Howard Stern',de,USA,#18e8e8,#18e8e8,1,0.327306349165
 'Gérald Darmanin',de,Frankreich,#e8e808,#e8e808,1,0.326918290029
 'Reinhard Marx',de,Deutschland,#11dd44,#11dd44,1,0.326725380392
-'Ryan Gosling',de,Kanada,#ffaabb,#ffaabb,1,0.326427371195
 'Tyson Fury',de,UK,#e838e8,#e838e8,1,0.326389926338
 'Leni Klum',de,USA,#18e8e8,#18e8e8,1,0.326176688483
 'Camille Cottin',de,Frankreich,#e8e808,#e8e808,1,0.326142521580
@@ -748,6 +751,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Laurent Berger',de,Frankreich,#e8e808,#e8e808,1,0.317825978813
 'Alyssa Farah Griffin',de,unknown,#111111,#111111,1,0.317709060651
 'Cem Özdemir',de,Deutschland,#11dd44,#11dd44,3,0.317708618151
+'Billie Eilish',de,USA,#18e8e8,#18e8e8,2,0.317480398223
 'Colin Farrell',de,unknown,#111111,#111111,3,0.317409293504
 'Alvin Bragg',de,USA,#18e8e8,#18e8e8,1,0.317279410126
 'Kanye West',de,USA,#18e8e8,#18e8e8,1,0.317165437240
@@ -823,6 +827,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Lyna Khoudri',de,Algerien,#22cc99,#22cc99,1,0.309783019488
 'Ron Howard',de,unknown,#111111,#111111,2,0.309724600684
 'Sunny Hostin',de,unknown,#111111,#111111,1,0.309200073287
+'Phoebe Bridgers',de,unknown,#111111,#111111,1,0.309153189643
 'François Braun',de,unknown,#111111,#111111,1,0.309100527042
 'Chris Kirkpatrick',de,unknown,#111111,#111111,1,0.309065915138
 'Roman Pacino',de,unknown,#111111,#111111,1,0.308644020139
@@ -842,7 +847,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Jacques Doriot',de,unknown,#111111,#111111,1,0.307477450123
 'Anya Taylor-Joy',de,unknown,#111111,#111111,1,0.307442722907
 'Hailey Van Lith',de,unknown,#111111,#111111,1,0.307342816440
-'Phoebe Bridgers',de,unknown,#111111,#111111,1,0.307158196786
 'Tina Turner',de,USA,#18e8e8,#18e8e8,2,0.307131327466
 'Uwe Neumärker',de,Deutschland,#11dd44,#11dd44,1,0.307062500000
 'Moon Hyung-jin',de,USA,#18e8e8,#18e8e8,1,0.307062500000
