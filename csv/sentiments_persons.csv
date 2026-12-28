@@ -1,582 +1,402 @@
 ,phrase,label,sentiment,subjectivity,language,count
-James Bond,James Bond,PER,0.05560263653483991,0.029190207156308847,de,177
-Donald Trump,Donald Trump,PER,0.03321705426356589,0.043410852713178294,de,172
+James Bond,James Bond,PER,0.0651559454191033,0.03021442495126705,de,171
 Robert Pattinson,Robert Pattinson,PER,0.09700598802395206,0.025948103792415172,de,167
-Markus Lanz,Markus Lanz,PER,0.09291666666666668,0.0375,de,120
+Donald Trump,Donald Trump,PER,0.02891615541922289,0.03967280163599182,de,163
+Tom Kaulitz,Tom Kaulitz,PER,0.11044520547945205,0.04246575342465753,de,146
+Bill Kaulitz,Bill Kaulitz,PER,0.05797101449275364,0.043478260869565216,de,138
+Markus Lanz,Markus Lanz,PER,0.05686274509803922,0.024509803921568627,de,102
+Heidi Klum,Heidi Klum,PER,0.20065789473684206,0.019736842105263157,de,76
 Katie Zacharia,Katie Zacharia,PER,0.048630136986301364,0.1278538812785388,de,73
-Taylor Swift,Taylor Swift,PER,0.18870967741935482,0.08064516129032258,de,62
 Pete Hegseth,Pete Hegseth,PER,-0.001612903225806446,0.0,de,62
-Tom Kaulitz,Tom Kaulitz,PER,0.26033950617283935,0.018518518518518517,de,54
-Heidi Klum,Heidi Klum,PER,0.1918604651162791,0.011627906976744186,de,43
 Daniel Craig,Daniel Craig,PER,-0.2640625,0.015625,de,32
-Charles Spencer,Charles Spencer,PER,-0.012903225806451602,0.04838709677419355,de,31
-Cristiano Ronaldo,Cristiano Ronaldo,PER,0.05555555555555554,0.04444444444444444,de,30
+Cristiano Ronaldo,Cristiano Ronaldo,PER,0.028160919540229878,0.04597701149425287,de,29
 Andrew Mountbatten-Windsor,Andrew Mountbatten-Windsor,PER,0.08214285714285714,0.0,de,28
-Dolly Parton,Dolly Parton,PER,0.09866666666666667,0.08,de,25
+Jan Böhmermann,Jan Böhmermann,PER,0.3592592592592592,0.0,de,27
 Kimberly Guilfoyle,Kimberly Guilfoyle,PER,-0.044,0.0,de,25
+Christian Lell,Christian Lell,PER,0.3047619047619048,0.0,de,21
 Teddy Riner,Teddy Riner,PER,0.20952380952380953,0.0,de,21
 Donald Trumps,Donald Trumps,PER,0.07499999999999998,0.025,de,20
-Tom Cruise,Tom Cruise,PER,0.205,0.04,de,20
 Ex-Prinz Andrew,Ex-Prinz Andrew,PER,0.2710526315789474,0.02631578947368421,de,19
-Richard David Precht,Richard David Precht,PER,0.12352941176470586,0.0,de,17
-Friedrich Merz,Friedrich Merz,PER,0.0,0.125,de,16
-Bill Kaulitz,Bill Kaulitz,PER,0.06874999999999999,0.125,de,16
+Thomas Gottschalk,Thomas Gottschalk,PER,0.35555555555555557,0.1111111111111111,de,18
 James Talarico,James Talarico,PER,0.14791666666666667,0.0,de,16
-Dakota Johnson,Dakota Johnson,PER,0.115625,0.0,de,16
-Anne Hathaway,Anne Hathaway,PER,0.2,0.0,de,15
-Prinz William,Prinz William,PER,-0.035714285714285705,0.03571428571428571,de,14
+Richard David Precht,Richard David Precht,PER,0.13124999999999998,0.0,de,16
 Elon Musk,Elon Musk,PER,-0.14285714285714285,0.0,de,14
-Wladimir Putin,Wladimir Putin,PER,0.20384615384615384,0.07692307692307693,de,13
-Colleen Hoover,Colleen Hoover,PER,0.7153846153846153,0.0,de,13
-König Charles III,König Charles III,PER,-0.15384615384615385,0.0,de,13
 Le Pen,Le Pen,PER,-0.07692307692307693,0.0,de,13
+Helene Fischer,Helene Fischer,PER,0.19743589743589743,0.02564102564102564,de,13
+Tom Cruise,Tom Cruise,PER,0.225,0.06666666666666667,de,12
 Jeff Bezos,Jeff Bezos,PER,0.30833333333333335,0.0,de,12
+Colleen Hoover,Colleen Hoover,PER,0.7166666666666667,0.0,de,12
+König Charles III,König Charles III,PER,-0.16666666666666666,0.0,de,12
 Liveblog Ukrainekrieg,Liveblog Ukrainekrieg,PER,-0.05833333333333333,0.0,de,12
-Wolodymyr Selenskyj,Wolodymyr Selenskyj,PER,0.10454545454545454,0.0,de,11
+Taylor Swift,Taylor Swift,PER,0.11818181818181818,0.0,de,11
+Anne Hathaway,Anne Hathaway,PER,0.18181818181818182,0.0,de,11
+Wladimir Putin,Wladimir Putin,PER,0.17727272727272728,0.0,de,11
 Jeffrey Epstein,Jeffrey Epstein,PER,-0.41363636363636364,0.0,de,11
-Xi Jinping,Xi Jinping,PER,0.0,0.18181818181818182,de,11
-Thomas Gottschalk,Thomas Gottschalk,PER,0.36363636363636365,0.0,de,11
-Lionel Richie,Lionel Richie,PER,0.0,0.0,de,10
+Wolodymyr Selenskyj,Wolodymyr Selenskyj,PER,0.10454545454545454,0.0,de,11
 Jordan Bardella,Jordan Bardella,PER,-0.2,0.0,de,10
-Jan Böhmermann,Jan Böhmermann,PER,0.47000000000000003,0.0,de,10
-Emmanuel Macron,Emmanuel Macron,PER,-0.039999999999999994,0.2,de,10
+Prinz William,Prinz William,PER,0.08499999999999999,0.0,de,10
+Charles Spencer,Charles Spencer,PER,0.3777777777777778,0.0,de,9
 Thomas Massie,Thomas Massie,PER,-0.1111111111111111,0.0,de,9
+Emmanuel Macron,Emmanuel Macron,PER,-0.04444444444444443,0.2222222222222222,de,9
+Dakota Johnson,Dakota Johnson,PER,0.12777777777777777,0.0,de,9
 Lionel Messi,Lionel Messi,PER,0.15555555555555556,0.0,de,9
 Sven Schulze,Sven Schulze,PER,-0.011111111111111113,0.037037037037037035,de,9
 Karoline Leavitt,Karoline Leavitt,PER,0.07777777777777778,0.0,de,9
-Sigmar Gabriel,Sigmar Gabriel,PER,-0.0875,0.125,de,8
-Aaron Rodgers,Aaron Rodgers,PER,-0.0875,0.0,de,8
 Karin Prien,Karin Prien,PER,0.0,0.0,de,8
+Nina Chuba,Nina Chuba,PER,0.11875000000000001,0.0625,de,8
+Sigmar Gabriel,Sigmar Gabriel,PER,-0.0875,0.125,de,8
 Suki Waterhouse,Suki Waterhouse,PER,-0.0875,0.0,de,8
-Pierce Brosnan,Pierce Brosnan,PER,0.55,0.0,de,8
-Piers Morgan,Piers Morgan,PER,-0.7142857142857143,0.0,de,7
-Sarah Ferguson,Sarah Ferguson,PER,0.21428571428571427,0.14285714285714285,de,7
-Dianas Bruder,Dianas Bruder,PER,0.1571428571428571,0.0,de,7
-Jean-Luc Mélenchon,Jean-Luc Mélenchon,PER,0.5714285714285714,0.0,de,7
+Aaron Rodgers,Aaron Rodgers,PER,-0.09999999999999999,0.0,de,7
 Stephen Miller,Stephen Miller,PER,0.0,0.0,de,7
-Prinz Harry,Prinz Harry,PER,-0.24285714285714288,0.42857142857142855,de,7
-Andy Burnham,Andy Burnham,PER,0.45,0.0,de,6
-Keir Starmer,Keir Starmer,PER,0.3333333333333333,0.0,de,6
-Jorge Jesus,Jorge Jesus,PER,0.0,0.16666666666666666,de,6
-Anthony Scaramucci,Anthony Scaramucci,PER,0.16666666666666666,0.0,de,6
-Marco Rubio,Marco Rubio,PER,-0.21666666666666667,0.16666666666666666,de,6
-Christopher LaNeve,Christopher LaNeve,PER,0.17499999999999996,0.25,de,6
-Bärbel Bas,Bärbel Bas,PER,-0.05000000000000001,0.0,de,6
-Raphaël Glucksmann,Raphaël Glucksmann,PER,0.11666666666666665,0.0,de,6
+Jean-Luc Mélenchon,Jean-Luc Mélenchon,PER,0.5714285714285714,0.0,de,7
+Friedrich Merz,Friedrich Merz,PER,0.14285714285714285,0.14285714285714285,de,7
 Christine Lagarde,Christine Lagarde,PER,0.05000000000000001,0.0,de,6
-Paul McCartney,Paul McCartney,PER,0.0,0.0,de,5
-George Lazenby,George Lazenby,PER,0.2,0.0,de,5
-Josh Hartnett,Josh Hartnett,PER,-0.1,0.1,de,5
-Manuela Schwesig,Manuela Schwesig,PER,0.0,0.0,de,5
-Amazon-Gründer Jeff Bezos,Amazon-Gründer Jeff Bezos,PER,0.41999999999999993,0.0,de,5
-Dana White,Dana White,PER,0.0,0.0,de,5
-Alexander Dobrindt,Alexander Dobrindt,PER,0.0,0.0,de,5
-Lady Diana,Lady Diana,PER,0.27999999999999997,0.0,de,5
-JD Vance,JD Vance,PER,0.13999999999999999,0.0,de,5
-Ilse Aigner,Ilse Aigner,PER,0.2,0.0,de,5
+Bettina Böttinger,Bettina Böttinger,PER,-0.2583333333333333,0.0,de,6
+Christopher LaNeve,Christopher LaNeve,PER,0.17499999999999996,0.25,de,6
+Raphaël Glucksmann,Raphaël Glucksmann,PER,0.11666666666666665,0.0,de,6
+Anthony Scaramucci,Anthony Scaramucci,PER,0.16666666666666666,0.0,de,6
+Jorge Jesus,Jorge Jesus,PER,0.0,0.16666666666666666,de,6
+Bärbel Bas,Bärbel Bas,PER,-0.05000000000000001,0.0,de,6
+Sarah Ferguson,Sarah Ferguson,PER,0.25,0.16666666666666666,de,6
 Frank-Walter Steinmeier,Frank-Walter Steinmeier,PER,0.0,0.0,de,5
-Charles Spencers,Charles Spencers,PER,0.33999999999999997,0.0,de,5
-Sean Connery,Sean Connery,PER,0.13999999999999999,0.0,de,5
-Carnaval De Luz,Carnaval De Luz,PER,0.0,0.0,de,5
-Jan van Aken,Jan van Aken,PER,-0.27999999999999997,0.0,de,5
-Paul Burrell,Paul Burrell,PER,-0.2,0.0,de,5
+Ex-Fußballprofi Christian Lell,Ex-Fußballprofi Christian Lell,PER,0.2,0.0,de,5
 Frank Gehry,Frank Gehry,PER,0.2,0.2,de,5
-Earl Spencer,Earl Spencer,PER,-0.6,0.0,de,5
-Robbie Thorpe,Robbie Thorpe,PER,-0.5,0.0,de,4
-Denis Villeneuve,Denis Villeneuve,PER,0.0,0.0,de,4
-Saskia Esken,Saskia Esken,PER,-0.25,0.0,de,4
-Elif Eralp,Elif Eralp,PER,-0.35,0.0,de,4
+George Lazenby,George Lazenby,PER,0.2,0.0,de,5
+Amazon-Gründer Jeff Bezos,Amazon-Gründer Jeff Bezos,PER,0.41999999999999993,0.0,de,5
+Andy Burnham,Andy Burnham,PER,0.33999999999999997,0.0,de,5
+JD Vance,JD Vance,PER,0.13999999999999999,0.0,de,5
+Britney Spears,Britney Spears,PER,0.06000000000000001,0.2,de,5
+Paul McCartney,Paul McCartney,PER,0.0,0.0,de,5
+Xi Jinping,Xi Jinping,PER,0.0,0.0,de,5
+Dana White,Dana White,PER,0.0,0.0,de,5
+Josh Hartnett,Josh Hartnett,PER,-0.1,0.1,de,5
+Hazel Brugger,Hazel Brugger,PER,0.1,0.1,de,5
+Manuela Schwesig,Manuela Schwesig,PER,0.0,0.0,de,5
+Marco Rubio,Marco Rubio,PER,-0.4,0.2,de,5
+Ilse Aigner,Ilse Aigner,PER,0.2,0.0,de,5
+Alexander Dobrindt,Alexander Dobrindt,PER,0.0,0.0,de,5
+Frank Elstner,Frank Elstner,PER,0.2,0.0,de,5
+Sergej Lawrow,Sergej Lawrow,PER,0.425,0.0,de,4
+Herbert Grönemeyer,Herbert Grönemeyer,PER,-0.35,0.0,de,4
+Vorgängerin Leavitt,Vorgängerin Leavitt,PER,-0.325,0.0,de,4
 Brett Sylvia,Brett Sylvia,PER,-0.5249999999999999,0.0,de,4
+Kevin Hart,Kevin Hart,PER,0.7374999999999999,0.0,de,4
+Barbara Schöneberger,Barbara Schöneberger,PER,0.0,0.0,de,4
 Barack Obama,Barack Obama,PER,0.0,0.0,de,4
 Patrick Stewart,Patrick Stewart,PER,0.0,0.0,de,4
-Gavin Newsom,Gavin Newsom,PER,0.0,0.0,de,4
-Sergej Lawrow,Sergej Lawrow,PER,0.425,0.0,de,4
-Amazons Action-Reboot,Amazons Action-Reboot,PER,0.0,0.0,de,4
-Liveblog Nahost,Liveblog Nahost,PER,-0.25,0.0,de,4
 Nicolás Maduro,Nicolás Maduro,PER,0.0,0.0,de,4
+Elif Eralp,Elif Eralp,PER,-0.35,0.0,de,4
 Johann Wadephul,Johann Wadephul,PER,0.5,0.0,de,4
-Lady Gaga,Lady Gaga,PER,0.0,0.0,de,4
-Benjamin Netanjahu,Benjamin Netanjahu,PER,-0.3333333333333333,0.0,de,4
-Vorgängerin Leavitt,Vorgängerin Leavitt,PER,-0.325,0.0,de,4
 Trumps Sprecherin,Trumps Sprecherin,PER,0.175,0.25,de,4
 Trumps Republikaner,Trumps Republikaner,PER,-0.175,0.0,de,4
-Lisa Schubert,Lisa Schubert,PER,0.0,0.0,de,4
+Katie Zacharias,Katie Zacharias,PER,0.175,0.0,de,4
+Denis Villeneuve,Denis Villeneuve,PER,0.0,0.0,de,4
+Friedrich Küppersbusch,Friedrich Küppersbusch,PER,0.175,0.0,de,4
 Jack Lowden,Jack Lowden,PER,0.0,0.0,de,4
 Alex Pretti,Alex Pretti,PER,0.0,0.0,de,4
-Katie Zacharias,Katie Zacharias,PER,0.175,0.0,de,4
+Liveblog Nahost,Liveblog Nahost,PER,-0.25,0.0,de,4
+Keir Starmer,Keir Starmer,PER,0.0,0.0,de,4
+Robbie Thorpe,Robbie Thorpe,PER,-0.5,0.0,de,4
+Lisa Schubert,Lisa Schubert,PER,0.0,0.0,de,4
+Saskia Esken,Saskia Esken,PER,-0.25,0.0,de,4
+Amazons Action-Reboot,Amazons Action-Reboot,PER,0.0,0.0,de,4
+Gavin Newsom,Gavin Newsom,PER,0.0,0.0,de,4
 Ines Claus,Ines Claus,PER,0.3333333333333333,0.0,de,3
-Justin Bieber,Justin Bieber,PER,0.0,0.3333333333333333,de,3
-Amal Clooney,Amal Clooney,PER,0.2333333333333333,0.0,de,3
-Ralph Fiennes,Ralph Fiennes,PER,0.3333333333333333,0.0,de,3
-Callum Turner,Callum Turner,PER,0.0,0.0,de,3
-Narendra Modi,Narendra Modi,PER,-0.2333333333333333,0.0,de,3
-Colin Farrell,Colin Farrell,PER,0.0,0.0,de,3
-Hubertus Heil,Hubertus Heil,PER,1.0,0.0,de,3
-Sebastian Fiedler,Sebastian Fiedler,PER,-0.3333333333333333,0.0,de,3
-Christoph Schlingensief,Christoph Schlingensief,PER,0.0,0.6666666666666666,de,3
-Tobias Rausch,Tobias Rausch,PER,0.0,0.0,de,3
-Gernot Döllner,Gernot Döllner,PER,-0.1333333333333333,0.0,de,3
-Mike McCarty,Mike McCarty,PER,-0.3333333333333333,0.0,de,3
-Trump Jr,Trump Jr,PER,0.0,0.0,de,3
-Brad Pitt,Brad Pitt,PER,0.5666666666666667,0.0,de,3
-Graham Norton,Graham Norton,PER,0.2833333333333333,0.0,de,3
-Jens Spahn,Jens Spahn,PER,0.2833333333333333,0.0,de,3
-Colleen Hoovers,Colleen Hoovers,PER,0.0,0.0,de,3
 Josh OConnor,Josh OConnor,PER,0.6666666666666666,0.0,de,3
-Barry Keoghan,Barry Keoghan,PER,0.0,0.0,de,3
-Papst Leo XIV,Papst Leo XIV,PER,0.0,0.0,de,3
-Paul Ronzheimer,Paul Ronzheimer,PER,-0.2833333333333333,0.3333333333333333,de,3
-Prinz Andrew,Prinz Andrew,PER,0.0,0.0,de,3
-Dolly Partons,Dolly Partons,PER,0.3333333333333333,0.0,de,3
-Judi Dench,Judi Dench,PER,-0.10000000000000002,0.0,de,3
+Stefan Raab,Stefan Raab,PER,0.3333333333333333,0.0,de,3
 Steve Witkoff,Steve Witkoff,PER,0.3333333333333333,0.0,de,3
-Prinzessin Kate,Prinzessin Kate,PER,0.2333333333333333,0.0,de,3
-Ken Paxton,Ken Paxton,PER,0.0,0.0,de,3
-Travis Kelce,Travis Kelce,PER,0.2333333333333333,0.0,de,3
-Prinzessin Diana,Prinzessin Diana,PER,-0.3333333333333333,0.0,de,3
-Arda Saatçi,Arda Saatçi,PER,0.5666666666666667,0.0,de,3
-David Beckham,David Beckham,PER,0.0,0.0,de,3
+Callum Turner,Callum Turner,PER,0.0,0.0,de,3
+Lady Diana,Lady Diana,PER,0.4666666666666666,0.0,de,3
+Amal Clooney,Amal Clooney,PER,0.2333333333333333,0.0,de,3
+Barry Keoghan,Barry Keoghan,PER,0.0,0.0,de,3
+Sebastian Fiedler,Sebastian Fiedler,PER,-0.3333333333333333,0.0,de,3
+Jens Spahn,Jens Spahn,PER,0.2833333333333333,0.0,de,3
+Graham Norton,Graham Norton,PER,0.2833333333333333,0.0,de,3
+Vicky Leandros,Vicky Leandros,PER,0.45,0.16666666666666666,de,3
 Hollywood-Star Robert Pattinson,Hollywood-Star Robert Pattinson,PER,0.0,0.0,de,3
-König Charles,König Charles,PER,-0.4666666666666666,0.0,de,3
 Florian Schroeders,Florian Schroeders,PER,0.0,0.0,de,3
-Nina Chuba,Nina Chuba,PER,-0.3,0.16666666666666666,de,3
-Caroline Ellison,Caroline Ellison,PER,-0.7999999999999999,0.0,de,2
-Joachim Gauck,Joachim Gauck,PER,0.0,0.0,de,2
-Sam Bankman-Fried,Sam Bankman-Fried,PER,-0.7999999999999999,0.0,de,2
-Frankreichs Schülerproteste,Frankreichs Schülerproteste,PER,0.0,0.0,de,2
-Peter Altmaier,Peter Altmaier,PER,-0.35,0.0,de,2
-Konrad Faber,Konrad Faber,PER,-0.07500000000000001,0.0,de,2
-Marine Le Pen,Marine Le Pen,PER,0.0,0.0,de,2
+Trump Jr,Trump Jr,PER,0.0,0.0,de,3
+Christoph Schlingensief,Christoph Schlingensief,PER,0.0,0.6666666666666666,de,3
+Justin Bieber,Justin Bieber,PER,0.0,0.3333333333333333,de,3
+Mike Krüger,Mike Krüger,PER,0.3333333333333333,0.0,de,3
+Tobias Rausch,Tobias Rausch,PER,0.0,0.0,de,3
+Pierce Brosnan,Pierce Brosnan,PER,0.9,0.0,de,3
+Prinz Andrew,Prinz Andrew,PER,0.0,0.0,de,3
+Paul Ronzheimer,Paul Ronzheimer,PER,-0.2833333333333333,0.3333333333333333,de,3
+Ralph Fiennes,Ralph Fiennes,PER,0.3333333333333333,0.0,de,3
+Brad Pitt,Brad Pitt,PER,0.5666666666666667,0.0,de,3
+Judi Dench,Judi Dench,PER,-0.10000000000000002,0.0,de,3
+Ken Paxton,Ken Paxton,PER,0.0,0.0,de,3
+Gernot Döllner,Gernot Döllner,PER,-0.1333333333333333,0.0,de,3
+David Beckham,David Beckham,PER,0.0,0.0,de,3
+Mike McCarty,Mike McCarty,PER,-0.3333333333333333,0.0,de,3
+Hubertus Heil,Hubertus Heil,PER,1.0,0.0,de,3
+Michelle Hunziker,Michelle Hunziker,PER,0.5666666666666667,0.0,de,3
+Jason Bourne,Jason Bourne,PER,1.0,0.0,de,2
+Owen Wilsons,Owen Wilsons,PER,0.0,0.0,de,2
+Susie Wiles,Susie Wiles,PER,-0.325,0.25,de,2
+Robert Pattinsons James Bond,Robert Pattinsons James Bond,PER,0.0,0.0,de,2
+Kevin Rudd,Kevin Rudd,PER,0.7,0.0,de,2
+Jamie Dornan,Jamie Dornan,PER,0.0,0.0,de,2
+Anthony Mackie,Anthony Mackie,PER,0.0,0.0,de,2
+Freie-Wähler-Chef Hubert Aiwanger,Freie-Wähler-Chef Hubert Aiwanger,PER,-1.0,0.0,de,2
+China-Kenner Kevin Rudd,China-Kenner Kevin Rudd,PER,0.5,0.0,de,2
+Frankreichs Judo-Held Teddy Riner,Frankreichs Judo-Held Teddy Riner,PER,0.0,0.0,de,2
+Pablo Hernández de Cos,Pablo Hernández de Cos,PER,0.0,0.0,de,2
+Sundar Pichai,Sundar Pichai,PER,0.0,0.0,de,2
+Todd Blanche,Todd Blanche,PER,0.35,0.0,de,2
+Judo-Olympiasieger Riner,Judo-Olympiasieger Riner,PER,0.5,0.0,de,2
+Frankreichs Star-Judoka Teddy Riner,Frankreichs Star-Judoka Teddy Riner,PER,0.0,0.0,de,2
+Hunter Schafer,Hunter Schafer,PER,-0.35,0.0,de,2
+Lili Epply,Lili Epply,PER,0.0,0.0,de,2
+Neil Bush,Neil Bush,PER,0.35,0.0,de,2
+uninspirierter Standfußball,uninspirierter Standfußball,PER,0.0,0.0,de,2
+Trumps Sprecherin Zacharia,Trumps Sprecherin Zacharia,PER,0.35,0.0,de,2
+Mark Zuckerberg,Mark Zuckerberg,PER,-0.5,0.0,de,2
+Trumps Friedensplan,Trumps Friedensplan,PER,-1.0,0.0,de,2
+Trumps Triumphbogen,Trumps Triumphbogen,PER,-0.5,0.0,de,2
+Gen Z,Gen Z,PER,0.0,0.0,de,2
+Tom Göller,Tom Göller,PER,0.0,0.0,de,2
+David Lisnard,David Lisnard,PER,-0.5,0.0,de,2
+Fußball-Superstar Lionel Messi,Fußball-Superstar Lionel Messi,PER,0.0,0.0,de,2
+Andrea Nahles,Andrea Nahles,PER,0.0,0.0,de,2
 Robert Patti,Robert Patti,PER,0.25,0.25,de,2
+Gina Hinojosa,Gina Hinojosa,PER,-0.15000000000000002,0.0,de,2
+Thomas Müller,Thomas Müller,PER,0.0,0.0,de,2
+Sean Connery,Sean Connery,PER,0.35,0.0,de,2
+Thomas Jäger,Thomas Jäger,PER,0.35,0.0,de,2
+Markus Blume,Markus Blume,PER,0.5,0.0,de,2
+Philippe Aghion,Philippe Aghion,PER,0.0,0.0,de,2
+Visit Norway,Visit Norway,PER,0.9400000000000001,0.0,de,2
+Donald Trumps Partei,Donald Trumps Partei,PER,0.5,0.0,de,2
+Jürgen Rittersberger,Jürgen Rittersberger,PER,0.7,0.0,de,2
+Robert Eggers,Robert Eggers,PER,0.0,0.0,de,2
+Benjamin Netanjahu,Benjamin Netanjahu,PER,-0.16666666666666666,0.0,de,2
+Jean-Luc Picard,Jean-Luc Picard,PER,0.0,0.0,de,2
+Jair Golan,Jair Golan,PER,-0.16666666666666666,0.0,de,2
+Julia Roberts,Julia Roberts,PER,-1.0,0.0,de,2
+Robert Pattinson ,Robert Pattinson ,PER,0.0,0.0,de,2
+Steffen Krach,Steffen Krach,PER,0.0,0.0,de,2
+Melanie Amann,Melanie Amann,PER,0.0,0.0,de,2
+Marine Le Pen,Marine Le Pen,PER,0.0,0.0,de,2
+Bela Anda,Bela Anda,PER,0.5,0.0,de,2
 Harry Kane,Harry Kane,PER,0.0,0.0,de,2
 Lamine Yamal,Lamine Yamal,PER,0.0,0.0,de,2
 Julián Quiñones,Julián Quiñones,PER,0.0,0.0,de,2
 Hubert Aiwanger,Hubert Aiwanger,PER,-0.575,0.0,de,2
-Bundespräsident Frank-Walter Steinmeier,Bundespräsident Frank-Walter Steinmeier,PER,0.0,0.0,de,2
-Matthias Middelberg,Matthias Middelberg,PER,0.7,0.0,de,2
-Rajendra Singh,Rajendra Singh,PER,0.0,0.0,de,2
-Anthony Mackie,Anthony Mackie,PER,0.0,0.0,de,2
-Chinas Spionage,Chinas Spionage,PER,0.0,0.0,de,2
-Gen Z,Gen Z,PER,0.0,0.0,de,2
-Ex-Prinz Andrew Mountbatten-Windsor,Ex-Prinz Andrew Mountbatten-Windsor,PER,0.0,0.0,de,2
-Weißes Haus,Weißes Haus,PER,0.5,0.0,de,2
-uninspirierter Standfußball,uninspirierter Standfußball,PER,0.0,0.0,de,2
-Abu Dhabi,Abu Dhabi,PER,0.35,0.0,de,2
-Susie Wiles,Susie Wiles,PER,-0.325,0.25,de,2
-Frankreichs Judo-Held Teddy Riner,Frankreichs Judo-Held Teddy Riner,PER,0.0,0.0,de,2
-Frankreichs Star-Judoka Teddy Riner,Frankreichs Star-Judoka Teddy Riner,PER,0.0,0.0,de,2
-Botschafterin Guilfoyle,Botschafterin Guilfoyle,PER,1.0,0.0,de,2
-Ex-Bond Pierce Brosnan,Ex-Bond Pierce Brosnan,PER,1.0,0.0,de,2
-Kremlchef Putin,Kremlchef Putin,PER,-0.7,0.0,de,2
-Judo-Olympiasieger Riner,Judo-Olympiasieger Riner,PER,0.5,0.0,de,2
-Trumps Sprecherin Zacharia,Trumps Sprecherin Zacharia,PER,0.35,0.0,de,2
-Andrea Baumann,Andrea Baumann,PER,-0.35,0.0,de,2
-Trumps Friedensplan,Trumps Friedensplan,PER,-1.0,0.0,de,2
-Neil Bush,Neil Bush,PER,0.35,0.0,de,2
-Mark Zuckerberg,Mark Zuckerberg,PER,-0.5,0.0,de,2
-Heidi Klums Pre-Wiesn-Party,Heidi Klums Pre-Wiesn-Party,PER,0.0,0.5,de,2
-Bärbel Schäfer,Bärbel Schäfer,PER,0.35,0.0,de,2
-Natalie Harp,Natalie Harp,PER,0.7,0.0,de,2
-Donald Trump Jr,Donald Trump Jr,PER,-0.25,0.25,de,2
-Manuel Neuer,Manuel Neuer,PER,0.0,0.0,de,2
-Gordon Repinskis F,Gordon Repinskis F,PER,-1.0,0.0,de,2
-Andrea Nahles,Andrea Nahles,PER,0.0,0.0,de,2
-Jamie Dornan,Jamie Dornan,PER,0.0,0.0,de,2
-Owen Wilsons,Owen Wilsons,PER,0.0,0.0,de,2
-Jack Brooksbank,Jack Brooksbank,PER,1.0,0.0,de,2
-Sundar Pichai,Sundar Pichai,PER,0.0,0.0,de,2
-Fußball-Held Cristiano Ronaldo,Fußball-Held Cristiano Ronaldo,PER,0.7,0.0,de,2
-Freie-Wähler-Chef Hubert Aiwanger,Freie-Wähler-Chef Hubert Aiwanger,PER,-1.0,0.0,de,2
-Trumps Triumphbogen,Trumps Triumphbogen,PER,-0.5,0.0,de,2
-Tom Göller,Tom Göller,PER,0.0,0.0,de,2
-Prinzessin Eugenie,Prinzessin Eugenie,PER,1.0,0.0,de,2
 James Comey,James Comey,PER,0.0,0.0,de,2
-Felix Banaszak,Felix Banaszak,PER,0.15000000000000002,0.0,de,2
-Star-Autorin Colleen Hoover,Star-Autorin Colleen Hoover,PER,0.0,0.0,de,2
-Jean-Luc Picard,Jean-Luc Picard,PER,0.0,0.0,de,2
-China-Kenner Kevin Rudd,China-Kenner Kevin Rudd,PER,0.5,0.0,de,2
-Jason Bourne,Jason Bourne,PER,1.0,0.0,de,2
-Jane Fonda,Jane Fonda,PER,0.0,0.0,de,2
-Hunter Schafer,Hunter Schafer,PER,-0.35,0.0,de,2
-Melanie Amann,Melanie Amann,PER,0.0,0.0,de,2
-Julia Roberts,Julia Roberts,PER,-1.0,0.0,de,2
-Ken Wharfe,Ken Wharfe,PER,0.35,0.0,de,2
-Robert Eggers,Robert Eggers,PER,0.0,0.0,de,2
-Markus Blume,Markus Blume,PER,0.5,0.0,de,2
-Prinz William Mitte,Prinz William Mitte,PER,0.0,0.0,de,2
-Melania Trump,Melania Trump,PER,0.5,0.0,de,2
-Robert Pattinsons James Bond,Robert Pattinsons James Bond,PER,0.0,0.0,de,2
-Heidi Klums,Heidi Klums,PER,0.0,0.0,de,2
-Heidi Klum Halloween,Heidi Klum Halloween,PER,0.0,0.0,de,2
-Jürgen Rittersberger,Jürgen Rittersberger,PER,0.7,0.0,de,2
-Visit Norway,Visit Norway,PER,0.9400000000000001,0.0,de,2
-Kevin Rudd,Kevin Rudd,PER,0.7,0.0,de,2
-David Lisnard,David Lisnard,PER,-0.5,0.0,de,2
-Musik-Megastar Taylor Swift,Musik-Megastar Taylor Swift,PER,0.35,0.0,de,2
-Fußball-Superstar Lionel Messi,Fußball-Superstar Lionel Messi,PER,0.0,0.0,de,2
-Musik-Superstar Taylor Swift,Musik-Superstar Taylor Swift,PER,0.0,0.0,de,2
-Harry Potter,Harry Potter,PER,0.0,0.0,de,2
-Herbert Grönemeyer,Herbert Grönemeyer,PER,-0.7,0.0,de,2
-Jair Golan,Jair Golan,PER,-0.16666666666666666,0.0,de,2
-Leo XIV,Leo XIV,PER,0.0,0.0,de,2
-Robert Pattinson ,Robert Pattinson ,PER,0.0,0.0,de,2
-Donald Trumps Partei,Donald Trumps Partei,PER,0.5,0.0,de,2
-Soho Bani,Soho Bani,PER,-0.7,0.0,de,2
-Ehefrau Meghan,Ehefrau Meghan,PER,-0.35,0.5,de,2
-Kindern Archie,Kindern Archie,PER,-0.35,0.5,de,2
-Lady Di,Lady Di,PER,0.0,0.0,de,2
-Thomas Jäger,Thomas Jäger,PER,0.35,0.0,de,2
-Pablo Hernández de Cos,Pablo Hernández de Cos,PER,0.0,0.0,de,2
-Le Pens Rechtsnationale,Le Pens Rechtsnationale,PER,0.0,0.0,de,2
-Gina Hinojosa,Gina Hinojosa,PER,-0.15000000000000002,0.0,de,2
-Philippe Aghion,Philippe Aghion,PER,0.0,0.0,de,2
-Ex-Arbeitsminister Hubertus Heil,Ex-Arbeitsminister Hubertus Heil,PER,0.95,0.0,de,2
-Pedro Proença,Pedro Proença,PER,0.0,0.0,de,2
-Niclas Füllkrug,Niclas Füllkrug,PER,0.0,0.0,de,2
-Steffen Krach,Steffen Krach,PER,0.0,0.0,de,2
-Football-Star zofft,Football-Star zofft,PER,0.0,0.0,de,2
-Bela Anda,Bela Anda,PER,0.5,0.0,de,2
-Football-Legende Aaron Rodgers,Football-Legende Aaron Rodgers,PER,0.0,0.0,de,2
-Jürgen Klopp,Jürgen Klopp,PER,-0.5,0.5,de,2
-Katy Karrenbauer,Katy Karrenbauer,PER,0.0,0.0,de,2
-John Healey,John Healey,PER,0.7,0.0,de,2
-Francis Fukuyama,Francis Fukuyama,PER,0.0,0.0,de,2
-Lou Sulola Samuel,Lou Sulola Samuel,PER,0.0,0.0,de,2
-Instagram von Tom,Instagram von Tom,PER,0.0,0.0,de,2
-Taylor Swifts,Taylor Swifts,PER,0.09999999999999998,0.25,de,2
-Jimmy Kimmel,Jimmy Kimmel,PER,-0.07500000000000001,0.0,de,2
-Bernd Baumann,Bernd Baumann,PER,0.5,0.0,de,2
-Max streambar,Max streambar,PER,0.0,0.0,de,2
-Thomas Müller,Thomas Müller,PER,0.0,0.0,de,2
-Julia Klöckner,Julia Klöckner,PER,0.5,0.0,de,2
-Todd Blanche,Todd Blanche,PER,0.35,0.0,de,2
-Olga I,Olga I,PER,1.0,0.0,de,2
-Country-Legende Dolly Parton,Country-Legende Dolly Parton,PER,0.0,0.5,de,2
 Denis Villeneuves,Denis Villeneuves,PER,0.0,0.0,de,2
+Taylor Swifts,Taylor Swifts,PER,0.09999999999999998,0.25,de,2
+Chinas Spionage,Chinas Spionage,PER,0.0,0.0,de,2
+Jimmy Kimmel,Jimmy Kimmel,PER,-0.07500000000000001,0.0,de,2
+John Healey,John Healey,PER,0.7,0.0,de,2
+Niclas Füllkrug,Niclas Füllkrug,PER,0.0,0.0,de,2
+Jürgen Klopp,Jürgen Klopp,PER,-0.5,0.5,de,2
+Julia Klöckner,Julia Klöckner,PER,0.5,0.0,de,2
+Olga I,Olga I,PER,1.0,0.0,de,2
+Melania Trump,Melania Trump,PER,0.5,0.0,de,2
+Travis Kelce,Travis Kelce,PER,0.35,0.0,de,2
+Mann Thomas Seitel,Mann Thomas Seitel,PER,0.0,0.0,de,2
+Lou Sulola Samuel,Lou Sulola Samuel,PER,0.0,0.0,de,2
+Caroline Ellison,Caroline Ellison,PER,-0.7999999999999999,0.0,de,2
+Football-Star zofft,Football-Star zofft,PER,0.0,0.0,de,2
+Kremlchef Putin,Kremlchef Putin,PER,-0.7,0.0,de,2
+Fußball-Held Cristiano Ronaldo,Fußball-Held Cristiano Ronaldo,PER,0.7,0.0,de,2
+Felix Banaszak,Felix Banaszak,PER,0.15000000000000002,0.0,de,2
 Thorsten Frei,Thorsten Frei,PER,0.5249999999999999,0.25,de,2
+Javier Milei,Javier Milei,PER,0.5,0.0,de,2
 Jerome Powell,Jerome Powell,PER,0.0,0.0,de,2
-Trumps Niederlage,Trumps Niederlage,PER,0.7,0.0,de,1
-Daniel Craigs,Daniel Craigs,PER,0.0,0.0,de,1
-Senatskandidat James Talarico,Senatskandidat James Talarico,PER,0.0,0.0,de,1
-Dua Lipa,Dua Lipa,PER,0.0,0.0,de,1
-Bayerns Wirtschaftsminister,Bayerns Wirtschaftsminister,PER,-1.0,0.0,de,1
-Margaret Qualley,Margaret Qualley,PER,0.0,0.0,de,1
-Wien-Konzerte von Taylor Swift,Wien-Konzerte von Taylor Swift,PER,0.0,0.0,de,1
-Außenpolitik-Experte Thomas Jäger,Außenpolitik-Experte Thomas Jäger,PER,0.0,0.0,de,1
-Henry Winkler,Henry Winkler,PER,1.0,0.0,de,1
-Gadi Eisenkot,Gadi Eisenkot,PER,0.7,0.0,de,1
-Trumps Iran-Krieg,Trumps Iran-Krieg,PER,0.0,0.0,de,1
-Meister New,Meister New,PER,0.9,0.0,de,1
-Trumps Ukraine-Kurs,Trumps Ukraine-Kurs,PER,0.0,1.0,de,1
-Messi-Freund Medina,Messi-Freund Medina,PER,0.0,0.0,de,1
-UFC-Boss Da,UFC-Boss Da,PER,0.0,0.0,de,1
-Vize-Ministerpräsident Hubert Aiwanger,Vize-Ministerpräsident Hubert Aiwanger,PER,-1.0,0.0,de,1
-Jörg Wimalasena,Jörg Wimalasena,PER,1.0,0.0,de,1
-CDU-Außenpolitiker Roderich Kiesewetter,CDU-Außenpolitiker Roderich Kiesewetter,PER,0.0,0.0,de,1
-Roderich Kiesewetter,Roderich Kiesewetter,PER,0.0,0.0,de,1
-Florida-Gouverneur Ron DeSantis,Florida-Gouverneur Ron DeSantis,PER,0.0,0.0,de,1
-Elon Musks,Elon Musks,PER,0.0,0.0,de,1
-Tech-Milliardär Elon Musk,Tech-Milliardär Elon Musk,PER,0.0,0.0,de,1
-Merz Fingerspitzengefühl,Merz Fingerspitzengefühl,PER,0.0,0.0,de,1
-Robin Alexander,Robin Alexander,PER,0.0,0.0,de,1
-Aaron Sorkin,Aaron Sorkin,PER,0.0,0.0,de,1
-Fritz Espenlaub,Fritz Espenlaub,PER,0.0,0.0,de,1
-James Bond-Reihe,James Bond-Reihe,PER,0.0,0.0,de,1
-Facundo Medina,Facundo Medina,PER,0.0,0.0,de,1
-Colm Kelleher,Colm Kelleher,PER,-0.7,0.0,de,1
-Trumps Midterm-Niederlage,Trumps Midterm-Niederlage,PER,1.0,0.0,de,1
-Wolfram Weimer,Wolfram Weimer,PER,0.0,0.0,de,1
-Aaron Sorkins,Aaron Sorkins,PER,0.0,0.0,de,1
-Jesse Eisenberg,Jesse Eisenberg,PER,0.0,0.0,de,1
-Ulf Poschardt,Ulf Poschardt,PER,0.0,0.0,de,1
-CNN-Moderator Van Jones,CNN-Moderator Van Jones,PER,0.0,0.0,de,1
-Sophia Maier,Sophia Maier,PER,1.0,0.0,de,1
-Putin Trump,Putin Trump,PER,1.0,0.0,de,1
-Sandra Maischberger,Sandra Maischberger,PER,0.0,0.0,de,1
-Gabriel Zucman organis,Gabriel Zucman organis,PER,0.0,0.0,de,1
-Pentagon-Chef Hegseth,Pentagon-Chef Hegseth,PER,0.0,0.0,de,1
-Tom Ford,Tom Ford,PER,0.0,0.0,de,1
-Monica Bellucci,Monica Bellucci,PER,0.7,0.0,de,1
-Naomie Harris,Naomie Harris,PER,0.7,0.0,de,1
-Dwayne Johnson,Dwayne Johnson,PER,0.7,0.0,de,1
-Léa Seydoux,Léa Seydoux,PER,0.7,0.0,de,1
-Idris Elba,Idris Elba,PER,0.0,0.0,de,1
-Mann von Welt,Mann von Welt,PER,0.0,0.0,de,1
-Mega-Star Robert Pattinson,Mega-Star Robert Pattinson,PER,0.7,0.0,de,1
-Ian Flemings,Ian Flemings,PER,0.0,0.0,de,1
-Ian Fleming,Ian Fleming,PER,0.0,0.0,de,1
-Trumps Cyberbeauftragter,Trumps Cyberbeauftragter,PER,0.0,0.0,de,1
-Hollywood-Star James Bond,Hollywood-Star James Bond,PER,0.0,0.0,de,1
-Bond-Nachfolger Pattinson,Bond-Nachfolger Pattinson,PER,1.0,0.0,de,1
-Trumps Söhne,Trumps Söhne,PER,0.0,0.0,de,1
-Raoul Silva,Raoul Silva,PER,1.0,0.0,de,1
-Javier Bardem,Javier Bardem,PER,1.0,0.0,de,1
-Florence Pugh,Florence Pugh,PER,0.0,0.0,de,1
-Kevin Hart,Kevin Hart,PER,0.7,0.0,de,1
-Jeff Bezos mi,Jeff Bezos mi,PER,0.7,0.0,de,1
-Amazon-Gründer Bezos,Amazon-Gründer Bezos,PER,0.0,0.0,de,1
-Vicky Leandros,Vicky Leandros,PER,0.5,0.5,de,1
-Hazel Brugger,Hazel Brugger,PER,0.5,0.5,de,1
-Daniel Cr,Daniel Cr,PER,0.0,1.0,de,1
-Anton Ihle,Anton Ihle,PER,0.0,0.0,de,1
-Tokio Hotel,Tokio Hotel,PER,0.0,1.0,de,1
-James Bond Robert Pattinson,James Bond Robert Pattinson,PER,0.0,0.0,de,1
-Daniel Craigs Abschiedsvor,Daniel Craigs Abschiedsvor,PER,0.0,1.0,de,1
-Streaming-Tipp des Tages,Streaming-Tipp des Tages,PER,0.0,0.0,de,1
-James Bon,James Bon,PER,0.5,0.5,de,1
-Plastilinhund Gromit,Plastilinhund Gromit,PER,0.0,0.0,de,1
-Jesse Klaver,Jesse Klaver,PER,0.7,0.0,de,1
-Frankreichs Grüne,Frankreichs Grüne,PER,0.0,0.0,de,1
-Europas Linke,Europas Linke,PER,0.0,0.0,de,1
-Dominique de Villepin,Dominique de Villepin,PER,0.0,0.0,de,1
-Comedian David Mitchell,Comedian David Mitchell,PER,0.0,0.0,de,1
-David Mitchell,David Mitchell,PER,0.0,0.0,de,1
-Tokio-Hotel-Musiker Bill,Tokio-Hotel-Musiker Bill,PER,0.7,0.0,de,1
-Daniel Craigs Abschieds,Daniel Craigs Abschieds,PER,0.0,1.0,de,1
+Instagram von Tom,Instagram von Tom,PER,0.0,0.0,de,2
+Francis Fukuyama,Francis Fukuyama,PER,0.0,0.0,de,2
+Colleen Hoovers,Colleen Hoovers,PER,0.0,0.0,de,2
+Tokio Hotel,Tokio Hotel,PER,0.0,0.5,de,2
+Botschafterin Guilfoyle,Botschafterin Guilfoyle,PER,1.0,0.0,de,2
+Pedro Proença,Pedro Proença,PER,0.0,0.0,de,2
+Tom Glück,Tom Glück,PER,0.0,0.0,de,2
+Konrad Faber,Konrad Faber,PER,-0.07500000000000001,0.0,de,2
+Jack Brooksbank,Jack Brooksbank,PER,1.0,0.0,de,2
+Tokio-Hotel-Zwillinge Bill,Tokio-Hotel-Zwillinge Bill,PER,0.0,0.0,de,2
+Prinzessin Eugenie,Prinzessin Eugenie,PER,1.0,0.0,de,2
+Heidi Klums,Heidi Klums,PER,0.0,0.0,de,2
+Andrea Baumann,Andrea Baumann,PER,-0.35,0.0,de,2
+Peter Altmaier,Peter Altmaier,PER,-0.35,0.0,de,2
+Heidi Klum Halloween,Heidi Klum Halloween,PER,0.0,0.0,de,2
+Sam Bankman-Fried,Sam Bankman-Fried,PER,-0.7999999999999999,0.0,de,2
+Matthias Middelberg,Matthias Middelberg,PER,0.7,0.0,de,2
+Prinz William Mitte,Prinz William Mitte,PER,0.0,0.0,de,2
+Ex-Prinz Andrew Mountbatten-Windsor,Ex-Prinz Andrew Mountbatten-Windsor,PER,0.0,0.0,de,2
+Bernd Baumann,Bernd Baumann,PER,0.5,0.0,de,2
+Marcel Hirter,Marcel Hirter,PER,-0.35,0.0,de,2
+Donald Trump Jr,Donald Trump Jr,PER,-0.25,0.25,de,2
+Bärbel Schäfer,Bärbel Schäfer,PER,0.35,0.0,de,2
+Manuel Neuer,Manuel Neuer,PER,0.0,0.0,de,2
+Ken Wharfe,Ken Wharfe,PER,0.35,0.0,de,2
+Charles Spencers,Charles Spencers,PER,0.85,0.0,de,2
+Paul Burrell,Paul Burrell,PER,0.0,0.0,de,2
+Natalie Harp,Natalie Harp,PER,0.7,0.0,de,2
+Katy Karrenbauer,Katy Karrenbauer,PER,0.0,0.0,de,2
+Abu Dhabi,Abu Dhabi,PER,0.35,0.0,de,2
+König Charles,König Charles,PER,-0.7,0.0,de,2
+Dwayne Johnson,Dwayne Johnson,PER,0.7749999999999999,0.0,de,2
+Star-Autorin Colleen Hoover,Star-Autorin Colleen Hoover,PER,0.0,0.0,de,2
+Tokio-Hotel-Musiker Bill,Tokio-Hotel-Musiker Bill,PER,0.35,0.0,de,2
+Frankreichs Schülerproteste,Frankreichs Schülerproteste,PER,0.0,0.0,de,2
+Bundespräsident Frank-Walter Steinmeier,Bundespräsident Frank-Walter Steinmeier,PER,0.0,0.0,de,2
+Football-Legende Aaron Rodgers,Football-Legende Aaron Rodgers,PER,0.0,0.0,de,2
+Supermodel Heidi Klum,Supermodel Heidi Klum,PER,0.5,0.0,de,2
+Ex-Arbeitsminister Hubertus Heil,Ex-Arbeitsminister Hubertus Heil,PER,0.95,0.0,de,2
+Soho Bani,Soho Bani,PER,-0.7,0.0,de,2
+Weißes Haus,Weißes Haus,PER,0.5,0.0,de,2
+Joachim Gauck,Joachim Gauck,PER,0.0,0.0,de,2
+Papst Leo XIV,Papst Leo XIV,PER,0.0,0.0,de,2
+Bruder Bill,Bruder Bill,PER,0.0,0.0,de,2
+Geheimdienst-Experte Thomas Riegler,Geheimdienst-Experte Thomas Riegler,PER,-1.0,0.0,de,1
+Tüte Katjes,Tüte Katjes,PER,0.0,0.0,de,1
+Popstar Justin Timberlake,Popstar Justin Timberlake,PER,0.0,1.0,de,1
+Wodka Martini,Wodka Martini,PER,0.85,0.0,de,1
+Dobrindts Ruanda-Plan,Dobrindts Ruanda-Plan,PER,0.0,0.0,de,1
+Milliardärenteurer Kulturbau,Milliardärenteurer Kulturbau,PER,0.0,0.0,de,1
+Fernando Mendoza,Fernando Mendoza,PER,0.0,0.0,de,1
+Detroit-Star Aidan Hutchinson,Detroit-Star Aidan Hutchinson,PER,-1.0,0.0,de,1
+Patriots-Quarterback Drake Maye,Patriots-Quarterback Drake Maye,PER,-1.0,0.0,de,1
+Justin Timberlake,Justin Timberlake,PER,-0.7,0.0,de,1
+Kremlchef Wladimir Putin,Kremlchef Wladimir Putin,PER,-0.7,0.0,de,1
+Nicholas Hoult durc,Nicholas Hoult durc,PER,0.0,0.0,de,1
+Nicky Hilton,Nicky Hilton,PER,1.0,0.0,de,1
+Rainer Seeles,Rainer Seeles,PER,0.7,0.0,de,1
+Eva Rinaldi,Eva Rinaldi,PER,-0.3333333333333333,0.6666666666666666,de,1
+Ex-OMV-Chef Rainer Seele,Ex-OMV-Chef Rainer Seele,PER,0.0,0.0,de,1
+Frank Gehrys Guggenheim-Ableger,Frank Gehrys Guggenheim-Ableger,PER,0.0,0.0,de,1
+Georg Listing,Georg Listing,PER,0.0,0.0,de,1
+Nicholas Hoult,Nicholas Hoult,PER,0.0,0.0,de,1
 Klaus-Rainer Jackisch,Klaus-Rainer Jackisch,PER,0.0,0.0,de,1
-Nathan Fielders,Nathan Fielders,PER,0.0,0.0,de,1
-Lance Oppenheim,Lance Oppenheim,PER,0.0,0.0,de,1
-Cillian Murphy Dr Doom,Cillian Murphy Dr Doom,PER,0.0,0.0,de,1
-US-Filmkritiker Da,US-Filmkritiker Da,PER,0.5,0.5,de,1
-Tech-Hochstaplerin Elizabeth Holmes,Tech-Hochstaplerin Elizabeth Holmes,PER,0.7,0.0,de,1
-Nvidia-Boss Jensen Huang,Nvidia-Boss Jensen Huang,PER,0.7,0.0,de,1
-Frankreichs Staatsausgaben,Frankreichs Staatsausgaben,PER,-1.0,0.0,de,1
-Matt Damon,Matt Damon,PER,-0.7,0.0,de,1
+Colm Kelleher,Colm Kelleher,PER,-0.7,0.0,de,1
+Republikaner Jordan,Republikaner Jordan,PER,0.0,0.0,de,1
+Norbert Himmler,Norbert Himmler,PER,0.0,0.0,de,1
+Und Putin,Und Putin,PER,0.0,0.0,de,1
+Trump-Kritiker Thomas Massie,Trump-Kritiker Thomas Massie,PER,0.0,0.0,de,1
+Trumps Gegnern,Trumps Gegnern,PER,-0.7,0.0,de,1
+Kinda chic,Kinda chic,PER,0.7,0.0,de,1
+Christian Lells,Christian Lells,PER,1.0,0.0,de,1
+nan US-Verteidigungsminister,nan US-Verteidigungsminister,PER,-1.0,0.0,de,1
+Mann fürs Grobe,Mann fürs Grobe,PER,-1.0,0.0,de,1
+jüngeren Zu,jüngeren Zu,PER,0.7,0.0,de,1
+Robert P,Robert P,PER,1.0,0.0,de,1
+Jean-Noël Barrot,Jean-Noël Barrot,PER,0.0,0.0,de,1
+SZ Wirtschaftsgipfel,SZ Wirtschaftsgipfel,PER,-1.0,0.0,de,1
+Tokio-Hotel-Star Bill Kaulitz,Tokio-Hotel-Star Bill Kaulitz,PER,0.0,0.0,de,1
+Chuck Schumer,Chuck Schumer,PER,-1.0,0.0,de,1
+Hakeem Jeffries,Hakeem Jeffries,PER,-1.0,0.0,de,1
+"Netflix ""Got","Netflix ""Got",PER,0.0,0.0,de,1
+Bill KAUFLITZ,Bill KAUFLITZ,PER,0.0,0.0,de,1
+Donald Trump abzuse,Donald Trump abzuse,PER,0.0,0.0,de,1
+Mariano Draghi,Mariano Draghi,PER,1.0,0.0,de,1
+Liveblog Uschakow,Liveblog Uschakow,PER,-0.7,0.0,de,1
+Judo-Star Teddy Riner,Judo-Star Teddy Riner,PER,0.0,0.0,de,1
+Großbritanniens Premier Andy Burnham,Großbritanniens Premier Andy Burnham,PER,-1.0,0.0,de,1
+Tokio-Hotel-Stars Bill,Tokio-Hotel-Stars Bill,PER,1.0,0.0,de,1
+Trumps Migrationsbeamten,Trumps Migrationsbeamten,PER,0.0,0.0,de,1
+Bruder Bill Kaulitz,Bruder Bill Kaulitz,PER,0.35,0.0,de,1
+Putins Sonderbeauftragter,Putins Sonderbeauftragter,PER,0.0,1.0,de,1
+Kirill Dmitrijew,Kirill Dmitrijew,PER,0.0,1.0,de,1
+Alexander Stubb,Alexander Stubb,PER,0.0,0.0,de,1
+Usman Nurmagomedov,Usman Nurmagomedov,PER,0.0,0.0,de,1
+Peter Pellegrini,Peter Pellegrini,PER,0.0,0.0,de,1
+US-Verteidigungsminister Hegseth,US-Verteidigungsminister Hegseth,PER,0.0,0.0,de,1
+Tino Chrupalla,Tino Chrupalla,PER,1.0,0.0,de,1
+Heidis Laufsteg-Lieblinge,Heidis Laufsteg-Lieblinge,PER,0.0,0.0,de,1
+Jared Kushner,Jared Kushner,PER,1.0,0.0,de,1
+Abdullah bin Zayed Al Nahyan,Abdullah bin Zayed Al Nahyan,PER,1.0,0.0,de,1
+Judoka Teddy Riner,Judoka Teddy Riner,PER,0.0,0.0,de,1
+Donald Trump angeordn,Donald Trump angeordn,PER,0.0,0.0,de,1
+Judo-Weltmeister Teddy Riner,Judo-Weltmeister Teddy Riner,PER,0.0,0.0,de,1
+Thomas Süssli,Thomas Süssli,PER,-1.0,0.0,de,1
+Harry Potter,Harry Potter,PER,0.0,0.0,de,1
+“-Moderator Bill Kaulitz,“-Moderator Bill Kaulitz,PER,0.0,0.0,de,1
+Ordnungsamt Leipzig,Ordnungsamt Leipzig,PER,1.0,0.0,de,1
 Ridley Scott,Ridley Scott,PER,0.0,0.0,de,1
+Frankreichs Grüne,Frankreichs Grüne,PER,0.0,0.0,de,1
 Michelle Yeoh,Michelle Yeoh,PER,0.0,0.0,de,1
 Ex-Premier Édouard P,Ex-Premier Édouard P,PER,0.7,0.0,de,1
 Frankreichs Bürgerliche,Frankreichs Bürgerliche,PER,-1.0,0.0,de,1
 Wolodymyr Se,Wolodymyr Se,PER,0.0,0.0,de,1
 Robert Pattinsons,Robert Pattinsons,PER,0.0,0.0,de,1
 James Bonds,James Bonds,PER,0.15000000000000002,0.0,de,1
-Robert Pa,Robert Pa,PER,0.0,0.0,de,1
-Eva Rinaldi,Eva Rinaldi,PER,-0.3333333333333333,0.6666666666666666,de,1
-Kriegt John Malkovich,Kriegt John Malkovich,PER,0.0,0.0,de,1
-Nicholas Hoult durc,Nicholas Hoult durc,PER,0.0,0.0,de,1
-Judo-Star Teddy Riner,Judo-Star Teddy Riner,PER,0.0,0.0,de,1
-Republikaner Jordan,Republikaner Jordan,PER,0.0,0.0,de,1
-Donald Trump abzuse,Donald Trump abzuse,PER,0.0,0.0,de,1
-Und Putin,Und Putin,PER,0.0,0.0,de,1
-Trump-Kritiker Thomas Massie,Trump-Kritiker Thomas Massie,PER,0.0,0.0,de,1
-Trumps Gegnern,Trumps Gegnern,PER,-0.7,0.0,de,1
-nan US-Verteidigungsminister,nan US-Verteidigungsminister,PER,-1.0,0.0,de,1
-Mann fürs Grobe,Mann fürs Grobe,PER,-1.0,0.0,de,1
-Robert P,Robert P,PER,1.0,0.0,de,1
-Jean-Noël Barrot,Jean-Noël Barrot,PER,0.0,0.0,de,1
-Ex-OMV-Chef Rainer Seele,Ex-OMV-Chef Rainer Seele,PER,0.0,0.0,de,1
-Rainer Seeles,Rainer Seeles,PER,0.7,0.0,de,1
-SZ Wirtschaftsgipfel,SZ Wirtschaftsgipfel,PER,-1.0,0.0,de,1
-Chuck Schumer,Chuck Schumer,PER,-1.0,0.0,de,1
-Hakeem Jeffries,Hakeem Jeffries,PER,-1.0,0.0,de,1
-Trumps Kriegsminister,Trumps Kriegsminister,PER,-0.7,0.0,de,1
+US-Filmkritiker Da,US-Filmkritiker Da,PER,0.5,0.5,de,1
+James Bon,James Bon,PER,0.5,0.5,de,1
+Jesse Klaver,Jesse Klaver,PER,0.7,0.0,de,1
+Gabriel Zucman organis,Gabriel Zucman organis,PER,0.0,0.0,de,1
+Streaming-Tipp des Tages,Streaming-Tipp des Tages,PER,0.0,0.0,de,1
+Daniel Craigs Abschiedsvor,Daniel Craigs Abschiedsvor,PER,0.0,1.0,de,1
+Zwillingsbruder Bill,Zwillingsbruder Bill,PER,0.0,0.0,de,1
+Zwillingsbruder Tom,Zwillingsbruder Tom,PER,0.0,0.0,de,1
+Monica Bellucci,Monica Bellucci,PER,0.7,0.0,de,1
+Europas Linke,Europas Linke,PER,0.0,0.0,de,1
+Dominique de Villepin,Dominique de Villepin,PER,0.0,0.0,de,1
+Ulrich Siegmund,Ulrich Siegmund,PER,0.0,0.0,de,1
+Matt Damon,Matt Damon,PER,-0.7,0.0,de,1
+Daniel Craigs Abschieds,Daniel Craigs Abschieds,PER,0.0,1.0,de,1
+Tom Kauli,Tom Kauli,PER,0.0,0.0,de,1
+David Mitchell,David Mitchell,PER,0.0,0.0,de,1
+Comedian David Mitchell,Comedian David Mitchell,PER,0.0,0.0,de,1
+Nathan Fielders,Nathan Fielders,PER,0.0,0.0,de,1
+Lance Oppenheim,Lance Oppenheim,PER,0.0,0.0,de,1
+Topmodel Heidi Klum,Topmodel Heidi Klum,PER,0.0,0.0,de,1
+Plastilinhund Gromit,Plastilinhund Gromit,PER,0.0,0.0,de,1
+Cillian Murphy Dr Doom,Cillian Murphy Dr Doom,PER,0.0,0.0,de,1
+Burkhard Jung,Burkhard Jung,PER,0.0,0.0,de,1
+Tech-Hochstaplerin Elizabeth Holmes,Tech-Hochstaplerin Elizabeth Holmes,PER,0.7,0.0,de,1
+Nvidia-Boss Jensen Huang,Nvidia-Boss Jensen Huang,PER,0.7,0.0,de,1
+Frankreichs Staatsausgaben,Frankreichs Staatsausgaben,PER,-1.0,0.0,de,1
+Stefan Raabs Frauenwitz,Stefan Raabs Frauenwitz,PER,0.0,0.0,de,1
+Stefan Raabs Witz,Stefan Raabs Witz,PER,0.0,0.0,de,1
+Heidi Klums Wechseljahre,Heidi Klums Wechseljahre,PER,0.0,0.0,de,1
+Marie-Joan Schmidt,Marie-Joan Schmidt,PER,0.0,0.0,de,1
+Naomie Harris,Naomie Harris,PER,0.7,0.0,de,1
+Léa Seydoux,Léa Seydoux,PER,0.7,0.0,de,1
+Tom Kaulitz „Europas,Tom Kaulitz „Europas,PER,0.0,0.0,de,1
+Idris Elba,Idris Elba,PER,0.0,0.0,de,1
+Dschungelcamp-Moderator Jan Köppen,Dschungelcamp-Moderator Jan Köppen,PER,0.0,0.0,de,1
+Ex-Showmaster Thomas Gottschalk,Ex-Showmaster Thomas Gottschalk,PER,0.0,0.0,de,1
+Bill Kaulitz’,Bill Kaulitz’,PER,-0.15000000000000002,0.0,de,1
+Rote Sofa,Rote Sofa,PER,0.0,0.0,de,1
+Florence Pugh,Florence Pugh,PER,0.0,0.0,de,1
+Bruder Tom,Bruder Tom,PER,-0.7,0.0,de,1
+Jeff Bezos mi,Jeff Bezos mi,PER,0.7,0.0,de,1
+Amazon-Gründer Bezos,Amazon-Gründer Bezos,PER,0.0,0.0,de,1
 Pentagonchef Hegseth,Pentagonchef Hegseth,PER,0.0,0.0,de,1
-Constantin Schreiber,Constantin Schreiber,PER,0.0,0.0,de,1
-will Le Pen,will Le Pen,PER,-1.0,0.0,de,1
-Marie-José Pérec,Marie-José Pérec,PER,0.0,0.0,de,1
-will Frankreichs,will Frankreichs,PER,0.0,0.0,de,1
-Kremlchef Wladimir Putin,Kremlchef Wladimir Putin,PER,-0.7,0.0,de,1
-Judo-Star Riner,Judo-Star Riner,PER,1.0,0.0,de,1
-Milliardärenteurer Kulturbau,Milliardärenteurer Kulturbau,PER,0.0,0.0,de,1
-Sam Rockwell,Sam Rockwell,PER,0.0,0.0,de,1
-Judo-Weltmeister Teddy Riner,Judo-Weltmeister Teddy Riner,PER,0.0,0.0,de,1
-Donald Trump angeordn,Donald Trump angeordn,PER,0.0,0.0,de,1
-Judoka Teddy Riner,Judoka Teddy Riner,PER,0.0,0.0,de,1
-Großbritanniens Premier Andy Burnham,Großbritanniens Premier Andy Burnham,PER,-1.0,0.0,de,1
-Gustav Schäfer,Gustav Schäfer,PER,0.7,0.0,de,1
-Bildungsministerin Karin Prien,Bildungsministerin Karin Prien,PER,0.0,0.0,de,1
-Patriots-Quarterback Drake Maye,Patriots-Quarterback Drake Maye,PER,-1.0,0.0,de,1
-Detroit-Star Aidan Hutchinson,Detroit-Star Aidan Hutchinson,PER,-1.0,0.0,de,1
-Fernando Mendoza,Fernando Mendoza,PER,0.0,0.0,de,1
-Dobrindts Ruanda-Plan,Dobrindts Ruanda-Plan,PER,0.0,0.0,de,1
-Wodka Martini,Wodka Martini,PER,0.85,0.0,de,1
-Du Hazel Brugger,Du Hazel Brugger,PER,0.0,1.0,de,1
-Geheimdienst-Experte Thomas Riegler,Geheimdienst-Experte Thomas Riegler,PER,-1.0,0.0,de,1
-Nicholas Hoult,Nicholas Hoult,PER,0.0,0.0,de,1
-Liveblog Uschakow,Liveblog Uschakow,PER,-0.7,0.0,de,1
+abrasierte Augenbraue,abrasierte Augenbraue,PER,0.0,0.0,de,1
+Daniel Cr,Daniel Cr,PER,0.0,1.0,de,1
 Éric Ciotti,Éric Ciotti,PER,0.0,0.0,de,1
-Frank Gehrys Guggenheim-Ableger,Frank Gehrys Guggenheim-Ableger,PER,0.0,0.0,de,1
-Thomas Süssli,Thomas Süssli,PER,-1.0,0.0,de,1
-Putins Sonderbeauftragter,Putins Sonderbeauftragter,PER,0.0,1.0,de,1
-Kirill Dmitrijew,Kirill Dmitrijew,PER,0.0,1.0,de,1
-Alexander Stubb,Alexander Stubb,PER,0.0,0.0,de,1
-Usman Nurmagomedov,Usman Nurmagomedov,PER,0.0,0.0,de,1
-Peter Pellegrini,Peter Pellegrini,PER,0.0,0.0,de,1
+Bill Kaulitz datet,Bill Kaulitz datet,PER,1.0,0.0,de,1
 Donald Trumps Assistentin,Donald Trumps Assistentin,PER,0.7,0.0,de,1
-US-Verteidigungsminister Hegseth,US-Verteidigungsminister Hegseth,PER,0.0,0.0,de,1
-Tino Chrupalla,Tino Chrupalla,PER,1.0,0.0,de,1
-Jared Kushner,Jared Kushner,PER,1.0,0.0,de,1
-Tom Glück,Tom Glück,PER,0.0,0.0,de,1
-Abdullah bin Zayed Al Nahyan,Abdullah bin Zayed Al Nahyan,PER,1.0,0.0,de,1
-Trumps Texas-Albtraum,Trumps Texas-Albtraum,PER,-1.0,0.0,de,1
-US-Kriegsminister Pete Hegseth,US-Kriegsminister Pete Hegseth,PER,1.0,0.0,de,1
-Tokio-Hotel-Zwillinge Bill,Tokio-Hotel-Zwillinge Bill,PER,0.0,0.0,de,1
-Noch-Ministerpräsident Schulze,Noch-Ministerpräsident Schulze,PER,1.0,0.0,de,1
-"Michael Showalters ""Verity","Michael Showalters ""Verity",PER,0.0,0.0,de,1
-Doppelgesichtiges Enigma,Doppelgesichtiges Enigma,PER,0.0,0.0,de,1
-Thomas Bareiß,Thomas Bareiß,PER,0.0,0.0,de,1
-Alejandro González Iñárritus,Alejandro González Iñárritus,PER,0.0,0.0,de,1
-Sandra Hüller,Sandra Hüller,PER,0.0,0.0,de,1
-Florian H,Florian H,PER,0.0,0.0,de,1
-Rafael Leão,Rafael Leão,PER,0.0,0.0,de,1
-Charles des Völkermords,Charles des Völkermords,PER,-1.0,0.0,de,1
-Buch „Swan Song“,Buch „Swan Song“,PER,1.0,0.0,de,1
-Bruder Bill,Bruder Bill,PER,0.7,0.0,de,1
-Heidi Klums Halloween-Party,Heidi Klums Halloween-Party,PER,0.0,0.0,de,1
-Le Défilé,Le Défilé,PER,0.7,0.0,de,1
-Charles III,Charles III,PER,0.0,0.0,de,1
-James Bond-Filme,James Bond-Filme,PER,0.0,0.0,de,1
-Olivia Colman,Olivia Colman,PER,0.7,0.0,de,1
-Harrys Sorge,Harrys Sorge,PER,0.0,0.0,de,1
-Lady Diana ,Lady Diana ,PER,0.0,0.0,de,1
-Prinzessin Dianas,Prinzessin Dianas,PER,0.0,0.0,de,1
-Isaac Asimov,Isaac Asimov,PER,1.0,0.0,de,1
-Alejandro Iñárritus,Alejandro Iñárritus,PER,0.0,0.8,de,1
-Iris Berben,Iris Berben,PER,1.0,0.0,de,1
-Céline Dion,Céline Dion,PER,1.0,0.0,de,1
-arbeitsreichem Jahr,arbeitsreichem Jahr,PER,0.0,0.0,de,1
-Quarterback-Star Aaron Rodgers,Quarterback-Star Aaron Rodgers,PER,0.0,0.0,de,1
-Mike McCarthy,Mike McCarthy,PER,0.0,0.0,de,1
-Anne Hathaway Dakota Johnson,Anne Hathaway Dakota Johnson,PER,0.0,0.0,de,1
-Marine Le Pens,Marine Le Pens,PER,-1.0,0.0,de,1
-Sky Roberts,Sky Roberts,PER,0.7,0.0,de,1
-Jeff Crank,Jeff Crank,PER,0.7,0.0,de,1
-Virginia Giuffre,Virginia Giuffre,PER,0.0,0.0,de,1
-Ex-Prinz Andrews Anwesen,Ex-Prinz Andrews Anwesen,PER,0.7,0.0,de,1
-Sébastien Lecornu,Sébastien Lecornu,PER,0.0,0.0,de,1
-Le Pens Wirtschaftsprogramm,Le Pens Wirtschaftsprogramm,PER,-1.0,0.0,de,1
-Grünen-Co-Chef Felix Banaszak,Grünen-Co-Chef Felix Banaszak,PER,0.0,0.0,de,1
-Cristiano Ronald,Cristiano Ronald,PER,0.0,0.0,de,1
-Lyon Straßenschlachten,Lyon Straßenschlachten,PER,0.0,0.0,de,1
-Frankreichs Schulen brennen,Frankreichs Schulen brennen,PER,-0.7,0.0,de,1
-Jorge Jesus Wortbruch,Jorge Jesus Wortbruch,PER,0.0,0.0,de,1
-Cornelia Lehmann,Cornelia Lehmann,PER,0.0,0.0,de,1
-Monika Gruber,Monika Gruber,PER,0.0,0.0,de,1
-Kim Kardashian,Kim Kardashian,PER,1.0,0.0,de,1
-Reinhard Mey,Reinhard Mey,PER,1.0,0.0,de,1
-Deserteur Ronaldo,Deserteur Ronaldo,PER,0.0,0.0,de,1
-Tom Cruises,Tom Cruises,PER,0.0,0.0,de,1
-Jack Smith,Jack Smith,PER,0.0,0.0,de,1
-Harald Schmidt,Harald Schmidt,PER,0.0,0.0,de,1
-Michael Douglas,Michael Douglas,PER,0.7,0.0,de,1
-Dakota Johnsons Wein-Beichte,Dakota Johnsons Wein-Beichte,PER,0.0,0.0,de,1
-Vorgezogenes Geburtstagsgeschenk,Vorgezogenes Geburtstagsgeschenk,PER,0.0,0.0,de,1
-Michael Showalter,Michael Showalter,PER,0.0,0.0,de,1
-arbeitsreichem Jahr ,arbeitsreichem Jahr ,PER,0.0,0.0,de,1
-Kendall Jenner,Kendall Jenner,PER,0.0,0.0,de,1
-Ex-Kanzerlamtschef Altmaier,Ex-Kanzerlamtschef Altmaier,PER,0.0,0.0,de,1
-Charles platzen,Charles platzen,PER,0.0,0.0,de,1
-AfD-Politiker Leif-Erik Holm,AfD-Politiker Leif-Erik Holm,PER,1.0,0.0,de,1
-Leif-Erik Holm,Leif-Erik Holm,PER,1.0,0.0,de,1
-Holm mus,Holm mus,PER,0.0,0.0,de,1
-AfD-Spitzenkandidat Leif-Erik Holm,AfD-Spitzenkandidat Leif-Erik Holm,PER,0.0,1.0,de,1
-Leif Erik Holm,Leif Erik Holm,PER,0.0,0.0,de,1
-Lanz AfD-Spitzenkandidat Holms,Lanz AfD-Spitzenkandidat Holms,PER,0.0,0.0,de,1
-Actionstar Tom Cruise,Actionstar Tom Cruise,PER,-1.0,0.0,de,1
-Meghan sch,Meghan sch,PER,-1.0,0.0,de,1
-Dianas Bruder Charles Spencer,Dianas Bruder Charles Spencer,PER,0.0,0.0,de,1
-Pamela Anderson,Pamela Anderson,PER,0.0,0.0,de,1
-Putin Perlhirse,Putin Perlhirse,PER,0.0,0.0,de,1
-Lionel Richi,Lionel Richi,PER,0.0,0.0,de,1
-Tim Klüssendorf,Tim Klüssendorf,PER,-0.7,0.0,de,1
-Hollywoodstar Tom Cruise,Hollywoodstar Tom Cruise,PER,0.0,0.0,de,1
-Linken-Politiker Jan van Aken,Linken-Politiker Jan van Aken,PER,0.7,0.0,de,1
-Martin Hikel,Martin Hikel,PER,0.0,0.0,de,1
-van Aken,van Aken,PER,0.0,0.0,de,1
-Tayyip Erdogan,Tayyip Erdogan,PER,0.0,0.0,de,1
-Mahmud Abbas,Mahmud Abbas,PER,0.0,1.0,de,1
-Giorgia Meloni,Giorgia Meloni,PER,0.0,1.0,de,1
-Max Schrader,Max Schrader,PER,0.0,0.0,de,1
-Sly Stallone,Sly Stallone,PER,0.0,0.0,de,1
-Lisa-Maria Röhling,Lisa-Maria Röhling,PER,0.0,0.0,de,1
-Conrad Harrigan,Conrad Harrigan,PER,0.0,0.0,de,1
-Rivale Newsom,Rivale Newsom,PER,-0.85,0.0,de,1
-Issa Remmo,Issa Remmo,PER,0.0,0.0,de,1
-Heftiger Schlagabtausch,Heftiger Schlagabtausch,PER,0.0,0.0,de,1
-Willem Dafoe,Willem Dafoe,PER,0.7,0.0,de,1
-Andy Burnhams,Andy Burnhams,PER,0.0,0.0,de,1
-Drake Maye,Drake Maye,PER,0.0,0.0,de,1
-Sabrina Carpen,Sabrina Carpen,PER,0.7,0.0,de,1
-Bruno Mars,Bruno Mars,PER,0.7,0.0,de,1
-Ariana Grande,Ariana Grande,PER,0.7,0.0,de,1
-Superstar Madonna,Superstar Madonna,PER,1.0,0.0,de,1
-Swifts Musikvideo,Swifts Musikvideo,PER,0.0,0.0,de,1
-Benjamin Netanjahus,Benjamin Netanjahus,PER,-1.0,0.0,de,1
-Franz Josef Wagner,Franz Josef Wagner,PER,0.0,0.0,de,1
-Wolfgang Petry,Wolfgang Petry,PER,-1.0,0.0,de,1
-John Wilson,John Wilson,PER,0.0,0.0,de,1
-Franz Georg Strauß,Franz Georg Strauß,PER,1.0,0.0,de,1
-Max Dietl,Max Dietl,PER,1.0,0.0,de,1
-Heidi schießt Seifenblasen,Heidi schießt Seifenblasen,PER,-0.7,0.0,de,1
-Morgan Uncensored,Morgan Uncensored,PER,0.0,0.0,de,1
-Diana packt,Diana packt,PER,0.0,0.0,de,1
-Papst Leos XIV,Papst Leos XIV,PER,1.0,0.0,de,1
-Mathilde von Belgien,Mathilde von Belgien,PER,0.0,0.0,de,1
-Herfried Münkler,Herfried Münkler,PER,0.0,0.0,de,1
-CDU-Mitglied Andreas Rödder,CDU-Mitglied Andreas Rödder,PER,0.0,0.0,de,1
-Andreas Rödder,Andreas Rödder,PER,0.0,0.0,de,1
-Luna Wedler,Luna Wedler,PER,0.7,0.0,de,1
-Tom Hiddleston,Tom Hiddleston,PER,0.7,0.0,de,1
-Trump-Sohn Don Jr,Trump-Sohn Don Jr,PER,0.0,0.0,de,1
-Joseph Beuys,Joseph Beuys,PER,0.0,0.0,de,1
-Liveblog Donald Trump,Liveblog Donald Trump,PER,0.0,0.0,de,1
-LeBron James,LeBron James,PER,0.0,0.0,de,1
-"Wiedergeburt"" Frankreichs","Wiedergeburt"" Frankreichs",PER,0.0,0.0,de,1
-Frankreichs Ultra-Rechte,Frankreichs Ultra-Rechte,PER,-1.0,0.0,de,1
-Johanna von Orléans,Johanna von Orléans,PER,-0.7,0.0,de,1
-Martina Meister,Martina Meister,PER,0.0,0.0,de,1
-Le Pens,Le Pens,PER,0.0,0.0,de,1
-Cate Blanchett,Cate Blanchett,PER,0.0,0.0,de,1
-Chris Pratt zu,Chris Pratt zu,PER,0.0,0.0,de,1
-Golfkomödie Stick,Golfkomödie Stick,PER,0.0,0.0,de,1
-Chris Pratt,Chris Pratt,PER,0.0,0.0,de,1
-NBA-Star LeBron James,NBA-Star LeBron James,PER,0.0,0.0,de,1
-LeBron James Aufwärmübungen,LeBron James Aufwärmübungen,PER,0.0,0.0,de,1
-Trumps Kommunikationsdirektor,Trumps Kommunikationsdirektor,PER,0.0,0.0,de,1
-WELT-Korrespondent Michael Wüllenweber,WELT-Korrespondent Michael Wüllenweber,PER,0.0,0.0,de,1
-Armin Laschet,Armin Laschet,PER,0.0,0.0,de,1
-Anthony Scaramucci Donald Trump,Anthony Scaramucci Donald Trump,PER,0.0,0.0,de,1
-Michael Mittermeier Amerika,Michael Mittermeier Amerika,PER,0.0,0.0,de,1
-Maybrit Illner,Maybrit Illner,PER,0.0,0.0,de,1
-Musk Starlink-Drosselung,Musk Starlink-Drosselung,PER,0.7,0.0,de,1
-Katie Zacharias Rauswurf,Katie Zacharias Rauswurf,PER,0.0,0.0,de,1
-Microsoft-Mitgründer Bill Gates,Microsoft-Mitgründer Bill Gates,PER,0.0,0.0,de,1
-Sascha Lobo,Sascha Lobo,PER,0.0,0.0,de,1
-Bill Gates,Bill Gates,PER,0.0,0.0,de,1
-Chinas Sta,Chinas Sta,PER,0.0,0.0,de,1
-Thomas GottschalkMarkus,Thomas GottschalkMarkus,PER,1.0,0.0,de,1
-Marine Le Pen,Marine Le Pen,PER,0.0,0.0,de,1
-Trumps Epstein-Verbindungen,Trumps Epstein-Verbindungen,PER,0.0,0.0,de,1
-Abdul El-Sajed,Abdul El-Sajed,PER,0.0,0.0,de,1
-Kylian Mbappé,Kylian Mbappé,PER,0.0,0.0,de,1
-Stevens Parteikollege Abdul El-Sayed,Stevens Parteikollege Abdul El-Sayed,PER,0.0,0.0,de,1
-Demokratin Stevens,Demokratin Stevens,PER,0.0,0.0,de,1
-Trumps Amerika,Trumps Amerika,PER,-0.5,0.5,de,1
-Deutschlands bekan,Deutschlands bekan,PER,0.0,0.0,de,1
-Dymtro Lubinez,Dymtro Lubinez,PER,-0.7,0.0,de,1
-Liveblog Lantratowa,Liveblog Lantratowa,PER,-0.7,0.0,de,1
-Kaja Kallas,Kaja Kallas,PER,0.0,0.0,de,1
+James Bond Robert Pattinson,James Bond Robert Pattinson,PER,0.0,0.0,de,1
+Robert Pa,Robert Pa,PER,0.0,0.0,de,1
+Bill Kaulitz datet Ex-Fußballprofi Christian Lell,Bill Kaulitz datet Ex-Fußballprofi Christian Lell,PER,0.0,0.0,de,1
+Javier Bardem,Javier Bardem,PER,1.0,0.0,de,1
+Raoul Silva,Raoul Silva,PER,1.0,0.0,de,1
+Jan Köppen,Jan Köppen,PER,-1.0,0.0,de,1
+Trumps Cyberbeauftragter,Trumps Cyberbeauftragter,PER,0.0,0.0,de,1
+Rainer Langhans,Rainer Langhans,PER,0.0,0.0,de,1
+Mann von Welt,Mann von Welt,PER,0.0,0.0,de,1
+Mega-Star Robert Pattinson,Mega-Star Robert Pattinson,PER,0.7,0.0,de,1
+Ian Flemings,Ian Flemings,PER,0.0,0.0,de,1
+Ian Fleming,Ian Fleming,PER,0.0,0.0,de,1
+Michael Caine,Michael Caine,PER,0.0,0.0,de,1
+Dwayne „The Rock“ Johnson,Dwayne „The Rock“ Johnson,PER,0.7,0.0,de,1
+Dwayne The Rock Johnson,Dwayne The Rock Johnson,PER,0.7,0.0,de,1
+Talklegende Bettina Böttinger,Talklegende Bettina Böttinger,PER,0.0,0.0,de,1
+Hollywood-Star James Bond,Hollywood-Star James Bond,PER,0.0,0.0,de,1
+Anton Ihle,Anton Ihle,PER,0.0,0.0,de,1
+Bond-Nachfolger Pattinson,Bond-Nachfolger Pattinson,PER,1.0,0.0,de,1
+Tom Ford,Tom Ford,PER,0.0,0.0,de,1
+Gustav Schäfer,Gustav Schäfer,PER,0.7,0.0,de,1
+Du Hazel Brugger,Du Hazel Brugger,PER,0.0,1.0,de,1
+Trumps Söhne,Trumps Söhne,PER,0.0,0.0,de,1
+Trumps Kriegsminister,Trumps Kriegsminister,PER,-0.7,0.0,de,1
 Flávio Bolsonaro,Flávio Bolsonaro,PER,0.0,0.0,de,1
-Philip Pratts,Philip Pratts,PER,0.0,0.0,de,1
-Sasha Bühler,Sasha Bühler,PER,0.0,0.0,de,1
-Marcel Dettling,Marcel Dettling,PER,0.0,0.0,de,1
-Lionel Hahn,Lionel Hahn,PER,0.0,0.0,de,1
-Trump von Putin,Trump von Putin,PER,0.0,0.0,de,1
-Changpeng Zhao,Changpeng Zhao,PER,-0.7,0.0,de,1
-Audi-Chef Gernot Döllner,Audi-Chef Gernot Döllner,PER,-0.5,0.5,de,1
-Markus Söder,Markus Söder,PER,0.0,0.0,de,1
-Brett Syl,Brett Syl,PER,0.0,0.0,de,1
-Lagarde de,Lagarde de,PER,0.0,0.0,de,1
-Claudia Wanner,Claudia Wanner,PER,0.0,0.0,de,1
-Barry Keoghan öffen,Barry Keoghan öffen,PER,0.0,0.0,de,1
-Ohne Skalpell,Ohne Skalpell,PER,0.0,0.0,de,1
-Kirsten Girschick,Kirsten Girschick,PER,0.0,0.0,de,1
-weiterlesenKylian Mbappé,weiterlesenKylian Mbappé,PER,0.0,0.0,de,1
-Trumps Rausschmiss-Liste,Trumps Rausschmiss-Liste,PER,0.0,0.0,de,1
-trumps pressesprecherin,trumps pressesprecherin,PER,0.0,0.0,de,1
-Jessica Chastain,Jessica Chastain,PER,0.0,0.0,de,1
-Alexander Schwei,Alexander Schwei,PER,0.0,0.0,de,1
-Guilfoyle der,Guilfoyle der,PER,0.0,0.0,de,1
-Ilhan Omar,Ilhan Omar,PER,0.0,0.0,de,1
+Constantin Schreiber,Constantin Schreiber,PER,0.0,0.0,de,1
+Ronaldo pfeffert,Ronaldo pfeffert,PER,0.0,0.0,de,1
 Katie Zacharia am,Katie Zacharia am,PER,1.0,0.0,de,1
 JackPrinzessin Eugenie,JackPrinzessin Eugenie,PER,1.0,0.0,de,1
 Donald Tr,Donald Tr,PER,0.0,0.0,de,1
@@ -586,9 +406,9 @@ Trump-Kritikerin Omar,Trump-Kritikerin Omar,PER,0.0,0.0,de,1
 Frankreichs Linke,Frankreichs Linke,PER,0.0,0.0,de,1
 Glucksmanns Linke,Glucksmanns Linke,PER,0.0,0.0,de,1
 Zukunft Trumps,Zukunft Trumps,PER,0.0,0.0,de,1
-Ronaldo pfeffert,Ronaldo pfeffert,PER,0.0,0.0,de,1
-Katie Zacharia ,Katie Zacharia ,PER,0.0,0.0,de,1
+Alexander Schwei,Alexander Schwei,PER,0.0,0.0,de,1
 Trumps Sohn crasht Athen,Trumps Sohn crasht Athen,PER,0.0,0.0,de,1
+Guilfoyle der,Guilfoyle der,PER,0.0,0.0,de,1
 Donald Trump Junior,Donald Trump Junior,PER,0.0,0.0,de,1
 Vorwurf Bestechlichkeit,Vorwurf Bestechlichkeit,PER,0.0,0.0,de,1
 will Talarico,will Talarico,PER,1.0,0.0,de,1
@@ -599,13 +419,10 @@ George Clooney,George Clooney,PER,0.7,0.0,de,1
 Weltläufige Juristin,Weltläufige Juristin,PER,0.0,0.0,de,1
 Trumps Medienkonzern,Trumps Medienkonzern,PER,1.0,0.0,de,1
 Mark Epstein,Mark Epstein,PER,0.0,0.0,de,1
+Ilhan Omar,Ilhan Omar,PER,0.0,0.0,de,1
 Kimberly Guilfoyles,Kimberly Guilfoyles,PER,0.7,0.0,de,1
-Griechenland-Botschafterin Guilfoyle,Griechenland-Botschafterin Guilfoyle,PER,0.0,0.0,de,1
-Liveblog Irankrieg,Liveblog Irankrieg,PER,-0.7,0.0,de,1
-Katie Zacharia hochnervös,Katie Zacharia hochnervös,PER,0.0,0.0,de,1
-Donald Trumps Pressesprecherin,Donald Trumps Pressesprecherin,PER,0.0,0.0,de,1
-Trump feuert Pressesprecherin,Trump feuert Pressesprecherin,PER,0.0,0.0,de,1
-Donald Tru,Donald Tru,PER,0.0,0.0,de,1
+Joseph Beuys,Joseph Beuys,PER,0.0,0.0,de,1
+China gezog,China gezog,PER,0.0,0.0,de,1
 Donald Trump Zacharia,Donald Trump Zacharia,PER,0.0,0.0,de,1
 Trumps Pressesprecherin,Trumps Pressesprecherin,PER,-0.7,0.0,de,1
 Katie Zacharia von Trump,Katie Zacharia von Trump,PER,0.0,0.0,de,1
@@ -616,8 +433,8 @@ Sean Hannity,Sean Hannity,PER,1.0,0.0,de,1
 Sam Mendes,Sam Mendes,PER,1.0,0.0,de,1
 Paul Mescal,Paul Mescal,PER,0.0,0.0,de,1
 Tech-Milliardär Musk,Tech-Milliardär Musk,PER,0.7,0.0,de,1
-China gezog,China gezog,PER,0.0,0.0,de,1
 Sprecherin Zacharia,Sprecherin Zacharia,PER,1.0,0.0,de,1
+Griechenland-Botschafterin Guilfoyle,Griechenland-Botschafterin Guilfoyle,PER,0.0,0.0,de,1
 Wolfgang Schmidt jedoc,Wolfgang Schmidt jedoc,PER,0.7,0.0,de,1
 Rategast Eko Fresh,Rategast Eko Fresh,PER,0.0,0.0,de,1
 Chris Tall,Chris Tall,PER,0.0,0.0,de,1
@@ -626,4 +443,162 @@ Ronan Keating,Ronan Keating,PER,0.7,0.0,de,1
 Trumps Kurs,Trumps Kurs,PER,0.0,0.0,de,1
 Brajan Gruda,Brajan Gruda,PER,0.0,0.0,de,1
 Debüt-Auftritt von Trumps,Debüt-Auftritt von Trumps,PER,0.0,0.0,de,1
-Trumps Migrationsbeamten,Trumps Migrationsbeamten,PER,0.0,0.0,de,1
+Katie Zacharia hochnervös,Katie Zacharia hochnervös,PER,0.0,0.0,de,1
+Liveblog Irankrieg,Liveblog Irankrieg,PER,-0.7,0.0,de,1
+Jessica Chastain,Jessica Chastain,PER,0.0,0.0,de,1
+Ex-Kanzerlamtschef Altmaier,Ex-Kanzerlamtschef Altmaier,PER,0.0,0.0,de,1
+Trump feuert Pressesprecherin,Trump feuert Pressesprecherin,PER,0.0,0.0,de,1
+Charles des Völkermords,Charles des Völkermords,PER,-1.0,0.0,de,1
+Mike McCarthy,Mike McCarthy,PER,0.0,0.0,de,1
+Quarterback-Star Aaron Rodgers,Quarterback-Star Aaron Rodgers,PER,0.0,0.0,de,1
+Noch-Ministerpräsident Schulze,Noch-Ministerpräsident Schulze,PER,1.0,0.0,de,1
+"Michael Showalters ""Verity","Michael Showalters ""Verity",PER,0.0,0.0,de,1
+Doppelgesichtiges Enigma,Doppelgesichtiges Enigma,PER,0.0,0.0,de,1
+Thomas Bareiß,Thomas Bareiß,PER,0.0,0.0,de,1
+Alejandro González Iñárritus,Alejandro González Iñárritus,PER,0.0,0.0,de,1
+Sandra Hüller,Sandra Hüller,PER,0.0,0.0,de,1
+Florian H,Florian H,PER,0.0,0.0,de,1
+Rafael Leão,Rafael Leão,PER,0.0,0.0,de,1
+Buch „Swan Song“,Buch „Swan Song“,PER,1.0,0.0,de,1
+Prinzessin Kate,Prinzessin Kate,PER,0.7,0.0,de,1
+Heidi Klums Halloween-Party,Heidi Klums Halloween-Party,PER,0.0,0.0,de,1
+Charles III,Charles III,PER,0.0,0.0,de,1
+James Bond-Filme,James Bond-Filme,PER,0.0,0.0,de,1
+Olivia Colman,Olivia Colman,PER,0.7,0.0,de,1
+Harrys Sorge,Harrys Sorge,PER,0.0,0.0,de,1
+Dianas Bruder,Dianas Bruder,PER,0.7,0.0,de,1
+Lady Diana ,Lady Diana ,PER,0.0,0.0,de,1
+Prinzessin Dianas,Prinzessin Dianas,PER,0.0,0.0,de,1
+Isaac Asimov,Isaac Asimov,PER,1.0,0.0,de,1
+Alejandro Iñárritus,Alejandro Iñárritus,PER,0.0,0.8,de,1
+Anne Hathaway Dakota Johnson,Anne Hathaway Dakota Johnson,PER,0.0,0.0,de,1
+Marine Le Pens,Marine Le Pens,PER,-1.0,0.0,de,1
+Trump-Sohn Don Jr,Trump-Sohn Don Jr,PER,0.0,0.0,de,1
+Jorge Jesus Wortbruch,Jorge Jesus Wortbruch,PER,0.0,0.0,de,1
+Sky Roberts,Sky Roberts,PER,0.7,0.0,de,1
+Jeff Crank,Jeff Crank,PER,0.7,0.0,de,1
+Virginia Giuffre,Virginia Giuffre,PER,0.0,0.0,de,1
+Ex-Prinz Andrews Anwesen,Ex-Prinz Andrews Anwesen,PER,0.7,0.0,de,1
+Sébastien Lecornu,Sébastien Lecornu,PER,0.0,0.0,de,1
+Le Pens Wirtschaftsprogramm,Le Pens Wirtschaftsprogramm,PER,-1.0,0.0,de,1
+Grünen-Co-Chef Felix Banaszak,Grünen-Co-Chef Felix Banaszak,PER,0.0,0.0,de,1
+Cristiano Ronald,Cristiano Ronald,PER,0.0,0.0,de,1
+Lyon Straßenschlachten,Lyon Straßenschlachten,PER,0.0,0.0,de,1
+Frankreichs Schulen brennen,Frankreichs Schulen brennen,PER,-0.7,0.0,de,1
+Cornelia Lehmann,Cornelia Lehmann,PER,0.0,0.0,de,1
+Michael Showalter,Michael Showalter,PER,0.0,0.0,de,1
+Monika Gruber,Monika Gruber,PER,0.0,0.0,de,1
+Kim Kardashian,Kim Kardashian,PER,1.0,0.0,de,1
+Reinhard Mey,Reinhard Mey,PER,1.0,0.0,de,1
+Deserteur Ronaldo,Deserteur Ronaldo,PER,0.0,0.0,de,1
+Tom Cruises,Tom Cruises,PER,0.0,0.0,de,1
+Jack Smith,Jack Smith,PER,0.0,0.0,de,1
+Harald Schmidt,Harald Schmidt,PER,0.0,0.0,de,1
+Michael Douglas,Michael Douglas,PER,0.7,0.0,de,1
+Dakota Johnsons Wein-Beichte,Dakota Johnsons Wein-Beichte,PER,0.0,0.0,de,1
+Vorgezogenes Geburtstagsgeschenk,Vorgezogenes Geburtstagsgeschenk,PER,0.0,0.0,de,1
+Donald Tru,Donald Tru,PER,0.0,0.0,de,1
+Donald Trumps Pressesprecherin,Donald Trumps Pressesprecherin,PER,0.0,0.0,de,1
+will Le Pen,will Le Pen,PER,-1.0,0.0,de,1
+Elon Musks,Elon Musks,PER,0.0,0.0,de,1
+Tech-Milliardär Elon Musk,Tech-Milliardär Elon Musk,PER,0.0,0.0,de,1
+Putin Trump,Putin Trump,PER,1.0,0.0,de,1
+Florida-Gouverneur Ron DeSantis,Florida-Gouverneur Ron DeSantis,PER,0.0,0.0,de,1
+Trumps Iran-Krieg,Trumps Iran-Krieg,PER,0.0,0.0,de,1
+Henry Winkler,Henry Winkler,PER,1.0,0.0,de,1
+Trumps Niederlage,Trumps Niederlage,PER,0.7,0.0,de,1
+Daniel Craigs,Daniel Craigs,PER,0.0,0.0,de,1
+Trumps Ukraine-Kurs,Trumps Ukraine-Kurs,PER,0.0,1.0,de,1
+Margaret Qualley,Margaret Qualley,PER,0.0,0.0,de,1
+Dua Lipa,Dua Lipa,PER,0.0,0.0,de,1
+Robin Alexander,Robin Alexander,PER,0.0,0.0,de,1
+Vize-Ministerpräsident Hubert Aiwanger,Vize-Ministerpräsident Hubert Aiwanger,PER,-1.0,0.0,de,1
+Wolfram Weimer,Wolfram Weimer,PER,0.0,0.0,de,1
+CNN-Moderator Van Jones,CNN-Moderator Van Jones,PER,0.0,0.0,de,1
+Sandra Maischberger,Sandra Maischberger,PER,0.0,0.0,de,1
+Senatskandidat James Talarico,Senatskandidat James Talarico,PER,0.0,0.0,de,1
+Außenpolitik-Experte Thomas Jäger,Außenpolitik-Experte Thomas Jäger,PER,0.0,0.0,de,1
+Bildungsministerin Karin Prien,Bildungsministerin Karin Prien,PER,0.0,0.0,de,1
+US-Kriegsminister Pete Hegseth,US-Kriegsminister Pete Hegseth,PER,1.0,0.0,de,1
+Liveblog Donald Trump,Liveblog Donald Trump,PER,0.0,0.0,de,1
+Stevens Parteikollege Abdul El-Sayed,Stevens Parteikollege Abdul El-Sayed,PER,0.0,0.0,de,1
+Demokratin Stevens,Demokratin Stevens,PER,0.0,0.0,de,1
+Bayerns Wirtschaftsminister,Bayerns Wirtschaftsminister,PER,-1.0,0.0,de,1
+Trumps Midterm-Niederlage,Trumps Midterm-Niederlage,PER,1.0,0.0,de,1
+Deutschlands bekan,Deutschlands bekan,PER,0.0,0.0,de,1
+Jörg Wimalasena,Jörg Wimalasena,PER,1.0,0.0,de,1
+Marie-José Pérec,Marie-José Pérec,PER,0.0,0.0,de,1
+will Frankreichs,will Frankreichs,PER,0.0,0.0,de,1
+Judo-Star Riner,Judo-Star Riner,PER,1.0,0.0,de,1
+Sam Rockwell,Sam Rockwell,PER,0.0,0.0,de,1
+Kriegt John Malkovich,Kriegt John Malkovich,PER,0.0,0.0,de,1
+Pentagon-Chef Hegseth,Pentagon-Chef Hegseth,PER,0.0,0.0,de,1
+UFC-Boss Da,UFC-Boss Da,PER,0.0,0.0,de,1
+Meister New,Meister New,PER,0.9,0.0,de,1
+Gadi Eisenkot,Gadi Eisenkot,PER,0.7,0.0,de,1
+Wien-Konzerte von Taylor Swift,Wien-Konzerte von Taylor Swift,PER,0.0,0.0,de,1
+Sophia Maier,Sophia Maier,PER,1.0,0.0,de,1
+Messi-Freund Medina,Messi-Freund Medina,PER,0.0,0.0,de,1
+Ulf Poschardt,Ulf Poschardt,PER,0.0,0.0,de,1
+Jesse Eisenberg,Jesse Eisenberg,PER,0.0,0.0,de,1
+Aaron Sorkins,Aaron Sorkins,PER,0.0,0.0,de,1
+Fritz Espenlaub,Fritz Espenlaub,PER,0.0,0.0,de,1
+Aaron Sorkin,Aaron Sorkin,PER,0.0,0.0,de,1
+Roderich Kiesewetter,Roderich Kiesewetter,PER,0.0,0.0,de,1
+CDU-Außenpolitiker Roderich Kiesewetter,CDU-Außenpolitiker Roderich Kiesewetter,PER,0.0,0.0,de,1
+Merz Fingerspitzengefühl,Merz Fingerspitzengefühl,PER,0.0,0.0,de,1
+James Bond-Reihe,James Bond-Reihe,PER,0.0,0.0,de,1
+Facundo Medina,Facundo Medina,PER,0.0,0.0,de,1
+Trumps Amerika,Trumps Amerika,PER,-0.5,0.5,de,1
+Dymtro Lubinez,Dymtro Lubinez,PER,-0.7,0.0,de,1
+Katie Zacharia ,Katie Zacharia ,PER,0.0,0.0,de,1
+Maybrit Illner,Maybrit Illner,PER,0.0,0.0,de,1
+Chris Pratt zu,Chris Pratt zu,PER,0.0,0.0,de,1
+Golfkomödie Stick,Golfkomödie Stick,PER,0.0,0.0,de,1
+Chris Pratt,Chris Pratt,PER,0.0,0.0,de,1
+NBA-Star LeBron James,NBA-Star LeBron James,PER,0.0,0.0,de,1
+LeBron James Aufwärmübungen,LeBron James Aufwärmübungen,PER,0.0,0.0,de,1
+LeBron James,LeBron James,PER,0.0,0.0,de,1
+Trumps Kommunikationsdirektor,Trumps Kommunikationsdirektor,PER,0.0,0.0,de,1
+Armin Laschet,Armin Laschet,PER,0.0,0.0,de,1
+Anthony Scaramucci Donald Trump,Anthony Scaramucci Donald Trump,PER,0.0,0.0,de,1
+Michael Mittermeier Amerika,Michael Mittermeier Amerika,PER,0.0,0.0,de,1
+Musk Starlink-Drosselung,Musk Starlink-Drosselung,PER,0.7,0.0,de,1
+Le Pens,Le Pens,PER,0.0,0.0,de,1
+Katie Zacharias Rauswurf,Katie Zacharias Rauswurf,PER,0.0,0.0,de,1
+Trumps Texas-Albtraum,Trumps Texas-Albtraum,PER,-1.0,0.0,de,1
+Microsoft-Mitgründer Bill Gates,Microsoft-Mitgründer Bill Gates,PER,0.0,0.0,de,1
+Sascha Lobo,Sascha Lobo,PER,0.0,0.0,de,1
+Bill Gates,Bill Gates,PER,0.0,0.0,de,1
+Chinas Sta,Chinas Sta,PER,0.0,0.0,de,1
+Thomas GottschalkMarkus,Thomas GottschalkMarkus,PER,1.0,0.0,de,1
+Trumps Rausschmiss-Liste,Trumps Rausschmiss-Liste,PER,0.0,0.0,de,1
+WELT-Korrespondent Michael Wüllenweber,WELT-Korrespondent Michael Wüllenweber,PER,0.0,0.0,de,1
+trumps pressesprecherin,trumps pressesprecherin,PER,0.0,0.0,de,1
+Cate Blanchett,Cate Blanchett,PER,0.0,0.0,de,1
+Martina Meister,Martina Meister,PER,0.0,0.0,de,1
+Liveblog Lantratowa,Liveblog Lantratowa,PER,-0.7,0.0,de,1
+Lagarde de,Lagarde de,PER,0.0,0.0,de,1
+Kaja Kallas,Kaja Kallas,PER,0.0,0.0,de,1
+Philip Pratts,Philip Pratts,PER,0.0,0.0,de,1
+Sasha Bühler,Sasha Bühler,PER,0.0,0.0,de,1
+Marcel Dettling,Marcel Dettling,PER,0.0,0.0,de,1
+Lionel Hahn,Lionel Hahn,PER,0.0,0.0,de,1
+Trump von Putin,Trump von Putin,PER,0.0,0.0,de,1
+Changpeng Zhao,Changpeng Zhao,PER,-0.7,0.0,de,1
+Audi-Chef Gernot Döllner,Audi-Chef Gernot Döllner,PER,-0.5,0.5,de,1
+Markus Söder,Markus Söder,PER,0.0,0.0,de,1
+Brett Syl,Brett Syl,PER,0.0,0.0,de,1
+Claudia Wanner,Claudia Wanner,PER,0.0,0.0,de,1
+Johanna von Orléans,Johanna von Orléans,PER,-0.7,0.0,de,1
+Barry Keoghan öffen,Barry Keoghan öffen,PER,0.0,0.0,de,1
+Ohne Skalpell,Ohne Skalpell,PER,0.0,0.0,de,1
+Kirsten Girschick,Kirsten Girschick,PER,0.0,0.0,de,1
+weiterlesenKylian Mbappé,weiterlesenKylian Mbappé,PER,0.0,0.0,de,1
+Kylian Mbappé,Kylian Mbappé,PER,0.0,0.0,de,1
+Abdul El-Sajed,Abdul El-Sajed,PER,0.0,0.0,de,1
+Trumps Epstein-Verbindungen,Trumps Epstein-Verbindungen,PER,0.0,0.0,de,1
+Marine Le Pen,Marine Le Pen,PER,0.0,0.0,de,1
+"Wiedergeburt"" Frankreichs","Wiedergeburt"" Frankreichs",PER,0.0,0.0,de,1
+Frankreichs Ultra-Rechte,Frankreichs Ultra-Rechte,PER,-1.0,0.0,de,1
+Rolls Royce,Rolls Royce,PER,0.0,0.0,de,1
