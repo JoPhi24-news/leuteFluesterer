@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Denis Villeneuve',de,unknown,#111111,#111111,2,0.504213425853
+'Denis Villeneuve',de,unknown,#111111,#111111,2,0.497169980611
 'Thomas Gottschalk',de,unknown,#111111,#111111,3,0.489700808542
 'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.486734671979
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.486495413926
@@ -16,8 +16,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Manuela Schwesig',de,unknown,#111111,#111111,3,0.471284784085
 'Abu Dhabi',de,unknown,#111111,#111111,3,0.470033789204
 'Natalie Harp',de,unknown,#111111,#111111,3,0.467988535840
+'James Bond',de,unknown,#111111,#111111,3,0.467345161579
 'Bill Kaulitz',de,unknown,#111111,#111111,3,0.467248518964
-'James Bond',de,unknown,#111111,#111111,3,0.466642648091
 'Andy Burnham',de,unknown,#111111,#111111,3,0.466519447955
 'Taylor Swift',de,USA,#18e8e8,#18e8e8,3,0.464832896804
 'Christian Lell',de,unknown,#111111,#111111,2,0.464825952208
@@ -215,6 +215,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bogdan Guskov',de,unknown,#111111,#111111,2,0.427496593168
 'Jack Della Maddalena',de,unknown,#111111,#111111,2,0.427478252158
 'Belal Muhammad',de,unknown,#111111,#111111,1,0.427423756320
+'Robert Pattinson',de,unknown,#111111,#111111,3,0.427374667060
 'Christian Bale',de,unknown,#111111,#111111,1,0.427120103512
 'Nassourdine Imavov',de,unknown,#111111,#111111,1,0.427105525660
 'Boris Vallaud',de,Frankreich,#e8e808,#e8e808,1,0.427061193592
@@ -223,7 +224,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ségolène Royal',de,unknown,#111111,#111111,1,0.426925958477
 'Dricus Du Plessis',de,unknown,#111111,#111111,1,0.426808511530
 'Brendan Carr',de,unknown,#111111,#111111,1,0.426672023127
-'Robert Pattinson',de,unknown,#111111,#111111,3,0.426593292823
 'Jérôme Guedj',de,unknown,#111111,#111111,1,0.426580020758
 'Chris Van Hollen',de,unknown,#111111,#111111,1,0.426546067202
 'Philippe Brun',de,unknown,#111111,#111111,1,0.426444566264
