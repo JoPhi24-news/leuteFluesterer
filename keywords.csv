@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Liveblog USA',de,unknown,#111111,#111111,3,0.517949398826
+'Liveblog USA',de,unknown,#111111,#111111,3,0.576307709002
 'Thomas Gottschalk',de,unknown,#111111,#111111,3,0.489700808542
 'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.486734671979
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.486495413926
@@ -8,10 +8,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Friedrich Merz',de,Deutschland,#11dd44,#11dd44,3,0.479050339491
 'König Charles III',de,UK,#e838e8,#e838e8,3,0.478826554421
 'Prinz William',de,UK,#e838e8,#e838e8,3,0.477519836177
+'Wladimir Putin',de,Russland,#e81818,#e81818,3,0.473929366641
 'Tom Cruise',de,unknown,#111111,#111111,3,0.473577061853
 'Daniel Craig',de,unknown,#111111,#111111,2,0.473507401723
 'Dakota Johnson',de,unknown,#111111,#111111,3,0.473313704529
-'Wladimir Putin',de,Russland,#e81818,#e81818,3,0.473239977068
 'Le Pen',de,Frankreich,#e8e808,#e8e808,3,0.472082047266
 'Manuela Schwesig',de,unknown,#111111,#111111,3,0.471284784085
 'Abu Dhabi',de,unknown,#111111,#111111,3,0.470033789204
@@ -22,13 +22,16 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Taylor Swift',de,USA,#18e8e8,#18e8e8,3,0.464832896804
 'Christian Lell',de,unknown,#111111,#111111,2,0.464825952208
 'Earl Spencer',de,unknown,#111111,#111111,2,0.464339853179
+'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.464162487104
 'Todd Blanche',de,unknown,#111111,#111111,3,0.463992237879
 'Buckingham Palace',de,unknown,#111111,#111111,2,0.462350250967
 'Kimberly Guilfoyle',de,unknown,#111111,#111111,3,0.462304182219
 'Sven Schulze',de,unknown,#111111,#111111,3,0.461647940216
 'Jimmy Fallon',de,unknown,#111111,#111111,2,0.460387075566
 'Ghislaine Maxwell',de,unknown,#111111,#111111,2,0.459913893965
+'Alexandria Ocasio-Cortez',de,unknown,#111111,#111111,3,0.459883037035
 'Papst Leo',de,USA,#18e8e8,#18e8e8,3,0.459880270455
+'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.459195331241
 'Liveblog Irankrieg',de,unknown,#111111,#111111,3,0.458472410074
 'Jacques Chirac',de,unknown,#111111,#111111,1,0.458152562336
 'Melania Trump',de,USA,#18e8e8,#18e8e8,3,0.458079486761
@@ -37,12 +40,10 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Joe Kent',de,unknown,#111111,#111111,3,0.457681562687
 'John Cornyn',de,unknown,#111111,#111111,2,0.456875017197
 'Venezuelas Übergangspräsidentin',de,unknown,#111111,#111111,2,0.456613921442
-'Alexandria Ocasio-Cortez',de,unknown,#111111,#111111,3,0.456282005585
 'Omar Yaghi',de,Jordanien,#335588,#335588,2,0.456191925308
 'Hunter Schafer',de,unknown,#111111,#111111,2,0.456179687823
 'Merrick Garland',de,USA,#18e8e8,#18e8e8,2,0.455877170827
 'Scooter Braun',de,unknown,#111111,#111111,2,0.455842208537
-'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.455562738722
 'Maud Bregeon',de,unknown,#111111,#111111,2,0.454798520145
 'Laurent Nuñez',de,Frankreich,#e8e808,#e8e808,2,0.454516464019
 'Boualem Sansal',de,Algerien,#22cc99,#22cc99,3,0.454327267701
@@ -53,10 +54,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Marine Tondelier',de,unknown,#111111,#111111,2,0.453062438064
 'JD Vance',de,USA,#18e8e8,#18e8e8,3,0.453047805329
 'Woody Allen',de,unknown,#111111,#111111,3,0.452728689640
-'Pete Hegseth',de,USA,#18e8e8,#18e8e8,3,0.452675306446
 'David Letterman',de,unknown,#111111,#111111,2,0.452467696294
+'Liveblog Ukrainekrieg',de,unknown,#111111,#111111,2,0.452367723296
 'Caren Miosga',de,Deutschland,#11dd44,#11dd44,3,0.451797854330
-'Liveblog Ukrainekrieg',de,unknown,#111111,#111111,2,0.451635470360
 'Leif-Erik Holm',de,Deutschland,#11dd44,#11dd44,3,0.451608846626
 'Ulrich Siegmund',de,Deutschland,#11dd44,#11dd44,3,0.450521580552
 'Marco Rubio',de,USA,#18e8e8,#18e8e8,3,0.449548603391
@@ -106,6 +106,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kaitlan Collins',de,unknown,#111111,#111111,2,0.437968755831
 'Keir Starmer',de,unknown,#111111,#111111,3,0.437940809389
 'Nicolás Maduro',de,unknown,#111111,#111111,3,0.437359574230
+'Benjamin Netanjahu',de,Israel,#8822dd,#8822dd,3,0.437335351883
 'RFK Jr',de,USA,#18e8e8,#18e8e8,2,0.437095897533
 'Dianas Bruder',de,unknown,#111111,#111111,3,0.436855575031
 'Greta Thunberg',de,Schweden,#77dd11,#77dd11,3,0.436807540003
@@ -113,7 +114,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Charles Spencer',de,unknown,#111111,#111111,3,0.436713775687
 'Hailey Bieber',de,USA,#18e8e8,#18e8e8,2,0.436209530192
 'Ciryl Gane',de,unknown,#111111,#111111,2,0.435810981303
-'Benjamin Netanjahu',de,Israel,#8822dd,#8822dd,3,0.435810081016
 'Derek Chauvin',de,USA,#18e8e8,#18e8e8,2,0.435804242578
 'Colleen Hoover',de,unknown,#111111,#111111,1,0.435641505379
 'Juan Pablo Guanipa',de,unknown,#111111,#111111,3,0.435578893182
@@ -255,8 +255,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Maria Kolesnikowa',de,Belarus,#e81858,#e81858,2,0.423604199604
 'Lionel Messi',de,Argentinien,#3355bb,#3355bb,3,0.422989475677
 'Rob Reiner',de,unknown,#111111,#111111,2,0.422819780710
+'Nancy Pelosi',de,unknown,#111111,#111111,1,0.422261878001
 'Don Bacon',de,unknown,#111111,#111111,1,0.422126775357
-'Nancy Pelosi',de,unknown,#111111,#111111,1,0.421470555490
 'Hoda Kotb',de,unknown,#111111,#111111,2,0.421236576667
 'Sandy Hook',de,USA,#18e8e8,#18e8e8,1,0.421059979679
 'Johann Wadephul',de,Deutschland,#11dd44,#11dd44,3,0.420971494143
@@ -562,11 +562,11 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bill Barr',de,USA,#18e8e8,#18e8e8,1,0.355909868943
 'Peyton Manning',de,unknown,#111111,#111111,2,0.355718007326
 'Jacinda Ardern',de,Neuseeland,#1818e8,#1818e8,1,0.355165489478
+'Bill Gates',de,USA,#18e8e8,#18e8e8,3,0.354774174590
 'Fabien Roussel',de,unknown,#111111,#111111,2,0.354770296051
 'Recep Tayyip Erdogan',de,Türkei,#4411ee,#4411ee,3,0.354412625078
 'Sohn Nick',de,unknown,#111111,#111111,2,0.354317754221
 'Britney Spears',de,USA,#18e8e8,#18e8e8,2,0.354243604834
-'Bill Gates',de,USA,#18e8e8,#18e8e8,3,0.353856251921
 'Ron Johnson',de,USA,#18e8e8,#18e8e8,1,0.353755646644
 'Christian Dürr',de,Deutschland,#11dd44,#11dd44,2,0.353510533558
 'James Cleverly',de,UK,#e838e8,#e838e8,3,0.353336520045
