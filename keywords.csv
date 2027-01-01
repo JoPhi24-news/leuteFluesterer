@@ -1,4 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
+'Liveblog USA',de,unknown,#111111,#111111,3,0.517949398826
 'Thomas Gottschalk',de,unknown,#111111,#111111,3,0.489700808542
 'Tom Kaulitz',de,Deutschland,#11dd44,#11dd44,2,0.486734671979
 'Heidi Klum',de,Deutschland,#11dd44,#11dd44,3,0.486495413926
@@ -6,7 +7,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Ken Paxton',de,unknown,#111111,#111111,3,0.479724867187
 'Friedrich Merz',de,Deutschland,#11dd44,#11dd44,3,0.479050339491
 'König Charles III',de,UK,#e838e8,#e838e8,3,0.478826554421
-'Liveblog USA',de,unknown,#111111,#111111,3,0.478723882933
 'Prinz William',de,UK,#e838e8,#e838e8,3,0.477519836177
 'Tom Cruise',de,unknown,#111111,#111111,3,0.473577061853
 'Daniel Craig',de,unknown,#111111,#111111,2,0.473507401723
@@ -42,13 +42,13 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Hunter Schafer',de,unknown,#111111,#111111,2,0.456179687823
 'Merrick Garland',de,USA,#18e8e8,#18e8e8,2,0.455877170827
 'Scooter Braun',de,unknown,#111111,#111111,2,0.455842208537
+'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.455562738722
 'Maud Bregeon',de,unknown,#111111,#111111,2,0.454798520145
 'Laurent Nuñez',de,Frankreich,#e8e808,#e8e808,2,0.454516464019
 'Boualem Sansal',de,Algerien,#22cc99,#22cc99,3,0.454327267701
 'Javier Bardem',de,unknown,#111111,#111111,2,0.454037708235
 'Viktor Orban',de,unknown,#111111,#111111,3,0.453838189754
 'Stephen Colbert',de,USA,#18e8e8,#18e8e8,3,0.453735648202
-'Donald Trump',de,USA,#18e8e8,#18e8e8,3,0.453380646973
 'Jeffrey Epstein',de,USA,#18e8e8,#18e8e8,3,0.453182810028
 'Marine Tondelier',de,unknown,#111111,#111111,2,0.453062438064
 'JD Vance',de,USA,#18e8e8,#18e8e8,3,0.453047805329
@@ -113,12 +113,12 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Charles Spencer',de,unknown,#111111,#111111,3,0.436713775687
 'Hailey Bieber',de,USA,#18e8e8,#18e8e8,2,0.436209530192
 'Ciryl Gane',de,unknown,#111111,#111111,2,0.435810981303
+'Benjamin Netanjahu',de,Israel,#8822dd,#8822dd,3,0.435810081016
 'Derek Chauvin',de,USA,#18e8e8,#18e8e8,2,0.435804242578
 'Colleen Hoover',de,unknown,#111111,#111111,1,0.435641505379
 'Juan Pablo Guanipa',de,unknown,#111111,#111111,3,0.435578893182
 'Javier Mendez',de,unknown,#111111,#111111,1,0.435448317397
 'Maite Kelly',de,unknown,#111111,#111111,1,0.435300280430
-'Benjamin Netanjahu',de,Israel,#8822dd,#8822dd,3,0.435045200745
 'Michelle Reiner',de,unknown,#111111,#111111,1,0.434132993767
 'Ali Khamenei',de,unknown,#111111,#111111,3,0.434058732625
 'Jake Reiner',de,unknown,#111111,#111111,2,0.433965609440
@@ -216,6 +216,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Bogdan Guskov',de,unknown,#111111,#111111,2,0.427496593168
 'Jack Della Maddalena',de,unknown,#111111,#111111,2,0.427478252158
 'Belal Muhammad',de,unknown,#111111,#111111,1,0.427423756320
+'Chris Van Hollen',de,unknown,#111111,#111111,1,0.427327533325
 'Christian Bale',de,unknown,#111111,#111111,1,0.427120103512
 'Nassourdine Imavov',de,unknown,#111111,#111111,1,0.427105525660
 'Boris Vallaud',de,Frankreich,#e8e808,#e8e808,1,0.427061193592
@@ -225,7 +226,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Dricus Du Plessis',de,unknown,#111111,#111111,1,0.426808511530
 'Brendan Carr',de,unknown,#111111,#111111,1,0.426672023127
 'Jérôme Guedj',de,unknown,#111111,#111111,1,0.426580020758
-'Chris Van Hollen',de,unknown,#111111,#111111,1,0.426546067202
 'Philippe Brun',de,unknown,#111111,#111111,1,0.426444566264
 'Amanda Nunes',de,unknown,#111111,#111111,1,0.426301543591
 'Elisha Ellison',de,unknown,#111111,#111111,1,0.426116020383
